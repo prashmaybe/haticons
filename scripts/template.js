@@ -87,7 +87,7 @@ function getNavbar(activePage = 'home') {
         <div class="container">
             <a class="navbar-brand d-flex align-items-center gap-1 text-decoration-none flex-shrink-0" href="/">
                 <span class="logo-icon-wrap d-inline-flex align-items-center justify-content-center rounded-3 bg-primary-soft text-primary">
-                    <i class="hi-haticons fs-4"></i>
+                    <i class="hi-haticons"></i>
                 </span>
                 <span class="fs-4 fw-bold text-dark tracking-tight">Haticons</span>
             </a>
@@ -95,11 +95,11 @@ function getNavbar(activePage = 'home') {
             <!-- Mobile Controls (Subset + Theme Toggle + Navbar Toggler) -->
             <div class="d-flex align-items-center gap-1 d-lg-none">
                 <button type="button" class="btn btn-ghost p-1 text-muted nav-subset-btn" aria-label="Open custom subset tray" title="Subset tray">
-                    <i class="hi-archive fs-5"></i>
+                    <i class="hi-archive"></i>
                     <span class="badge bg-primary text-white rounded-pill px-1 text-2xs nav-subset-count">0</span>
                 </button>
                 <button type="button" class="theme-toggle-btn" aria-label="Toggle color theme" title="Toggle theme (System / Light / Dark)">
-                    <i class="hi-sun theme-toggle-icon fs-5"></i>
+                    <i class="hi-sun theme-toggle-icon"></i>
                 </button>
                 <button class="navbar-toggler border-0 p-2" type="button" data-boodoo-toggle="collapse" data-boodoo-target="#mainNavbarCollapse" aria-controls="mainNavbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
@@ -134,14 +134,14 @@ function getNavbar(activePage = 'home') {
                 <!-- Desktop Actions -->
                 <div class="d-none d-lg-flex align-items-center gap-1">
                     <button type="button" class="btn btn-ghost text-muted px-1 py-0.5 nav-subset-btn d-inline-flex align-items-center gap-1" title="Open custom subset tray" aria-label="Open custom subset tray">
-                        <i class="hi-archive fs-5"></i>
+                        <i class="hi-archive"></i>
                         <span class="badge bg-primary text-white rounded-pill px-1 py-0.5 text-2xs nav-subset-count">0</span>
                     </button>
                     <button type="button" class="theme-toggle-btn" aria-label="Toggle color theme" title="Toggle theme (System / Light / Dark)">
-                        <i class="hi-sun theme-toggle-icon fs-5"></i>
+                        <i class="hi-sun theme-toggle-icon"></i>
                     </button>
                     <a href="https://github.com/prashmaybe/haticons" target="_blank" rel="noopener" class="btn btn-ghost text-muted p-0-.5 rounded-circle d-inline-flex align-items-center justify-content-center" title="View on GitHub" aria-label="View on GitHub">
-                        <i class="hi-github fs-5"></i>
+                        <i class="hi-github"></i>
                     </a>
                     <a href="https://www.npmjs.com/package/haticons" target="_blank" rel="noopener" class="btn btn-primary btn-sm rounded-pill px-1 py-0.5 d-inline-flex align-items-center justify-content-center gap-0.5">
                         <i class="hi-npm"></i>
@@ -170,13 +170,13 @@ function getNavbar(activePage = 'home') {
 function getFooter(activePage = 'home') {
     const count = loadIcons().length;
     return `    <!-- Footer -->
-    <footer class="py-5 bg-white border-top">
+    <footer class="py-2 bg-white border-top">
         <div class="container">
-            <div class="row g-4 mb-4">
+            <div class="row g-4 mb-1">
                 <div class="col-12 col-md-4">
                     <div class="d-flex align-items-center gap-1 mb-2">
                         <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary-soft text-primary icon-badge-sm">
-                            <i class="hi-haticons fs-5"></i>
+                            <i class="hi-haticons"></i>
                         </span>
                         <span class="fs-5 fw-bold text-dark">Haticons</span>
                     </div>
@@ -224,7 +224,7 @@ function getFooter(activePage = 'home') {
                     </ul>
                 </div>
             </div>
-            <div class="pt-3 border-top d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 text-xs text-muted">
+            <div class="pt-2 border-top d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 text-xs text-muted">
                 <div>
                     Released under <strong>GPL-3.0 License</strong> &middot; Designed &amp; Crafted by <a href="https://pebblebenders.com/" class="text-dark fw-bold text-decoration-none" target="_blank" rel="noopener">PebbleBenders</a>
                 </div>

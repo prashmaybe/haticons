@@ -73,7 +73,7 @@ Object.keys(categories).sort().forEach(catKey => {
              data-path="${pathD}"
              title="Click to customize &amp; copy <i class='${item.class}'></i>">
           <div class="reference-icon-icon-wrap d-flex align-items-center justify-content-center rounded-2 bg-light text-primary flex-shrink-0">
-            <i class="${item.class} fs-3"></i>
+            <i class="${item.class}"></i>
           </div>
           <div class="overflow-hidden flex-grow-1 min-w-0">
             <div class="d-flex align-items-center justify-content-between gap-1 mb-1">
@@ -93,7 +93,7 @@ Object.keys(categories).sort().forEach(catKey => {
     <div class="category-reference-block mb-2 pb-3 border-bottom" id="cat-${catKey}">
       <div class="d-flex flex-wrap align-items-center justify-content-between gap-1 mb-1">
         <div>
-          <h3 class="h4 fw-bold text-dark mb-1 d-flex align-items-center gap-1">
+          <h3 class="h4 fw-bold text-dark fs-3xl mb-1 d-flex align-items-center gap-1">
             <span>${meta.name}</span>
             <span class="badge bg-primary-soft text-primary rounded-pill text-xs">${list.length} icons</span>
           </h3>
@@ -155,7 +155,7 @@ ${getNavbar('reference')}
             <div class="mx-auto" style="max-width: 680px;">
                 <div class="input-group input-group-lg shadow-sm rounded-pill overflow-hidden border mb-3">
                     <span class="input-group-text bg-white border-0 ps-1 text-muted">
-                        <i class="hi-search fs-5"></i>
+                        <i class="hi-search"></i>
                     </span>
                     <input type="text" id="referenceSearchInput" class="form-control border-0 ps-2" placeholder="Search by name, class, alias (e.g. calendar, snapchat, pencil)..." aria-label="Search icons">
                     <button class="btn btn-light border-0 text-muted px-1" type="button" id="clearRefSearch" title="Clear search">
@@ -190,8 +190,8 @@ ${getNavbar('reference')}
     <!-- Main Container -->
     <div class="container pt-3">
         <div id="refNoResults" class="alert alert-warning text-center rounded-4 border d-none my-4">
-            <i class="hi-warning fs-3 d-block mb-2 text-warning"></i>
-            <h4 class="h5 fw-bold text-dark mb-1">No matching icons found</h4>
+            <i class="hi-warning d-block mb-2 text-warning"></i>
+            <h4 class="h5 fw-bold text-dark fs-3xl mb-1">No matching icons found</h4>
             <p class="text-muted text-sm mb-0">Try searching for broader terms like "arrow", "cart", "user", "star", or a category name.</p>
         </div>
         <div class="row g-5">

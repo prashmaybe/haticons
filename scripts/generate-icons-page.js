@@ -110,7 +110,7 @@ ${getNavbar('icons')}
             <div class="mx-auto" style="max-width: 680px;">
                 <div class="input-group input-group-lg shadow-sm rounded-pill overflow-hidden border mb-3">
                     <span class="input-group-text bg-white border-0 ps-1 text-muted">
-                        <i class="hi-search fs-5"></i>
+                        <i class="hi-search"></i>
                     </span>
                     <input type="text" id="iconSearchInput" class="form-control border-0 ps-2" placeholder="Search ${totalIcons}+ icons by name, alias, category (e.g. cart, heart, claude, react)..." aria-label="Search icons" autofocus>
                     <button class="btn btn-light border-0 text-muted px-1" type="button" id="resetSearchBtn" title="Clear search">
@@ -201,8 +201,8 @@ ${getNavbar('icons')}
 
             <!-- No Results Alert -->
             <div id="noResults" class="alert alert-warning text-center rounded-4 border d-none my-4">
-                <i class="hi-warning fs-3 d-block mb-2 text-warning"></i>
-                <h4 class="h5 fw-bold text-dark mb-1">No matching icons found</h4>
+                <i class="hi-warning d-block mb-2 text-warning"></i>
+                <h4 class="h5 fw-bold text-dark fs-3xl mb-1">No matching icons found</h4>
                 <p class="text-muted text-sm mb-0">Try searching for broader keywords like "arrow", "cart", "user", "star", or select another category.</p>
             </div>
 
@@ -213,7 +213,7 @@ ${iconGridCardsHtml}
 
             <!-- Footer Help Box -->
             <div class="card p-4 rounded-4 bg-white border text-center shadow-2xs">
-                <h3 class="h5 fw-bold text-dark mb-1">Looking for Unicode Codepoints or CSS Category Bundles?</h3>
+                <h3 class="h5 fw-bold text-dark fs-3xl mb-1">Looking for Unicode Codepoints or CSS Category Bundles?</h3>
                 <p class="text-muted text-sm mx-auto mb-3" style="max-width: 600px;">
                     Check out our comprehensive Reference catalog with unicode codepoints for every icon, plus individual CSS stylesheets for each category.
                 </p>
