@@ -217,7 +217,7 @@ ${iconGridCardsHtml}
                 <p class="text-muted text-sm mx-auto mb-3" style="max-width: 600px;">
                     Check out our comprehensive Reference catalog with unicode codepoints for every icon, plus individual CSS stylesheets for each category.
                 </p>
-                <div class="d-flex flex-wrap justify-content-center gap-2">
+                <div class="d-flex flex-wrap justify-content-center gap-1">
                     <a href="/reference.html" class="btn btn-primary rounded-pill px-2 shadow-sm d-inline-flex align-items-center gap-1">
                         <i class="hi-document"></i>
                         <span>Codepoint Reference Table</span>
