@@ -2604,6 +2604,12 @@
     "category": "interface"
   },
   {
+    "class": "hi-login",
+    "content": "\\f1eb",
+    "name": "login",
+    "category": "interface"
+  },
+  {
     "class": "hi-marker-o",
     "content": "\\e94a",
     "name": "marker-o",

@@ -164,6 +164,7 @@ const ICON_ALIASES = {
   'google-drive': 'drive',
 
   // High-Frequency UI Action & Object Aliases
+  'signin': 'login',
   'email': 'envelope',
   'send': 'paper-plane',
   'notification': 'bell',

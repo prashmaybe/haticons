@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /**
  * scripts/verify-release.js
- * Comprehensive automated quality gate for Haticons v1.0.2 release:
+ * Comprehensive automated quality gate for Haticons v1.0.3 release:
  * - Version consistency across package.json, README, CHANGELOG, and docs
- * - 569 icon glyph validation & standalone SVG/JS/TS module existence
+ * - 570 icon glyph validation & standalone SVG/JS/TS module existence
  * - Font path resolution check across ALL CSS entry points (full, core, and 14 categories)
  * - CJS & ESM root module test (canonical names, aliases, categories)
  * - React & Vue framework packages & generic <Haticon /> test
@@ -37,16 +37,16 @@ console.log(`======================================================\n`);
 
 // 1. Version Consistency
 console.log(`[Suite 1: Version Consistency & Manifests]`);
-assert(PKG.version === '1.0.2', `package.json version is 1.0.2 (found: ${PKG.version})`);
+assert(PKG.version === '1.0.3', `package.json version is 1.0.3 (found: ${PKG.version})`);
 
 const changelogContent = fs.readFileSync(path.join(ROOT_DIR, 'CHANGELOG.md'), 'utf8');
-assert(changelogContent.includes('## [1.0.2]'), 'CHANGELOG.md contains release notes for [1.0.2]');
+assert(changelogContent.includes('## [1.0.3]'), 'CHANGELOG.md contains release notes for [1.0.3]');
 
 const provenancePath = path.join(ROOT_DIR, 'PROVENANCE.md');
 assert(fs.existsSync(provenancePath), 'PROVENANCE.md exists');
 if (fs.existsSync(provenancePath)) {
   const prov = fs.readFileSync(provenancePath, 'utf8');
-  assert(prov.includes('1.0.2'), 'PROVENANCE.md references version 1.0.2');
+  assert(prov.includes('1.0.3'), 'PROVENANCE.md references version 1.0.3');
   assert(prov.includes('Font & Asset Embedding Exception'), 'PROVENANCE.md includes Font & Asset Embedding Exception');
 }
 
@@ -57,7 +57,7 @@ assert(licenseContent.includes('THIRD-PARTY BRAND & TRADEMARK ASSET NOTICE'), 'L
 // 2. Icon Dataset & Metadata
 console.log(`\n[Suite 2: Icon Dataset, Aliases & Vector Paths]`);
 const icons = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'dist', 'data', 'icons.json'), 'utf8'));
-assert(icons.length === 569, `dist/data/icons.json contains exactly 569 icons (found: ${icons.length})`);
+assert(icons.length === 570, `dist/data/icons.json contains exactly 570 icons (found: ${icons.length})`);
 
 const categories = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'dist', 'data', 'categories.json'), 'utf8'));
 const catKeys = Object.keys(categories);
@@ -90,8 +90,8 @@ icons.forEach(i => {
   if (!fs.existsSync(path.join(ROOT_DIR, 'dist', 'svg', `${i.name}.svg`))) missingSvgs++;
   if (!fs.existsSync(path.join(ROOT_DIR, 'dist', 'icons', `${i.name}.js`))) missingModules++;
 });
-assert(missingSvgs === 0, `All 569 standalone SVGs exist in dist/svg/ (missing: ${missingSvgs})`);
-assert(missingModules === 0, `All 569 individual modules exist in dist/icons/ (missing: ${missingModules})`);
+assert(missingSvgs === 0, `All 570 standalone SVGs exist in dist/svg/ (missing: ${missingSvgs})`);
+assert(missingModules === 0, `All 570 individual modules exist in dist/icons/ (missing: ${missingModules})`);
 
 // 4. CSS Entry Points & Font Path Integrity
 console.log(`\n[Suite 4: CSS Entry Points & Font Path Resolution]`);
@@ -137,7 +137,7 @@ if (fontPathErrors.length > 0) {
 // 5. JavaScript / TypeScript Module Imports (CJS & ESM)
 console.log(`\n[Suite 5: CJS & ESM Module APIs]`);
 const cjs = require(path.join(ROOT_DIR, 'index.js'));
-assert(cjs.icons.length === 569, `CJS root export: cjs.icons.length === 569`);
+assert(cjs.icons.length === 570, `CJS root export: cjs.icons.length === 570`);
 assert(cjs.getIcon('cart') && cjs.getIcon('cart').name === 'cart', `CJS getIcon('cart') returns valid icon`);
 assert(cjs.getIcon('x') && cjs.getIcon('x').name === 'x-twitter', `CJS getIcon('x') correctly resolves alias to 'x-twitter'`);
 assert(cjs.getIcon('snapchat') && cjs.getIcon('snapchat').name === 'spanchat', `CJS getIcon('snapchat') correctly resolves alias to 'spanchat'`);
@@ -146,7 +146,7 @@ assert(cjs.getByCategory('commerce').length === 18, `CJS getByCategory('commerce
 
 // Test ESM import via node execution
 try {
-  execSync(`node --input-type=module -e "import { icons, getIcon } from './index.mjs'; if (icons.length !== 569 || !getIcon('cart') || getIcon('x').name !== 'x-twitter') process.exit(1);"`, { cwd: ROOT_DIR });
+  execSync(`node --input-type=module -e "import { icons, getIcon } from './index.mjs'; if (icons.length !== 570 || !getIcon('cart') || getIcon('x').name !== 'x-twitter') process.exit(1);"`, { cwd: ROOT_DIR });
   assert(true, 'ESM root module index.mjs imports & resolves canonical icons and aliases');
 } catch (e) {
   assert(false, `ESM root module execution failed: ${e.message}`);
@@ -183,7 +183,7 @@ try {
   const packJson = JSON.parse(packOutput);
   const fileCount = packJson[0].entryCount || (packJson[0].files ? packJson[0].files.length : 0);
   assert(fileCount > 1000, `npm pack tarball contains ${fileCount} entries (> 1000 required for complete build)`);
-  assert(packJson[0].version === '1.0.2', `Tarball version is 1.0.2`);
+  assert(packJson[0].version === '1.0.3', `Tarball version is 1.0.3`);
 } catch (e) {
   assert(false, `npm pack dry-run failed: ${e.message}`);
 }

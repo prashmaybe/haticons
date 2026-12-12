@@ -66,7 +66,7 @@ icons.forEach(item => {
                  data-path="${pathD}"
                  data-search="${searchTerms}"
                  title="Click to customize &amp; copy ${item.name}">
-                <div class="icon-glyph-wrap mx-auto d-flex align-items-center justify-content-center mb-2">
+                <div class="icon-glyph-wrap mx-auto d-flex align-items-center justify-content-center mb-1">
                     <i class="${item.class} haticon-display-icon"></i>
                 </div>
                 <div class="icon-name-text w-100 mb-1" title="${item.name}">${item.name}</div>
