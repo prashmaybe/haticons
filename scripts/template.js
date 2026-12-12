@@ -89,7 +89,7 @@ function getNavbar(activePage = 'home') {
                 <span class="logo-icon-wrap d-inline-flex align-items-center justify-content-center rounded-3 bg-primary-soft text-primary">
                     <i class="hi-haticons"></i>
                 </span>
-                <span class="fs-4 fw-bold text-dark tracking-tight">Haticons</span>
+                <span class="fw-bold text-dark tracking-tight">Haticons</span>
             </a>
 
             <!-- Mobile Controls (Subset + Theme Toggle + Navbar Toggler) -->
@@ -178,7 +178,7 @@ function getFooter(activePage = 'home') {
                         <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary-soft text-primary icon-badge-sm">
                             <i class="hi-haticons"></i>
                         </span>
-                        <span class="fs-5 fw-bold text-dark">Haticons</span>
+                        <span class="fw-bold text-dark">Haticons</span>
                     </div>
                     <p class="text-muted text-sm mb-3">
                         A beautifully crafted, modular open-source icon suite featuring ${count}+ vector and webfont icons for modern Web, iOS, Android, and Desktop apps.

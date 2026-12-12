@@ -170,7 +170,7 @@ ${getNavbar('playground')}
                             </div>
 
                             <div class="p-1 bg-light rounded-3 border text-xs text-muted mb-2">
-                                <strong>Tip:</strong> Haticons natively respects <code>currentColor</code> and standard CSS font sizes (e.g. <code>fs-1</code>, <code>text-primary</code>).
+                                <strong>Tip:</strong> Haticons natively respects <code>currentColor</code> and standard CSS font sizes (e.g. <code>text-primary</code>).
                             </div>
                         </div>
 
