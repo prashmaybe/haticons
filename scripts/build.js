@@ -339,6 +339,7 @@ fs.writeFileSync(path.join(ROOT_DIR, 'index.d.ts'), dts);
 // 4. Generate Framework packages (React, Vue, Unplugin Resolver)
 console.log('Generating React & Vue packages...');
 require('./generate-packages.js');
+require('./generate-platforms.js');
 
 // 5. Generate HTML documentation
 console.log('Generating code/index.html...');

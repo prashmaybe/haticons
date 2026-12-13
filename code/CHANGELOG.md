@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.3] - 2026-12-12
+
+### Added
+- **`login` Icon (`hi-login`, alias `signin`)**: Added the `login` vector icon (`\f1eb`) under the `interface` category, matching the `logout` icon style, bringing the total to 570 icons and 104 aliases.
+- **81 New UI, Media, Editor, Commerce, Device, Navigation, Time & Brand Icons**: Added 81 missing icons (`\f1ec`–`\f23c`) across 8 categories (e.g., `sliders`, `more-vertical`, `more-horizontal`, `save`, `cut`, `eye-off`, `bell-off`, `paperclip`, `fast-forward`, `rewind`, `headphones`, `send`, `comment`, `bold`, `italic`, `underline`, `strikethrough`, `qr-code`, `barcode`, `truck`, `package`, `laptop`, `desktop`, `tablet`, `smartphone`, `stopwatch`, `timer`, `youtube`, `linux`, `safari`, `x`), bringing the total to **651 unique icons** and **104 aliases**.
+- **Website Accessibility**: Added `aria-label` attributes to all form fields (`<input>`, `<select>`, `<textarea>`) across all website pages and generator templates.
+
 ## [1.0.2] - 2026-11-05
 
 ### Added

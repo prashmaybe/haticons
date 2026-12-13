@@ -251,3 +251,10 @@
 .hi-shield-check-sharp:before {
   content: "\f1ce";
 }
+
+.hi-keyboard:before,
+.hi-keyboard-fill:before,
+.hi-keyboard-outline:before,
+.hi-keyboard-sharp:before {
+  content: "\f232";
+}

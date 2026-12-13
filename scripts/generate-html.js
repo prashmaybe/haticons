@@ -52,7 +52,7 @@ let featuredIconsHtml = '';
 featuredIconNames.forEach(item => {
     featuredIconsHtml += `
             <a href="/icons.html" class="featured-icon-card p-1 rounded-4 bg-white border text-center text-decoration-none shadow-2xs d-flex flex-column align-items-center justify-content-center">
-                <i class="hi-${item.name} fs-8 text-dark mb-1"></i>
+                <i class="hi-${item.name} text-dark fs-3xl mb-1"></i>
                 <span class="text-xs fw-semibold text-dark text-truncate w-100">${item.label}</span>
                 <span class="text-3xs text-muted text-uppercase tracking-wider">${item.tag}</span>
             </a>`;
@@ -74,13 +74,13 @@ featuredCategories.forEach(catKey => {
                             <h3 class="h6 fw-bold text-dark mb-0">${meta.name}</h3>
                             <span class="badge bg-primary-soft text-primary rounded-pill text-xs fw-semibold">${list.length}</span>
                         </div>
-                        <p class="text-muted text-xs mb-3">${meta.description}</p>
+                        <p class="text-muted text-xs mb-2">${meta.description}</p>
                     </div>
                     <div class="d-flex align-items-center justify-content-between pt-2 border-top">
                         <div class="d-flex align-items-center gap-1 text-muted">
-                            ${sampleIcons.map(si => `<i class="${si.class} fs-6" title="${si.name}"></i>`).join('')}
+                            ${sampleIcons.map(si => `<i class="${si.class}" title="${si.name}"></i>`).join('')}
                         </div>
-                        <span class="text-primary text-xs fw-semibold d-inline-flex align-items-center gap-1">
+                        <span class="text-primary text-xs fw-semibold d-inline-flex align-items-center gap-0.5">
                             Browse <i class="hi-arrow-right"></i>
                         </span>
                     </div>
@@ -148,7 +148,7 @@ ${getNavbar('home')}
             </div>
 
             <!-- Quick Copy Command Bar -->
-            <div class="install-bar mx-auto p-1 bg-white rounded-4 border shadow-sm d-flex flex-column flex-md-row align-items-stretch gap-2 mb-4" style="max-width: 640px;">
+            <div class="install-bar mx-auto p-1 bg-white rounded-4 border shadow-sm d-flex flex-column flex-md-row align-items-stretch gap-2 mb-4">
                 <div class="install-code-box flex-fill px-1 py-0.5 text-start font-monospace text-xs text-dark rounded-3 bg-light d-flex align-items-center justify-content-between gap-1 overflow-hidden">
                     <span class="user-select-all text-truncate install-text" id="npmCmd">npm install haticons</span>
                     <button class="btn btn-sm btn-ghost text-muted copy-btn flex-shrink-0" data-copy="npm install haticons" title="Copy command">
@@ -179,11 +179,11 @@ ${getNavbar('home')}
     </header>
 
     <!-- Popular Featured Icons Preview Section -->
-    <section class="py-5 bg-white border-top border-bottom">
+    <section class="py-2 bg-white border-top border-bottom">
         <div class="container">
-            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-4">
+            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-2 mb-1">
                 <div>
-                    <h2 class="h4 fw-bold text-dark mb-1">Popular &amp; Modern Icons</h2>
+                    <h2 class="h4 fw-bold text-dark fs-3xl mb-1">Popular &amp; Modern Icons</h2>
                     <p class="text-muted text-sm mb-0">From AI pioneer logos to everyday UI, shopping, and security symbols.</p>
                 </div>
                 <div>
@@ -226,9 +226,9 @@ ${featuredIconsHtml}
                 <div class="col-12 col-md-6 col-lg-3">
                     <div class="card p-2 rounded-4 bg-white border shadow-2xs">
                         <div class="feature-icon-badge rounded-circle bg-primary-soft text-primary d-inline-flex align-items-center justify-content-center mb-1">
-                            <i class="hi-star fs-4"></i>
+                            <i class="hi-star"></i>
                         </div>
-                        <h3 class="fw-bold text-dark mb-1">${totalIcons}+ Vector Glyphs</h3>
+                        <h3 class="fw-bold text-dark fs-3xl mb-1">${totalIcons}+ Vector Glyphs</h3>
                         <p class="text-muted text-xs mb-0">
                             Crafted on a 1024-unit coordinate grid. Crisp display on high-DPI, Retina, and mobile screens.
                         </p>
@@ -238,9 +238,9 @@ ${featuredIconsHtml}
                 <div class="col-12 col-md-6 col-lg-3">
                     <div class="card p-2 rounded-4 bg-white border shadow-2xs">
                         <div class="feature-icon-badge rounded-circle bg-primary-soft text-primary d-inline-flex align-items-center justify-content-center mb-1">
-                            <i class="hi-archive fs-4"></i>
+                            <i class="hi-archive"></i>
                         </div>
-                        <h3 class="fw-bold text-dark mb-1">14 Modular Bundles</h3>
+                        <h3 class="fw-bold text-dark fs-3xl mb-1">14 Modular Bundles</h3>
                         <p class="text-muted text-xs mb-0">
                             Include only what you need. E.g. <code>commerce.min.css</code> (4KB) or <code>interface.min.css</code> (13KB) independently.
                         </p>
@@ -250,9 +250,9 @@ ${featuredIconsHtml}
                 <div class="col-12 col-md-6 col-lg-3">
                     <div class="card p-2 rounded-4 bg-white border shadow-2xs">
                         <div class="feature-icon-badge rounded-circle bg-primary-soft text-primary d-inline-flex align-items-center justify-content-center mb-1">
-                            <i class="hi-javascript fs-4"></i>
+                            <i class="hi-javascript"></i>
                         </div>
-                        <h3 class="fw-bold text-dark mb-1">React &amp; Vue 3 Native</h3>
+                        <h3 class="fw-bold text-dark fs-3xl mb-1">React &amp; Vue 3 Native</h3>
                         <p class="text-muted text-xs mb-0">
                             Pre-built React and Vue 3 modules with full TypeScript types and unplugin auto-import support.
                         </p>
@@ -262,9 +262,9 @@ ${featuredIconsHtml}
                 <div class="col-12 col-md-6 col-lg-3">
                     <div class="card p-2 rounded-4 bg-white border shadow-2xs">
                         <div class="feature-icon-badge rounded-circle bg-primary-soft text-primary d-inline-flex align-items-center justify-content-center mb-1">
-                            <i class="hi-check-circle fs-4 text-success"></i>
+                            <i class="hi-check-circle text-success"></i>
                         </div>
-                        <h3 class="fw-bold text-dark mb-1">100% Free &amp; Open Source</h3>
+                        <h3 class="fw-bold text-dark fs-3xl mb-1">100% Free &amp; Open Source</h3>
                         <p class="text-muted text-xs mb-0">
                             GPL-3.0 licensed for open-source, client, SaaS, and enterprise commercial applications.
                         </p>
@@ -301,7 +301,7 @@ ${featuredIconsHtml}
 
                 <div class="col-12 col-lg-7">
                     <div class="card p-2 rounded-4 bg-light border shadow-2xs">
-                        <h3 class="fw-bold text-dark mb-1"><i class="hi-cloudflare text-warning me-1"></i> Quick CDN Embed:</h3>
+                        <h3 class="fw-bold text-dark fs-3xl mb-1"><i class="hi-cloudflare text-warning me-1"></i> Quick CDN Embed:</h3>
                         <div class="code-snippet-box mb-2">
                             <div class="code-snippet-header">
                                 <span class="code-lang-label">&lt;head&gt; stylesheet</span>
@@ -312,18 +312,18 @@ ${featuredIconsHtml}
                             <pre class="code-snippet-body"><code><span class="code-token-punct">&lt;</span><span class="code-token-tag">link</span> <span class="code-token-attr">rel</span><span class="code-token-punct">=</span><span class="code-token-string">"stylesheet"</span> <span class="code-token-attr">href</span><span class="code-token-punct">=</span><span class="code-token-string">"https://cdn.jsdelivr.net/npm/haticons@${VERSION}/dist/css/haticons.min.css"</span><span class="code-token-punct">&gt;</span></code></pre>
                         </div>
 
-                        <h3 class="fw-bold text-dark mb-1"><i class="hi-html5 text-primary me-1"></i> HTML Usage:</h3>
+                        <h3 class="fw-bold text-dark fs-3xl mb-1"><i class="hi-html5 text-primary me-1"></i> HTML Usage:</h3>
                         <div class="code-snippet-box">
                             <div class="code-snippet-header">
                                 <span class="code-lang-label">Icon markup</span>
                                 <button type="button" class="code-copy-btn" data-code='&lt;i class="hi-cart"&gt;&lt;/i&gt;
-&lt;i class="hi-heart-fill text-danger fs-3"&gt;&lt;/i&gt;
+&lt;i class="hi-heart-fill text-danger"&gt;&lt;/i&gt;
 &lt;i class="hi-refresh hi-spin text-primary"&gt;&lt;/i&gt;'>
                                     <i class="hi-paste"></i> <span>Copy</span>
                                 </button>
                             </div>
                             <pre class="code-snippet-body"><code><span class="code-token-punct">&lt;</span><span class="code-token-tag">i</span> <span class="code-token-attr">class</span><span class="code-token-punct">=</span><span class="code-token-string">"hi-cart"</span><span class="code-token-punct">&gt;&lt;/</span><span class="code-token-tag">i</span><span class="code-token-punct">&gt;</span>
-<span class="code-token-punct">&lt;</span><span class="code-token-tag">i</span> <span class="code-token-attr">class</span><span class="code-token-punct">=</span><span class="code-token-string">"hi-heart-fill text-danger fs-3"</span><span class="code-token-punct">&gt;&lt;/</span><span class="code-token-tag">i</span><span class="code-token-punct">&gt;</span>
+<span class="code-token-punct">&lt;</span><span class="code-token-tag">i</span> <span class="code-token-attr">class</span><span class="code-token-punct">=</span><span class="code-token-string">"hi-heart-fill text-danger"</span><span class="code-token-punct">&gt;&lt;/</span><span class="code-token-tag">i</span><span class="code-token-punct">&gt;</span>
 <span class="code-token-punct">&lt;</span><span class="code-token-tag">i</span> <span class="code-token-attr">class</span><span class="code-token-punct">=</span><span class="code-token-string">"hi-refresh hi-spin text-primary"</span><span class="code-token-punct">&gt;&lt;/</span><span class="code-token-tag">i</span><span class="code-token-punct">&gt;</span></code></pre>
                         </div>
                     </div>
@@ -335,9 +335,9 @@ ${featuredIconsHtml}
     <!-- Category Showcase Grid -->
     <section class="py-5 bg-light border-bottom">
         <div class="container">
-            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-4">
+            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-2 mb-1">
                 <div>
-                    <h2 class="h4 fw-bold text-dark mb-1">Browse by Category</h2>
+                    <h2 class="h4 fw-bold text-dark fs-3xl mb-1">Browse by Category</h2>
                     <p class="text-muted text-sm mb-0">Organized across 14 dedicated domains with modular bundle options.</p>
                 </div>
                 <div>

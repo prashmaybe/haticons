@@ -28,11 +28,11 @@
             const text = btn.querySelector('.theme-toggle-text');
             if (icon) {
                 if (resolvedTheme === 'dark') {
-                    icon.className = 'hi-bulb theme-toggle-icon fs-5 text-warning';
+                    icon.className = 'hi-bulb theme-toggle-icon text-warning';
                     btn.setAttribute('title', 'Dark mode active (Setting: ' + theme + ') - Click to switch theme');
                     btn.setAttribute('aria-label', 'Dark mode active - Click to toggle');
                 } else {
-                    icon.className = 'hi-sun theme-toggle-icon fs-5';
+                    icon.className = 'hi-sun theme-toggle-icon';
                     btn.setAttribute('title', 'Light mode active (Setting: ' + theme + ') - Click to switch theme');
                     btn.setAttribute('aria-label', 'Light mode active - Click to toggle');
                 }

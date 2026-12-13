@@ -54,3 +54,10 @@
 .hi-history-sharp:before {
   content: "\f1d5";
 }
+
+.hi-timer:before,
+.hi-timer-fill:before,
+.hi-timer-outline:before,
+.hi-timer-sharp:before {
+  content: "\f238";
+}

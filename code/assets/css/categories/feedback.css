@@ -372,3 +372,10 @@
 .hi-loading-sharp:before {
   content: "\f1d6";
 }
+
+.hi-bell-off:before,
+.hi-bell-off-fill:before,
+.hi-bell-off-outline:before,
+.hi-bell-off-sharp:before {
+  content: "\f1f3";
+}

@@ -286,3 +286,45 @@
 .hi-stop-sharp:before {
   content: "\f1c5";
 }
+
+.hi-volume-mute:before,
+.hi-volume-mute-fill:before,
+.hi-volume-mute-outline:before,
+.hi-volume-mute-sharp:before {
+  content: "\f202";
+}
+
+.hi-volume-off:before,
+.hi-volume-off-fill:before,
+.hi-volume-off-outline:before,
+.hi-volume-off-sharp:before {
+  content: "\f203";
+}
+
+.hi-mic-off:before,
+.hi-mic-off-fill:before,
+.hi-mic-off-outline:before,
+.hi-mic-off-sharp:before {
+  content: "\f204";
+}
+
+.hi-video:before,
+.hi-video-fill:before,
+.hi-video-outline:before,
+.hi-video-sharp:before {
+  content: "\f205";
+}
+
+.hi-video-off:before,
+.hi-video-off-fill:before,
+.hi-video-off-outline:before,
+.hi-video-off-sharp:before {
+  content: "\f206";
+}
+
+.hi-stopwatch:before,
+.hi-stopwatch-fill:before,
+.hi-stopwatch-outline:before,
+.hi-stopwatch-sharp:before {
+  content: "\f237";
+}

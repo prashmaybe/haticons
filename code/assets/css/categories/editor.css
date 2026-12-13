@@ -314,3 +314,45 @@
 .hi-copy-sharp:before {
   content: "\f1d2";
 }
+
+.hi-cut:before,
+.hi-cut-fill:before,
+.hi-cut-outline:before,
+.hi-cut-sharp:before {
+  content: "\f1f0";
+}
+
+.hi-list:before,
+.hi-list-fill:before,
+.hi-list-outline:before,
+.hi-list-sharp:before {
+  content: "\f215";
+}
+
+.hi-list-ul:before,
+.hi-list-ul-fill:before,
+.hi-list-ul-outline:before,
+.hi-list-ul-sharp:before {
+  content: "\f216";
+}
+
+.hi-list-ol:before,
+.hi-list-ol-fill:before,
+.hi-list-ol-outline:before,
+.hi-list-ol-sharp:before {
+  content: "\f217";
+}
+
+.hi-barcode:before,
+.hi-barcode-fill:before,
+.hi-barcode-outline:before,
+.hi-barcode-sharp:before {
+  content: "\f225";
+}
+
+.hi-qr-code:before,
+.hi-qr-code-fill:before,
+.hi-qr-code-outline:before,
+.hi-qr-code-sharp:before {
+  content: "\f226";
+}

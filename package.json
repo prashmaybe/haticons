@@ -1,6 +1,6 @@
 {
   "name": "haticons",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A set of beautifully crafted, modular, lightweight web font and SVG icons for Web, iOS, Android, and Desktop apps. Inspired by Ionicons, FontAwesome, and Glyphicons.",
   "main": "index.js",
   "module": "index.mjs",
@@ -62,6 +62,38 @@
       "require": "./dist/resolver/index.js",
       "default": "./dist/resolver/index.js"
     },
+    "./svelte": {
+      "types": "./dist/svelte/index.d.ts",
+      "import": "./dist/svelte/index.mjs",
+      "require": "./dist/svelte/index.js",
+      "default": "./dist/svelte/index.mjs"
+    },
+    "./solid": {
+      "types": "./dist/solid/index.d.ts",
+      "import": "./dist/solid/index.mjs",
+      "require": "./dist/solid/index.js",
+      "default": "./dist/solid/index.mjs"
+    },
+    "./angular": {
+      "types": "./dist/angular/index.d.ts",
+      "import": "./dist/angular/index.mjs",
+      "require": "./dist/angular/index.js",
+      "default": "./dist/angular/index.mjs"
+    },
+    "./wc": {
+      "types": "./dist/wc/index.d.ts",
+      "import": "./dist/wc/index.mjs",
+      "require": "./dist/wc/index.js",
+      "default": "./dist/wc/index.mjs"
+    },
+    "./react-native": {
+      "types": "./dist/react-native/index.d.ts",
+      "import": "./dist/react-native/index.mjs",
+      "require": "./dist/react-native/index.js",
+      "default": "./dist/react-native/index.js"
+    },
+    "./flutter": "./dist/flutter/haticons.dart",
+    "./iconify": "./dist/iconify/haticons.json",
     "./css": "./dist/css/haticons.min.css",
     "./css/haticons.css": "./dist/css/haticons.css",
     "./css/haticons.min.css": "./dist/css/haticons.min.css",
@@ -144,5 +176,8 @@
     "ttf2woff": "^3.0.0",
     "vue": "^3.5.44",
     "woff2": "^1.0.0"
+  },
+  "overrides": {
+    "glob": ">=14.0.6"
   }
 }
