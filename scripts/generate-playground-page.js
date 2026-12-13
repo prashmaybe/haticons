@@ -71,7 +71,7 @@ ${getNavbar('playground')}
                             <!-- Icon Selection Quick Dropdown -->
                             <div class="mb-2">
                                 <label class="form-label text-xs fw-semibold text-muted text-uppercase tracking-wider mb-1">Select Icon:</label>
-                                <select class="form-select form-select-sm rounded-pill" id="pgIconSelect">
+                                <select class="form-select form-select-sm rounded-pill" id="pgIconSelect" aria-label="Select icon">
                                     <option value="haticons">hi-haticons (Logo)</option>
                                     <option value="claude">hi-claude (AI Brand)</option>
                                     <option value="gemini">hi-gemini (AI Brand)</option>
@@ -96,7 +96,7 @@ ${getNavbar('playground')}
                                     <span class="fw-semibold text-uppercase tracking-wider">Icon Size:</span>
                                     <strong id="pgSizeVal" class="text-primary font-monospace">64px</strong>
                                 </div>
-                                <input type="range" class="form-range" id="pgSizeRange" min="16" max="112" value="64" step="4">
+                                <input type="range" class="form-range" id="pgSizeRange" min="16" max="112" value="64" step="4" aria-label="Icon size">
                             </div>
 
                             <!-- Color Controls -->
@@ -106,7 +106,7 @@ ${getNavbar('playground')}
                                     <span id="pgColorHex" class="font-monospace text-dark">#7c3aed</span>
                                 </div>
                                 <div class="d-flex align-items-center gap-1 mb-2">
-                                    <input type="color" class="form-control form-control-color border rounded-3 p-1" id="pgColorPicker" value="#7c3aed" style="width: 48px; height: 38px;">
+                                    <input type="color" class="form-control form-control-color border rounded-3 p-1" id="pgColorPicker" value="#7c3aed" style="width: 48px; height: 38px;" aria-label="Icon color">
                                     <div class="quick-colors-grid flex-grow-1">
                                         <button type="button" class="btn p-0 rounded-circle quick-color pg-color-btn" style="background:#7c3aed;" data-color="#7c3aed" title="Purple"></button>
                                         <button type="button" class="btn p-0 rounded-circle quick-color pg-color-btn" style="background:#0284c7;" data-color="#0284c7" title="Sky Blue"></button>

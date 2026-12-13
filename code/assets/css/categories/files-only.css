@@ -103,3 +103,24 @@
 .hi-save-file-sharp:before {
   content: "\e969";
 }
+
+.hi-file-text:before,
+.hi-file-text-fill:before,
+.hi-file-text-outline:before,
+.hi-file-text-sharp:before {
+  content: "\f21b";
+}
+
+.hi-folder-open:before,
+.hi-folder-open-fill:before,
+.hi-folder-open-outline:before,
+.hi-folder-open-sharp:before {
+  content: "\f21c";
+}
+
+.hi-folder-plus:before,
+.hi-folder-plus-fill:before,
+.hi-folder-plus-outline:before,
+.hi-folder-plus-sharp:before {
+  content: "\f21d";
+}

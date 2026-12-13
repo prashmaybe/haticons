@@ -268,13 +268,13 @@ ${iconGridCardsHtml}
                                     <span>Size:</span>
                                     <strong id="custSizeVal" class="text-dark">72px</strong>
                                 </div>
-                                <input type="range" class="form-range" id="custSizeRange" min="16" max="144" value="72" step="4">
+                                <input type="range" class="form-range" id="custSizeRange" min="16" max="144" value="72" step="4" aria-label="Icon size">
                             </div>
 
                             <!-- Color Picker & Quick Swatches -->
                             <div class="mb-2">
                                 <label class="form-label text-xs text-muted mb-1">Fill Color:</label>
-                                <input type="color" class="form-control form-control-color w-100 rounded-3 border p-1 mb-2" id="custColorPicker" value="#7c3aed" style="height: 38px;">
+                                <input type="color" class="form-control form-control-color w-100 rounded-3 border p-1 mb-2" id="custColorPicker" value="#7c3aed" style="height: 38px;" aria-label="Icon color">
                                 <label class="form-label text-xs text-muted mb-1 d-block">Quick Colors:</label>
                                 <div class="quick-colors-grid">
                                     <button type="button" class="btn p-0 rounded-circle quick-color" style="background:#7c3aed;" data-color="#7c3aed" title="Purple (#7c3aed)"></button>

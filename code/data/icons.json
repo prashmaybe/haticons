@@ -3418,5 +3418,491 @@
     "content": "\\f1ea",
     "name": "shadcn",
     "category": "brands"
+  },
+  {
+    "class": "hi-sliders",
+    "content": "\\f1ec",
+    "name": "sliders",
+    "category": "interface"
+  },
+  {
+    "class": "hi-more-vertical",
+    "content": "\\f1ed",
+    "name": "more-vertical",
+    "category": "interface"
+  },
+  {
+    "class": "hi-more-horizontal",
+    "content": "\\f1ee",
+    "name": "more-horizontal",
+    "category": "interface"
+  },
+  {
+    "class": "hi-save",
+    "content": "\\f1ef",
+    "name": "save",
+    "category": "interface"
+  },
+  {
+    "class": "hi-cut",
+    "content": "\\f1f0",
+    "name": "cut",
+    "category": "editor"
+  },
+  {
+    "class": "hi-unlink",
+    "content": "\\f1f1",
+    "name": "unlink",
+    "category": "interface"
+  },
+  {
+    "class": "hi-eye-off",
+    "content": "\\f1f2",
+    "name": "eye-off",
+    "category": "interface"
+  },
+  {
+    "class": "hi-bell-off",
+    "content": "\\f1f3",
+    "name": "bell-off",
+    "category": "feedback"
+  },
+  {
+    "class": "hi-paperclip",
+    "content": "\\f1f4",
+    "name": "paperclip",
+    "category": "interface"
+  },
+  {
+    "class": "hi-expand",
+    "content": "\\f1f5",
+    "name": "expand",
+    "category": "interface"
+  },
+  {
+    "class": "hi-compress",
+    "content": "\\f1f6",
+    "name": "compress",
+    "category": "interface"
+  },
+  {
+    "class": "hi-fullscreen",
+    "content": "\\f1f7",
+    "name": "fullscreen",
+    "category": "interface"
+  },
+  {
+    "class": "hi-sync",
+    "content": "\\f1f8",
+    "name": "sync",
+    "category": "interface"
+  },
+  {
+    "class": "hi-loader",
+    "content": "\\f1f9",
+    "name": "loader",
+    "category": "interface"
+  },
+  {
+    "class": "hi-contrast",
+    "content": "\\f1fa",
+    "name": "contrast",
+    "category": "interface"
+  },
+  {
+    "class": "hi-palette",
+    "content": "\\f1fb",
+    "name": "palette",
+    "category": "interface"
+  },
+  {
+    "class": "hi-brush",
+    "content": "\\f1fc",
+    "name": "brush",
+    "category": "interface"
+  },
+  {
+    "class": "hi-wand",
+    "content": "\\f1fd",
+    "name": "wand",
+    "category": "interface"
+  },
+  {
+    "class": "hi-fast-forward",
+    "content": "\\f1fe",
+    "name": "fast-forward",
+    "category": "interface"
+  },
+  {
+    "class": "hi-rewind",
+    "content": "\\f1ff",
+    "name": "rewind",
+    "category": "interface"
+  },
+  {
+    "class": "hi-skip-forward",
+    "content": "\\f200",
+    "name": "skip-forward",
+    "category": "interface"
+  },
+  {
+    "class": "hi-skip-back",
+    "content": "\\f201",
+    "name": "skip-back",
+    "category": "interface"
+  },
+  {
+    "class": "hi-volume-mute",
+    "content": "\\f202",
+    "name": "volume-mute",
+    "category": "media"
+  },
+  {
+    "class": "hi-volume-off",
+    "content": "\\f203",
+    "name": "volume-off",
+    "category": "media"
+  },
+  {
+    "class": "hi-mic-off",
+    "content": "\\f204",
+    "name": "mic-off",
+    "category": "media"
+  },
+  {
+    "class": "hi-video",
+    "content": "\\f205",
+    "name": "video",
+    "category": "media"
+  },
+  {
+    "class": "hi-video-off",
+    "content": "\\f206",
+    "name": "video-off",
+    "category": "media"
+  },
+  {
+    "class": "hi-headphones",
+    "content": "\\f207",
+    "name": "headphones",
+    "category": "devices"
+  },
+  {
+    "class": "hi-send",
+    "content": "\\f208",
+    "name": "send",
+    "category": "interface"
+  },
+  {
+    "class": "hi-comment",
+    "content": "\\f209",
+    "name": "comment",
+    "category": "interface"
+  },
+  {
+    "class": "hi-comments",
+    "content": "\\f20a",
+    "name": "comments",
+    "category": "interface"
+  },
+  {
+    "class": "hi-phone-call",
+    "content": "\\f20b",
+    "name": "phone-call",
+    "category": "devices"
+  },
+  {
+    "class": "hi-phone-off",
+    "content": "\\f20c",
+    "name": "phone-off",
+    "category": "devices"
+  },
+  {
+    "class": "hi-inbox",
+    "content": "\\f20d",
+    "name": "inbox",
+    "category": "interface"
+  },
+  {
+    "class": "hi-at",
+    "content": "\\f20e",
+    "name": "at",
+    "category": "interface"
+  },
+  {
+    "class": "hi-rss",
+    "content": "\\f20f",
+    "name": "rss",
+    "category": "interface"
+  },
+  {
+    "class": "hi-bluetooth",
+    "content": "\\f210",
+    "name": "bluetooth",
+    "category": "interface"
+  },
+  {
+    "class": "hi-bold",
+    "content": "\\f211",
+    "name": "bold",
+    "category": "interface"
+  },
+  {
+    "class": "hi-italic",
+    "content": "\\f212",
+    "name": "italic",
+    "category": "interface"
+  },
+  {
+    "class": "hi-underline",
+    "content": "\\f213",
+    "name": "underline",
+    "category": "interface"
+  },
+  {
+    "class": "hi-strikethrough",
+    "content": "\\f214",
+    "name": "strikethrough",
+    "category": "interface"
+  },
+  {
+    "class": "hi-list",
+    "content": "\\f215",
+    "name": "list",
+    "category": "editor"
+  },
+  {
+    "class": "hi-list-ul",
+    "content": "\\f216",
+    "name": "list-ul",
+    "category": "editor"
+  },
+  {
+    "class": "hi-list-ol",
+    "content": "\\f217",
+    "name": "list-ol",
+    "category": "editor"
+  },
+  {
+    "class": "hi-quote",
+    "content": "\\f218",
+    "name": "quote",
+    "category": "interface"
+  },
+  {
+    "class": "hi-table",
+    "content": "\\f219",
+    "name": "table",
+    "category": "interface"
+  },
+  {
+    "class": "hi-columns",
+    "content": "\\f21a",
+    "name": "columns",
+    "category": "interface"
+  },
+  {
+    "class": "hi-file-text",
+    "content": "\\f21b",
+    "name": "file-text",
+    "category": "files"
+  },
+  {
+    "class": "hi-folder-open",
+    "content": "\\f21c",
+    "name": "folder-open",
+    "category": "files"
+  },
+  {
+    "class": "hi-folder-plus",
+    "content": "\\f21d",
+    "name": "folder-plus",
+    "category": "files"
+  },
+  {
+    "class": "hi-zip",
+    "content": "\\f21e",
+    "name": "zip",
+    "category": "interface"
+  },
+  {
+    "class": "hi-dollar",
+    "content": "\\f21f",
+    "name": "dollar",
+    "category": "interface"
+  },
+  {
+    "class": "hi-euro",
+    "content": "\\f220",
+    "name": "euro",
+    "category": "interface"
+  },
+  {
+    "class": "hi-pound",
+    "content": "\\f221",
+    "name": "pound",
+    "category": "interface"
+  },
+  {
+    "class": "hi-rupee",
+    "content": "\\f222",
+    "name": "rupee",
+    "category": "interface"
+  },
+  {
+    "class": "hi-receipt",
+    "content": "\\f223",
+    "name": "receipt",
+    "category": "interface"
+  },
+  {
+    "class": "hi-invoice",
+    "content": "\\f224",
+    "name": "invoice",
+    "category": "interface"
+  },
+  {
+    "class": "hi-barcode",
+    "content": "\\f225",
+    "name": "barcode",
+    "category": "editor"
+  },
+  {
+    "class": "hi-qr-code",
+    "content": "\\f226",
+    "name": "qr-code",
+    "category": "editor"
+  },
+  {
+    "class": "hi-gift",
+    "content": "\\f227",
+    "name": "gift",
+    "category": "interface"
+  },
+  {
+    "class": "hi-percent",
+    "content": "\\f228",
+    "name": "percent",
+    "category": "interface"
+  },
+  {
+    "class": "hi-truck",
+    "content": "\\f229",
+    "name": "truck",
+    "category": "interface"
+  },
+  {
+    "class": "hi-package",
+    "content": "\\f22a",
+    "name": "package",
+    "category": "interface"
+  },
+  {
+    "class": "hi-box",
+    "content": "\\f22b",
+    "name": "box",
+    "category": "interface"
+  },
+  {
+    "class": "hi-laptop",
+    "content": "\\f22c",
+    "name": "laptop",
+    "category": "interface"
+  },
+  {
+    "class": "hi-desktop",
+    "content": "\\f22d",
+    "name": "desktop",
+    "category": "interface"
+  },
+  {
+    "class": "hi-tablet",
+    "content": "\\f22e",
+    "name": "tablet",
+    "category": "interface"
+  },
+  {
+    "class": "hi-smartphone",
+    "content": "\\f22f",
+    "name": "smartphone",
+    "category": "devices"
+  },
+  {
+    "class": "hi-tv",
+    "content": "\\f230",
+    "name": "tv",
+    "category": "interface"
+  },
+  {
+    "class": "hi-printer",
+    "content": "\\f231",
+    "name": "printer",
+    "category": "interface"
+  },
+  {
+    "class": "hi-keyboard",
+    "content": "\\f232",
+    "name": "keyboard",
+    "category": "security"
+  },
+  {
+    "class": "hi-mouse",
+    "content": "\\f233",
+    "name": "mouse",
+    "category": "interface"
+  },
+  {
+    "class": "hi-map-pin",
+    "content": "\\f234",
+    "name": "map-pin",
+    "category": "navigation"
+  },
+  {
+    "class": "hi-compass",
+    "content": "\\f235",
+    "name": "compass",
+    "category": "navigation"
+  },
+  {
+    "class": "hi-navigation",
+    "content": "\\f236",
+    "name": "navigation",
+    "category": "navigation"
+  },
+  {
+    "class": "hi-stopwatch",
+    "content": "\\f237",
+    "name": "stopwatch",
+    "category": "media"
+  },
+  {
+    "class": "hi-timer",
+    "content": "\\f238",
+    "name": "timer",
+    "category": "time"
+  },
+  {
+    "class": "hi-x",
+    "content": "\\f239",
+    "name": "x",
+    "category": "interface"
+  },
+  {
+    "class": "hi-youtube",
+    "content": "\\f23a",
+    "name": "youtube",
+    "category": "interface"
+  },
+  {
+    "class": "hi-linux",
+    "content": "\\f23b",
+    "name": "linux",
+    "category": "interface"
+  },
+  {
+    "class": "hi-safari",
+    "content": "\\f23c",
+    "name": "safari",
+    "category": "interface"
   }
 ]

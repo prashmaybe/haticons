@@ -168,7 +168,7 @@
     <div class="container pt-3">
         <div class="row g-5">
             <!-- Sidebar Table of Contents -->
-            <aside class="col-12 col-lg-3">
+            <aside class="col-12 col-lg-3 mb-2">
                 <div class="sticky-top sticky-top-nav">
                     <div class="card p-1 rounded-4 border bg-white shadow-xs">
                         <div class="text-xs fw-bold text-muted text-uppercase tracking-wider mb-2 px-1">
@@ -214,7 +214,7 @@
                                 12. Cross-Platform &amp; Native Apps
                             </a>
                         </nav>
-                        <hr class="my-3">
+                        <hr class="my-31">
                         <a href="/reference.html"
                             class="btn btn-outline-primary btn-sm rounded-pill w-100 d-inline-flex align-items-center justify-content-center gap-1">
                             <i class="hi-document"></i>
@@ -909,7 +909,7 @@ $hi-prefix: "hi-";
                         <div class="input-group">
                             <span class="input-group-text bg-light border-end-0"><i
                                     class="hi-search text-muted"></i></span>
-                            <input type="text" class="form-control border-start-0" placeholder="Search icons...">
+                            <input type="text" class="form-control border-start-0" placeholder="Search icons..." aria-label="Search icons">
                         </div>
                     </div>
 
@@ -921,7 +921,7 @@ $hi-prefix: "hi-";
                                     data-title="Haticons + boodoo - Search Input Group" data-html='<div class="p-4" style="max-width: 400px;">
   <div class="input-group">
     <span class="input-group-text bg-light border-end-0"><i class="hi-search text-muted"></i></span>
-    <input type="text" class="form-control border-start-0" placeholder="Search icons...">
+    <input type="text" class="form-control border-start-0" placeholder="Search icons..." aria-label="Search icons">
   </div>
 </div>'>
                                     <i class="hi-play"></i>
@@ -1246,13 +1246,13 @@ console<span class="code-token-punct">.</span>log<span class="code-token-punct">
 
                     <h6 class="text-xs fw-bold text-muted text-uppercase tracking-wider mb-2">CLI / npm Command:</h6>
                     <div class="input-group input-group-sm mb-3">
-                        <input type="text" id="subsetCliCmd" class="form-control font-monospace text-xs" readonly>
+                        <input type="text" id="subsetCliCmd" class="form-control font-monospace text-xs" aria-label="Subset CLI command" readonly>
                         <button class="btn btn-outline-secondary" type="button" id="copySubsetCliBtn">Copy</button>
                     </div>
 
                     <h6 class="text-xs fw-bold text-muted text-uppercase tracking-wider mb-2">Standalone Subset CSS:
                     </h6>
-                    <textarea id="subsetCssOutput" class="form-control font-monospace text-xs mb-3" rows="4"
+                    <textarea id="subsetCssOutput" class="form-control font-monospace text-xs mb-3" rows="4" aria-label="Subset CSS output"
                         readonly></textarea>
 
                     <div class="d-flex justify-content-between align-items-center">

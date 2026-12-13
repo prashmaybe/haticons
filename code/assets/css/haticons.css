@@ -2906,6 +2906,34 @@
   content: "\f1cc";
 }
 
+.hi-headphones:before,
+.hi-headphones-fill:before,
+.hi-headphones-outline:before,
+.hi-headphones-sharp:before {
+  content: "\f207";
+}
+
+.hi-phone-call:before,
+.hi-phone-call-fill:before,
+.hi-phone-call-outline:before,
+.hi-phone-call-sharp:before {
+  content: "\f20b";
+}
+
+.hi-phone-off:before,
+.hi-phone-off-fill:before,
+.hi-phone-off-outline:before,
+.hi-phone-off-sharp:before {
+  content: "\f20c";
+}
+
+.hi-smartphone:before,
+.hi-smartphone-fill:before,
+.hi-smartphone-outline:before,
+.hi-smartphone-sharp:before {
+  content: "\f22f";
+}
+
 .hi-arrow-bottom:before,
 .hi-arrow-bottom-fill:before,
 .hi-arrow-bottom-outline:before,
@@ -3171,6 +3199,48 @@
   content: "\f1d2";
 }
 
+.hi-cut:before,
+.hi-cut-fill:before,
+.hi-cut-outline:before,
+.hi-cut-sharp:before {
+  content: "\f1f0";
+}
+
+.hi-list:before,
+.hi-list-fill:before,
+.hi-list-outline:before,
+.hi-list-sharp:before {
+  content: "\f215";
+}
+
+.hi-list-ul:before,
+.hi-list-ul-fill:before,
+.hi-list-ul-outline:before,
+.hi-list-ul-sharp:before {
+  content: "\f216";
+}
+
+.hi-list-ol:before,
+.hi-list-ol-fill:before,
+.hi-list-ol-outline:before,
+.hi-list-ol-sharp:before {
+  content: "\f217";
+}
+
+.hi-barcode:before,
+.hi-barcode-fill:before,
+.hi-barcode-outline:before,
+.hi-barcode-sharp:before {
+  content: "\f225";
+}
+
+.hi-qr-code:before,
+.hi-qr-code-fill:before,
+.hi-qr-code-outline:before,
+.hi-qr-code-sharp:before {
+  content: "\f226";
+}
+
 .hi-bell1:before,
 .hi-bell1-fill:before,
 .hi-bell1-outline:before,
@@ -3366,6 +3436,13 @@
   content: "\f1d6";
 }
 
+.hi-bell-off:before,
+.hi-bell-off-fill:before,
+.hi-bell-off-outline:before,
+.hi-bell-off-sharp:before {
+  content: "\f1f3";
+}
+
 .hi-folder1:before,
 .hi-folder1-fill:before,
 .hi-folder1-outline:before,
@@ -3470,6 +3547,27 @@
 .hi-save-file-outline:before,
 .hi-save-file-sharp:before {
   content: "\e969";
+}
+
+.hi-file-text:before,
+.hi-file-text-fill:before,
+.hi-file-text-outline:before,
+.hi-file-text-sharp:before {
+  content: "\f21b";
+}
+
+.hi-folder-open:before,
+.hi-folder-open-fill:before,
+.hi-folder-open-outline:before,
+.hi-folder-open-sharp:before {
+  content: "\f21c";
+}
+
+.hi-folder-plus:before,
+.hi-folder-plus-fill:before,
+.hi-folder-plus-outline:before,
+.hi-folder-plus-sharp:before {
+  content: "\f21d";
 }
 
 .hi-blob:before,
@@ -4210,6 +4308,398 @@
   content: "\f1d4";
 }
 
+.hi-sliders:before,
+.hi-sliders-fill:before,
+.hi-sliders-outline:before,
+.hi-sliders-sharp:before {
+  content: "\f1ec";
+}
+
+.hi-more-vertical:before,
+.hi-more-vertical-fill:before,
+.hi-more-vertical-outline:before,
+.hi-more-vertical-sharp:before {
+  content: "\f1ed";
+}
+
+.hi-more-horizontal:before,
+.hi-more-horizontal-fill:before,
+.hi-more-horizontal-outline:before,
+.hi-more-horizontal-sharp:before {
+  content: "\f1ee";
+}
+
+.hi-save:before,
+.hi-save-fill:before,
+.hi-save-outline:before,
+.hi-save-sharp:before {
+  content: "\f1ef";
+}
+
+.hi-unlink:before,
+.hi-unlink-fill:before,
+.hi-unlink-outline:before,
+.hi-unlink-sharp:before {
+  content: "\f1f1";
+}
+
+.hi-eye-off:before,
+.hi-eye-off-fill:before,
+.hi-eye-off-outline:before,
+.hi-eye-off-sharp:before {
+  content: "\f1f2";
+}
+
+.hi-paperclip:before,
+.hi-paperclip-fill:before,
+.hi-paperclip-outline:before,
+.hi-paperclip-sharp:before {
+  content: "\f1f4";
+}
+
+.hi-expand:before,
+.hi-expand-fill:before,
+.hi-expand-outline:before,
+.hi-expand-sharp:before {
+  content: "\f1f5";
+}
+
+.hi-compress:before,
+.hi-compress-fill:before,
+.hi-compress-outline:before,
+.hi-compress-sharp:before {
+  content: "\f1f6";
+}
+
+.hi-fullscreen:before,
+.hi-fullscreen-fill:before,
+.hi-fullscreen-outline:before,
+.hi-fullscreen-sharp:before {
+  content: "\f1f7";
+}
+
+.hi-sync:before,
+.hi-sync-fill:before,
+.hi-sync-outline:before,
+.hi-sync-sharp:before {
+  content: "\f1f8";
+}
+
+.hi-loader:before,
+.hi-loader-fill:before,
+.hi-loader-outline:before,
+.hi-loader-sharp:before {
+  content: "\f1f9";
+}
+
+.hi-contrast:before,
+.hi-contrast-fill:before,
+.hi-contrast-outline:before,
+.hi-contrast-sharp:before {
+  content: "\f1fa";
+}
+
+.hi-palette:before,
+.hi-palette-fill:before,
+.hi-palette-outline:before,
+.hi-palette-sharp:before {
+  content: "\f1fb";
+}
+
+.hi-brush:before,
+.hi-brush-fill:before,
+.hi-brush-outline:before,
+.hi-brush-sharp:before {
+  content: "\f1fc";
+}
+
+.hi-wand:before,
+.hi-wand-fill:before,
+.hi-wand-outline:before,
+.hi-wand-sharp:before {
+  content: "\f1fd";
+}
+
+.hi-fast-forward:before,
+.hi-fast-forward-fill:before,
+.hi-fast-forward-outline:before,
+.hi-fast-forward-sharp:before {
+  content: "\f1fe";
+}
+
+.hi-rewind:before,
+.hi-rewind-fill:before,
+.hi-rewind-outline:before,
+.hi-rewind-sharp:before {
+  content: "\f1ff";
+}
+
+.hi-skip-forward:before,
+.hi-skip-forward-fill:before,
+.hi-skip-forward-outline:before,
+.hi-skip-forward-sharp:before {
+  content: "\f200";
+}
+
+.hi-skip-back:before,
+.hi-skip-back-fill:before,
+.hi-skip-back-outline:before,
+.hi-skip-back-sharp:before {
+  content: "\f201";
+}
+
+.hi-send:before,
+.hi-send-fill:before,
+.hi-send-outline:before,
+.hi-send-sharp:before {
+  content: "\f208";
+}
+
+.hi-comment:before,
+.hi-comment-fill:before,
+.hi-comment-outline:before,
+.hi-comment-sharp:before {
+  content: "\f209";
+}
+
+.hi-comments:before,
+.hi-comments-fill:before,
+.hi-comments-outline:before,
+.hi-comments-sharp:before {
+  content: "\f20a";
+}
+
+.hi-inbox:before,
+.hi-inbox-fill:before,
+.hi-inbox-outline:before,
+.hi-inbox-sharp:before {
+  content: "\f20d";
+}
+
+.hi-at:before,
+.hi-at-fill:before,
+.hi-at-outline:before,
+.hi-at-sharp:before {
+  content: "\f20e";
+}
+
+.hi-rss:before,
+.hi-rss-fill:before,
+.hi-rss-outline:before,
+.hi-rss-sharp:before {
+  content: "\f20f";
+}
+
+.hi-bluetooth:before,
+.hi-bluetooth-fill:before,
+.hi-bluetooth-outline:before,
+.hi-bluetooth-sharp:before {
+  content: "\f210";
+}
+
+.hi-bold:before,
+.hi-bold-fill:before,
+.hi-bold-outline:before,
+.hi-bold-sharp:before {
+  content: "\f211";
+}
+
+.hi-italic:before,
+.hi-italic-fill:before,
+.hi-italic-outline:before,
+.hi-italic-sharp:before {
+  content: "\f212";
+}
+
+.hi-underline:before,
+.hi-underline-fill:before,
+.hi-underline-outline:before,
+.hi-underline-sharp:before {
+  content: "\f213";
+}
+
+.hi-strikethrough:before,
+.hi-strikethrough-fill:before,
+.hi-strikethrough-outline:before,
+.hi-strikethrough-sharp:before {
+  content: "\f214";
+}
+
+.hi-quote:before,
+.hi-quote-fill:before,
+.hi-quote-outline:before,
+.hi-quote-sharp:before {
+  content: "\f218";
+}
+
+.hi-table:before,
+.hi-table-fill:before,
+.hi-table-outline:before,
+.hi-table-sharp:before {
+  content: "\f219";
+}
+
+.hi-columns:before,
+.hi-columns-fill:before,
+.hi-columns-outline:before,
+.hi-columns-sharp:before {
+  content: "\f21a";
+}
+
+.hi-zip:before,
+.hi-zip-fill:before,
+.hi-zip-outline:before,
+.hi-zip-sharp:before {
+  content: "\f21e";
+}
+
+.hi-dollar:before,
+.hi-dollar-fill:before,
+.hi-dollar-outline:before,
+.hi-dollar-sharp:before {
+  content: "\f21f";
+}
+
+.hi-euro:before,
+.hi-euro-fill:before,
+.hi-euro-outline:before,
+.hi-euro-sharp:before {
+  content: "\f220";
+}
+
+.hi-pound:before,
+.hi-pound-fill:before,
+.hi-pound-outline:before,
+.hi-pound-sharp:before {
+  content: "\f221";
+}
+
+.hi-rupee:before,
+.hi-rupee-fill:before,
+.hi-rupee-outline:before,
+.hi-rupee-sharp:before {
+  content: "\f222";
+}
+
+.hi-receipt:before,
+.hi-receipt-fill:before,
+.hi-receipt-outline:before,
+.hi-receipt-sharp:before {
+  content: "\f223";
+}
+
+.hi-invoice:before,
+.hi-invoice-fill:before,
+.hi-invoice-outline:before,
+.hi-invoice-sharp:before {
+  content: "\f224";
+}
+
+.hi-gift:before,
+.hi-gift-fill:before,
+.hi-gift-outline:before,
+.hi-gift-sharp:before {
+  content: "\f227";
+}
+
+.hi-percent:before,
+.hi-percent-fill:before,
+.hi-percent-outline:before,
+.hi-percent-sharp:before {
+  content: "\f228";
+}
+
+.hi-truck:before,
+.hi-truck-fill:before,
+.hi-truck-outline:before,
+.hi-truck-sharp:before {
+  content: "\f229";
+}
+
+.hi-package:before,
+.hi-package-fill:before,
+.hi-package-outline:before,
+.hi-package-sharp:before {
+  content: "\f22a";
+}
+
+.hi-box:before,
+.hi-box-fill:before,
+.hi-box-outline:before,
+.hi-box-sharp:before {
+  content: "\f22b";
+}
+
+.hi-laptop:before,
+.hi-laptop-fill:before,
+.hi-laptop-outline:before,
+.hi-laptop-sharp:before {
+  content: "\f22c";
+}
+
+.hi-desktop:before,
+.hi-desktop-fill:before,
+.hi-desktop-outline:before,
+.hi-desktop-sharp:before {
+  content: "\f22d";
+}
+
+.hi-tablet:before,
+.hi-tablet-fill:before,
+.hi-tablet-outline:before,
+.hi-tablet-sharp:before {
+  content: "\f22e";
+}
+
+.hi-tv:before,
+.hi-tv-fill:before,
+.hi-tv-outline:before,
+.hi-tv-sharp:before {
+  content: "\f230";
+}
+
+.hi-printer:before,
+.hi-printer-fill:before,
+.hi-printer-outline:before,
+.hi-printer-sharp:before {
+  content: "\f231";
+}
+
+.hi-mouse:before,
+.hi-mouse-fill:before,
+.hi-mouse-outline:before,
+.hi-mouse-sharp:before {
+  content: "\f233";
+}
+
+.hi-x:before,
+.hi-x-fill:before,
+.hi-x-outline:before,
+.hi-x-sharp:before {
+  content: "\f239";
+}
+
+.hi-youtube:before,
+.hi-youtube-fill:before,
+.hi-youtube-outline:before,
+.hi-youtube-sharp:before {
+  content: "\f23a";
+}
+
+.hi-linux:before,
+.hi-linux-fill:before,
+.hi-linux-outline:before,
+.hi-linux-sharp:before {
+  content: "\f23b";
+}
+
+.hi-safari:before,
+.hi-safari-fill:before,
+.hi-safari-outline:before,
+.hi-safari-sharp:before {
+  content: "\f23c";
+}
+
 .hi-play:before,
 .hi-play-fill:before,
 .hi-play-outline:before,
@@ -4319,6 +4809,48 @@
   content: "\f1c5";
 }
 
+.hi-volume-mute:before,
+.hi-volume-mute-fill:before,
+.hi-volume-mute-outline:before,
+.hi-volume-mute-sharp:before {
+  content: "\f202";
+}
+
+.hi-volume-off:before,
+.hi-volume-off-fill:before,
+.hi-volume-off-outline:before,
+.hi-volume-off-sharp:before {
+  content: "\f203";
+}
+
+.hi-mic-off:before,
+.hi-mic-off-fill:before,
+.hi-mic-off-outline:before,
+.hi-mic-off-sharp:before {
+  content: "\f204";
+}
+
+.hi-video:before,
+.hi-video-fill:before,
+.hi-video-outline:before,
+.hi-video-sharp:before {
+  content: "\f205";
+}
+
+.hi-video-off:before,
+.hi-video-off-fill:before,
+.hi-video-off-outline:before,
+.hi-video-off-sharp:before {
+  content: "\f206";
+}
+
+.hi-stopwatch:before,
+.hi-stopwatch-fill:before,
+.hi-stopwatch-outline:before,
+.hi-stopwatch-sharp:before {
+  content: "\f237";
+}
+
 .hi-map:before,
 .hi-map-fill:before,
 .hi-map-outline:before,
@@ -4380,6 +4912,27 @@
 .hi-pinned-outline:before,
 .hi-pinned-sharp:before {
   content: "\e95d";
+}
+
+.hi-map-pin:before,
+.hi-map-pin-fill:before,
+.hi-map-pin-outline:before,
+.hi-map-pin-sharp:before {
+  content: "\f234";
+}
+
+.hi-compass:before,
+.hi-compass-fill:before,
+.hi-compass-outline:before,
+.hi-compass-sharp:before {
+  content: "\f235";
+}
+
+.hi-navigation:before,
+.hi-navigation-fill:before,
+.hi-navigation-outline:before,
+.hi-navigation-sharp:before {
+  content: "\f236";
 }
 
 .hi-block:before,
@@ -4456,6 +5009,13 @@
   content: "\f1ce";
 }
 
+.hi-keyboard:before,
+.hi-keyboard-fill:before,
+.hi-keyboard-outline:before,
+.hi-keyboard-sharp:before {
+  content: "\f232";
+}
+
 .hi-calendar1:before,
 .hi-calendar1-fill:before,
 .hi-calendar1-outline:before,
@@ -4511,6 +5071,13 @@
 .hi-history-outline:before,
 .hi-history-sharp:before {
   content: "\f1d5";
+}
+
+.hi-timer:before,
+.hi-timer-fill:before,
+.hi-timer-outline:before,
+.hi-timer-sharp:before {
+  content: "\f238";
 }
 
 .hi-doctor:before,

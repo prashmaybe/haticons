@@ -240,3 +240,24 @@
 .hi-pinned-sharp:before {
   content: "\e95d";
 }
+
+.hi-map-pin:before,
+.hi-map-pin-fill:before,
+.hi-map-pin-outline:before,
+.hi-map-pin-sharp:before {
+  content: "\f234";
+}
+
+.hi-compass:before,
+.hi-compass-fill:before,
+.hi-compass-outline:before,
+.hi-compass-sharp:before {
+  content: "\f235";
+}
+
+.hi-navigation:before,
+.hi-navigation-fill:before,
+.hi-navigation-outline:before,
+.hi-navigation-sharp:before {
+  content: "\f236";
+}

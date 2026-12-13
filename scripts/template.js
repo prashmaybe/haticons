@@ -271,12 +271,12 @@ function getSubsetModal() {
                     
                     <h6 class="text-xs fw-bold text-muted text-uppercase tracking-wider mb-2">CLI / npm Command:</h6>
                     <div class="input-group input-group-sm mb-3">
-                        <input type="text" id="subsetCliCmd" class="form-control font-monospace text-xs" readonly>
+                        <input type="text" id="subsetCliCmd" class="form-control font-monospace text-xs" aria-label="Subset CLI command" readonly>
                         <button class="btn btn-outline-secondary" type="button" id="copySubsetCliBtn">Copy</button>
                     </div>
 
                     <h6 class="text-xs fw-bold text-muted text-uppercase tracking-wider mb-2">Standalone Subset CSS:</h6>
-                    <textarea id="subsetCssOutput" class="form-control font-monospace text-xs mb-3" rows="4" readonly></textarea>
+                    <textarea id="subsetCssOutput" class="form-control font-monospace text-xs mb-3" rows="4" aria-label="Subset CSS output" readonly></textarea>
 
                     <div class="d-flex justify-content-between align-items-center">
                         <button type="button" class="btn btn-sm btn-outline-danger rounded-pill px-1" id="clearSubsetTrayBtn">
