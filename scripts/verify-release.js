@@ -188,6 +188,43 @@ try {
   assert(false, `npm pack dry-run failed: ${e.message}`);
 }
 
+// 8. Multi-Platform Packages & Website Accessibility
+console.log(`\n[Suite 8: Multi-Platform Packages & Website Accessibility]`);
+const DIST_DIR = path.join(ROOT_DIR, 'dist');
+assert(fs.existsSync(path.join(DIST_DIR, 'svelte', 'Haticon.svelte')), 'Svelte component dist/svelte/Haticon.svelte exists');
+assert(fs.existsSync(path.join(DIST_DIR, 'svelte', 'index.d.ts')), 'Svelte TypeScript declaration dist/svelte/index.d.ts exists');
+assert(fs.existsSync(path.join(DIST_DIR, 'solid', 'index.mjs')) && fs.existsSync(path.join(DIST_DIR, 'solid', 'index.d.ts')), 'SolidJS package & types exist');
+assert(fs.existsSync(path.join(DIST_DIR, 'angular', 'index.mjs')) && fs.existsSync(path.join(DIST_DIR, 'angular', 'index.d.ts')), 'Angular package & types exist');
+assert(fs.existsSync(path.join(DIST_DIR, 'wc', 'index.mjs')) && fs.existsSync(path.join(DIST_DIR, 'wc', 'index.d.ts')), 'Web Components package & types exist');
+assert(fs.existsSync(path.join(DIST_DIR, 'react-native', 'index.js')) && fs.existsSync(path.join(DIST_DIR, 'react-native', 'index.d.ts')), 'React Native package & types exist');
+
+const dartFile = path.join(DIST_DIR, 'flutter', 'haticons.dart');
+assert(fs.existsSync(dartFile), 'Flutter/Dart dist/flutter/haticons.dart exists');
+if (fs.existsSync(dartFile)) {
+  const dartSrc = fs.readFileSync(dartFile, 'utf8');
+  const dartMatches = dartSrc.match(/static const IconData /g) || [];
+  assert(dartMatches.length === 651, `Flutter Haticons class defines 651 IconData constants (found: ${dartMatches.length})`);
+}
+
+const iconifyFile = path.join(DIST_DIR, 'iconify', 'haticons.json');
+assert(fs.existsSync(iconifyFile), 'Iconify JSON dist/iconify/haticons.json exists');
+if (fs.existsSync(iconifyFile)) {
+  const iconifyData = JSON.parse(fs.readFileSync(iconifyFile, 'utf8'));
+  assert(iconifyData.prefix === 'hi' && Object.keys(iconifyData.icons).length === 651, 'Iconify JSON has prefix "hi" and 651 icons');
+}
+
+const codeDir = path.join(ROOT_DIR, 'code');
+let unlabeledFormFields = 0;
+for (const f of fs.readdirSync(codeDir)) {
+  if (!f.endsWith('.html')) continue;
+  const html = fs.readFileSync(path.join(codeDir, f), 'utf8');
+  const fields = html.match(/<(input|select|textarea)\b[^>]*>/gi) || [];
+  for (const field of fields) {
+    if (!/aria-label=|aria-labelledby=/i.test(field)) unlabeledFormFields++;
+  }
+}
+assert(unlabeledFormFields === 0, `All form fields in code/*.html have aria-label (unlabeled: ${unlabeledFormFields})`);
+
 console.log(`\n======================================================`);
 if (failures.length > 0) {
   console.error(`🚨 RELEASE VERIFICATION FAILED: ${failures.length} errors found.`);
