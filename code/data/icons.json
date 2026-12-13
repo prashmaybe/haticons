@@ -3904,5 +3904,65 @@
     "content": "\\f23c",
     "name": "safari",
     "category": "interface"
+  },
+  {
+    "class": "hi-dashboard",
+    "content": "\\f23d",
+    "name": "dashboard",
+    "category": "interface"
+  },
+  {
+    "class": "hi-dashboard-grid",
+    "content": "\\f23e",
+    "name": "dashboard-grid",
+    "category": "interface"
+  },
+  {
+    "class": "hi-analytics",
+    "content": "\\f23f",
+    "name": "analytics",
+    "category": "interface"
+  },
+  {
+    "class": "hi-gauge",
+    "content": "\\f240",
+    "name": "gauge",
+    "category": "interface"
+  },
+  {
+    "class": "hi-sidebar-left",
+    "content": "\\f241",
+    "name": "sidebar-left",
+    "category": "interface"
+  },
+  {
+    "class": "hi-layout-panels",
+    "content": "\\f242",
+    "name": "layout-panels",
+    "category": "interface"
+  },
+  {
+    "class": "hi-activity",
+    "content": "\\f243",
+    "name": "activity",
+    "category": "interface"
+  },
+  {
+    "class": "hi-trending-up",
+    "content": "\\f244",
+    "name": "trending-up",
+    "category": "interface"
+  },
+  {
+    "class": "hi-trending-down",
+    "content": "\\f245",
+    "name": "trending-down",
+    "category": "interface"
+  },
+  {
+    "class": "hi-widgets",
+    "content": "\\f246",
+    "name": "widgets",
+    "category": "interface"
   }
 ]
