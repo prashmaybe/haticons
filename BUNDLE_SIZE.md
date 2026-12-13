@@ -21,7 +21,7 @@
 
 | Asset / Bundle | Target Description | Raw Size | Gzip Size | Brotli Size |
 | :--- | :--- | :---: | :---: | :---: |
-| **Full Webfont (`haticons.woff2`)** | Complete 569-icon vector font | 104.04 KB | **104.08 KB** | 104.04 KB |
+| **Full Webfont (`haticons.woff2`)** | Complete 569-icon vector font | 104.04 KB | **104.06 KB** | 104.04 KB |
 | **Full CSS Minified (`haticons.min.css`)** | All 569 icon classes + utilities | 84.35 KB | **13.52 KB** | 9.99 KB |
 | **Core CSS (`core.min.css`)** | @font-face + base sizing & animations | 2.40 KB | **855 B** | 767 B |
 
