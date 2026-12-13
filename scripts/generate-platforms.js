@@ -358,7 +358,7 @@ const dartLines = [
   ''
 ];
 icons.forEach(icon => {
-  const codeHex = icon.content.replace('\\', '');
+  const codeHex = icon.content.replace(/\\/g, '');
   const dartName = toCamelCase(icon.name);
   dartLines.push(`  static const IconData ${dartName} = IconData(0x${codeHex}, fontFamily: _fontFamily);`);
 });
