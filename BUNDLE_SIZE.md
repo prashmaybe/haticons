@@ -1,6 +1,6 @@
 # Haticons Bundle Size & Performance Benchmark
 
-**Version**: 1.0.2  
+**Version**: 1.0.3  
 **Generated**: 2026-12-13  
 **Architecture**: Modular Category Subsets, Core Font Sharing, & Zero-Waste Tree-Shaking  
 
@@ -21,7 +21,7 @@
 
 | Asset / Bundle | Target Description | Raw Size | Gzip Size | Brotli Size |
 | :--- | :--- | :---: | :---: | :---: |
-| **Full Webfont (`haticons.woff2`)** | Complete 569-icon vector font | 104.04 KB | **104.06 KB** | 104.04 KB |
+| **Full Webfont (`haticons.woff2`)** | Complete 569-icon vector font | 104.04 KB | **104.08 KB** | 104.04 KB |
 | **Full CSS Minified (`haticons.min.css`)** | All 569 icon classes + utilities | 84.35 KB | **13.52 KB** | 9.99 KB |
 | **Core CSS (`core.min.css`)** | @font-face + base sizing & animations | 2.40 KB | **855 B** | 767 B |
 
@@ -86,14 +86,14 @@
 2. **For Multi-Category Web Applications**:
    Load `core.min.css` once, then import only required category glyphs:
    ```html
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.2/dist/css/core.min.css">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.2/dist/css/categories/commerce-only.min.css">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.2/dist/css/categories/interface-only.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.3/dist/css/core.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.3/dist/css/categories/commerce-only.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.3/dist/css/categories/interface-only.min.css">
    ```
 
 3. **For High-Traffic General Websites**:
    Use the compressed `haticons.min.css` and pre-connect your CDN:
    ```html
-   <link rel="preload" href="https://cdn.jsdelivr.net/npm/haticons@1.0.2/dist/fonts/haticons.woff2" as="font" type="font/woff2" crossorigin>
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.2/dist/css/haticons.min.css">
+   <link rel="preload" href="https://cdn.jsdelivr.net/npm/haticons@1.0.3/dist/fonts/haticons.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.3/dist/css/haticons.min.css">
    ```
