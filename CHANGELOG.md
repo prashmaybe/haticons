@@ -10,10 +10,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.4] - 2026-12-20
 
 ### Added
-- **Opera & Brave Browser Icons**: Added `opera` (`hi-opera`, `\f247`) and `brave` (`hi-brave`, `\f248`) vector icons under the `brands` category, bringing the total to **663 unique icons** and **104 aliases**.
+- **10 Dashboard, Analytics & Layout Icons (`\f23d`–`\f246`)**: Added `dashboard`, `dashboard-grid`, `analytics`, `gauge`, `sidebar-left`, `layout-panels`, `activity`, `trending-up`, `trending-down`, and `widgets` under the `interface` category (`651` → `661` unique icons).
+- **Opera & Brave Browser Icons (`\f247`–`\f248`)**: Added `opera` (`hi-opera`, `\f247`) and `brave` (`hi-brave`, `\f248`) vector icons under the `brands` category, bringing the total to **663 unique icons** and **104 aliases**.
+- **Webfont & Bundle Size Updates**: Recompiled and committed updated webfont assets (`haticons.woff2`, `haticons.woff`, `haticons.ttf`, `haticons.eot`, `haticons.svg`) and refreshed `BUNDLE_SIZE.md` metrics.
 
 ### Changed
-- **Safari Categorization**: Moved the existing `safari` (`hi-safari`, `\f23c`) icon from `interface` to the `brands` category alongside `chrome`, `firefox`, and `edge`.
+- **Safari Categorization**: Moved the existing `safari` (`hi-safari`, `\f23c`) icon from `interface` to the `brands` category alongside `chrome`, `firefox`, and `edge` (`brands`: `316` icons, `interface`: `159` icons).
+- **Documentation, Website & Release Manifests**: Updated version references from `1.0.3` to `1.0.4` across `package.json`, `README.md`, `PROVENANCE.md`, `code/changelogs.html`, `code/tutorial.html`, `scripts/bundle-size.js`, `scripts/generate-legal.js`, and `scripts/verify-release.js` (`53/53` checks passing), and regenerated all site pages, CSS/SCSS/LESS bundles, and multi-platform packages (React, Vue, Svelte, SolidJS, Angular, Web Components, React Native, Flutter/Dart, Iconify JSON).
 
 ## [1.0.3] - 2026-12-12
 
