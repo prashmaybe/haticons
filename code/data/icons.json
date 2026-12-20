@@ -3903,7 +3903,7 @@
     "class": "hi-safari",
     "content": "\\f23c",
     "name": "safari",
-    "category": "interface"
+    "category": "brands"
   },
   {
     "class": "hi-dashboard",
@@ -3964,5 +3964,17 @@
     "content": "\\f246",
     "name": "widgets",
     "category": "interface"
+  },
+  {
+    "class": "hi-opera",
+    "content": "\\f247",
+    "name": "opera",
+    "category": "brands"
+  },
+  {
+    "class": "hi-brave",
+    "content": "\\f248",
+    "name": "brave",
+    "category": "brands"
   }
 ]

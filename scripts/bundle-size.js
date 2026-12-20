@@ -75,7 +75,7 @@ function buildMarkdownSection(title, entries) {
 
 let doc = `# Haticons Bundle Size & Performance Benchmark
 
-**Version**: 1.0.3  
+**Version**: 1.0.4  
 **Generated**: ${new Date().toISOString().split('T')[0]}  
 **Architecture**: Modular Category Subsets, Core Font Sharing, & Zero-Waste Tree-Shaking  
 
@@ -113,16 +113,16 @@ doc += `---
 2. **For Multi-Category Web Applications**:
    Load \`core.min.css\` once, then import only required category glyphs:
    \`\`\`html
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.3/dist/css/core.min.css">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.3/dist/css/categories/commerce-only.min.css">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.3/dist/css/categories/interface-only.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/core.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/categories/commerce-only.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/categories/interface-only.min.css">
    \`\`\`
 
 3. **For High-Traffic General Websites**:
    Use the compressed \`haticons.min.css\` and pre-connect your CDN:
    \`\`\`html
-   <link rel="preload" href="https://cdn.jsdelivr.net/npm/haticons@1.0.3/dist/fonts/haticons.woff2" as="font" type="font/woff2" crossorigin>
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.3/dist/css/haticons.min.css">
+   <link rel="preload" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/fonts/haticons.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/haticons.min.css">
    \`\`\`
 `;
 

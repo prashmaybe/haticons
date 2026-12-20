@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.4] - 2026-12-20
+
+### Added
+- **Opera & Brave Browser Icons**: Added `opera` (`hi-opera`, `\f247`) and `brave` (`hi-brave`, `\f248`) vector icons under the `brands` category, bringing the total to **663 unique icons** and **104 aliases**.
+
+### Changed
+- **Safari Categorization**: Moved the existing `safari` (`hi-safari`, `\f23c`) icon from `interface` to the `brands` category alongside `chrome`, `firefox`, and `edge`.
+
 ## [1.0.3] - 2026-12-12
 
 ### Added

@@ -1121,13 +1121,6 @@
   content: "\f23b";
 }
 
-.hi-safari:before,
-.hi-safari-fill:before,
-.hi-safari-outline:before,
-.hi-safari-sharp:before {
-  content: "\f23c";
-}
-
 .hi-dashboard:before,
 .hi-dashboard-fill:before,
 .hi-dashboard-outline:before,
