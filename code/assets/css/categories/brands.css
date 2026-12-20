@@ -2568,3 +2568,24 @@
 .hi-shadcnui-sharp:before {
   content: "\f1ea";
 }
+
+.hi-safari:before,
+.hi-safari-fill:before,
+.hi-safari-outline:before,
+.hi-safari-sharp:before {
+  content: "\f23c";
+}
+
+.hi-opera:before,
+.hi-opera-fill:before,
+.hi-opera-outline:before,
+.hi-opera-sharp:before {
+  content: "\f247";
+}
+
+.hi-brave:before,
+.hi-brave-fill:before,
+.hi-brave-outline:before,
+.hi-brave-sharp:before {
+  content: "\f248";
+}

@@ -1,7 +1,7 @@
 # Haticons Asset Provenance & Intellectual Property Manifest
 
-**Version**: 1.0.3  
-**Published**: October 29, 2026  
+**Version**: 1.0.4  
+**Published**: December 20, 2026  
 **Maintainer**: [PebbleBenders](https://pebblebenders.com/)  
 **Framework Partner**: [boodoo CSS Framework](https://www.boodooframework.com/)  
 **Official Repository**: [github.com/prashmaybe/haticons](https://github.com/prashmaybe/haticons)  
@@ -17,7 +17,7 @@ Haticons is an open-source icon suite engineered for web, mobile, and desktop ap
 2. **Original Vector Artwork, Font Glyphs & Components (GPL-3.0 with Font & Asset Embedding Exception)**:
    All 256 original vector icons designed by PebbleBenders across the 13 general UI categories are distributed under GPL-3.0 supplemented with the **Font & Asset Embedding Exception** (detailed in Section 3). This explicitly ensures that embedding Haticons webfonts (`.woff2`, `.woff`, `.ttf`), SVGs, or framework components (`haticons/react`, `haticons/vue`) into proprietary, commercial, or closed-source applications does **not** subject the host application or its proprietary source code to copyleft or GPL obligations.
 3. **Third-Party Brand & Tech Stack Logos (Nominative Fair Use)**:
-   The 313 icons contained in the `brands` category are trademarks and registered trademarks of their respective owners. They are included strictly for nominative fair use and editorial identification by software developers (e.g., social links, third-party authentication buttons, technology badges). They are not owned by PebbleBenders and are not licensed under GPL-3.0.
+   The 316 icons contained in the `brands` category are trademarks and registered trademarks of their respective owners. They are included strictly for nominative fair use and editorial identification by software developers (e.g., social links, third-party authentication buttons, technology badges). They are not owned by PebbleBenders and are not licensed under GPL-3.0.
 
 ---
 
@@ -25,7 +25,7 @@ Haticons is an open-source icon suite engineered for web, mobile, and desktop ap
 
 | Category | Icon Count | Origin & Authorship | Applicable License | Commercial & Proprietary Usage |
 | :--- | :---: | :--- | :--- | :--- |
-| **`brands`** | 313 | Respective trademark owners / Public brand vectors | Nominative Fair Use / Trademark guidelines | Permitted for identification (OAuth, social links, tech stacks) |
+| **`brands`** | 316 | Respective trademark owners / Public brand vectors | Nominative Fair Use / Trademark guidelines | Permitted for identification (OAuth, social links, tech stacks) |
 | **`commerce`** | 18 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
 | **`communication`** | 11 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
 | **`devices`** | 14 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |

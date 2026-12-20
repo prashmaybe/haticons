@@ -2569,6 +2569,27 @@
   content: "\f1ea";
 }
 
+.hi-safari:before,
+.hi-safari-fill:before,
+.hi-safari-outline:before,
+.hi-safari-sharp:before {
+  content: "\f23c";
+}
+
+.hi-opera:before,
+.hi-opera-fill:before,
+.hi-opera-outline:before,
+.hi-opera-sharp:before {
+  content: "\f247";
+}
+
+.hi-brave:before,
+.hi-brave-fill:before,
+.hi-brave-outline:before,
+.hi-brave-sharp:before {
+  content: "\f248";
+}
+
 .hi-paypal:before,
 .hi-paypal-fill:before,
 .hi-paypal-outline:before,
@@ -4693,11 +4714,74 @@
   content: "\f23b";
 }
 
-.hi-safari:before,
-.hi-safari-fill:before,
-.hi-safari-outline:before,
-.hi-safari-sharp:before {
-  content: "\f23c";
+.hi-dashboard:before,
+.hi-dashboard-fill:before,
+.hi-dashboard-outline:before,
+.hi-dashboard-sharp:before {
+  content: "\f23d";
+}
+
+.hi-dashboard-grid:before,
+.hi-dashboard-grid-fill:before,
+.hi-dashboard-grid-outline:before,
+.hi-dashboard-grid-sharp:before {
+  content: "\f23e";
+}
+
+.hi-analytics:before,
+.hi-analytics-fill:before,
+.hi-analytics-outline:before,
+.hi-analytics-sharp:before {
+  content: "\f23f";
+}
+
+.hi-gauge:before,
+.hi-gauge-fill:before,
+.hi-gauge-outline:before,
+.hi-gauge-sharp:before {
+  content: "\f240";
+}
+
+.hi-sidebar-left:before,
+.hi-sidebar-left-fill:before,
+.hi-sidebar-left-outline:before,
+.hi-sidebar-left-sharp:before {
+  content: "\f241";
+}
+
+.hi-layout-panels:before,
+.hi-layout-panels-fill:before,
+.hi-layout-panels-outline:before,
+.hi-layout-panels-sharp:before {
+  content: "\f242";
+}
+
+.hi-activity:before,
+.hi-activity-fill:before,
+.hi-activity-outline:before,
+.hi-activity-sharp:before {
+  content: "\f243";
+}
+
+.hi-trending-up:before,
+.hi-trending-up-fill:before,
+.hi-trending-up-outline:before,
+.hi-trending-up-sharp:before {
+  content: "\f244";
+}
+
+.hi-trending-down:before,
+.hi-trending-down-fill:before,
+.hi-trending-down-outline:before,
+.hi-trending-down-sharp:before {
+  content: "\f245";
+}
+
+.hi-widgets:before,
+.hi-widgets-fill:before,
+.hi-widgets-outline:before,
+.hi-widgets-sharp:before {
+  content: "\f246";
 }
 
 .hi-play:before,
