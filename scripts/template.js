@@ -109,23 +109,23 @@ function getNavbar(activePage = 'home') {
             <!-- Collapsible Navigation Menu -->
             <div class="collapse navbar-collapse justify-content-between mt-2 mt-lg-0" id="mainNavbarCollapse">
                 <div class="navbar-nav d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-0.5">
-                    <a href="/icons.html" class="nav-link-btn btn btn-ghost ${isIcons ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-2">
+                    <a href="/icons.html" class="nav-link-btn btn btn-ghost ${isIcons ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-0.5">
                         <i class="hi-search"></i>
                         <span>Icons</span>
                     </a>
-                    <a href="/playground.html" class="nav-link-btn btn btn-ghost ${isPlayground ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-2">
+                    <a href="/playground.html" class="nav-link-btn btn btn-ghost ${isPlayground ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-0.5">
                         <i class="hi-paintbox"></i>
                         <span>Playground</span>
                     </a>
-                    <a href="/tutorial.html" class="nav-link-btn btn btn-ghost ${isTutorial ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-2">
+                    <a href="/tutorial.html" class="nav-link-btn btn btn-ghost ${isTutorial ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-0.5">
                         <i class="hi-bulb"></i>
                         <span>Docs &amp; Setup</span>
                     </a>
-                    <a href="/reference.html" class="nav-link-btn btn btn-ghost ${isReference ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-2">
+                    <a href="/reference.html" class="nav-link-btn btn btn-ghost ${isReference ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-0.5">
                         <i class="hi-document"></i>
                         <span>Reference</span>
                     </a>
-                    <a href="/changelogs.html" class="nav-link-btn btn btn-ghost ${isChangelogs ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-2">
+                    <a href="/changelogs.html" class="nav-link-btn btn btn-ghost ${isChangelogs ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-0.5">
                         <i class="hi-time"></i>
                         <span>Changelogs</span>
                     </a>

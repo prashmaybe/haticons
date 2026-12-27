@@ -81,7 +81,7 @@ const html = `<!DOCTYPE html>
 <html lang="en" data-boodoo-theme="light">
 <head>
 ${getHtmlHead(
-    'Icon Explorer | Search 569+ Free Vector &amp; Font Icons - Haticons',
+    `Icon Explorer | Search ${totalIcons}+ Free Vector &amp; Font Icons - Haticons`,
     `Search, customize, and filter ${totalIcons}+ vector and font icons with outline, fill, and sharp styles. Export SVGs, JSX, or build custom zero-waste subsets.`,
     'haticons icons, icon search, svg icons, font icons explorer, vector glyphs, react icons, vue icons',
     '/icons.html'

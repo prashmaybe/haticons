@@ -14,6 +14,13 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const DIST_DIR = path.join(ROOT_DIR, 'dist');
 const OUTPUT_FILE = path.join(ROOT_DIR, 'BUNDLE_SIZE.md');
 
+const PKG = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'package.json'), 'utf-8'));
+const VERSION = PKG.version;
+const iconsData = JSON.parse(fs.readFileSync(path.join(DIST_DIR, 'data', 'icons.json'), 'utf-8'));
+const categoriesData = JSON.parse(fs.readFileSync(path.join(DIST_DIR, 'data', 'categories.json'), 'utf-8'));
+const ICON_COUNT = iconsData.length;
+const CATEGORY_COUNT = Object.keys(categoriesData).length;
+
 function getSizes(filePath) {
   if (!fs.existsSync(filePath)) return null;
   const content = fs.readFileSync(filePath);
@@ -31,13 +38,13 @@ function formatKb(bytes) {
 
 // 1. Full bundle & Core
 const coreEntries = [
-  { name: 'Full Webfont (`haticons.woff2`)', path: 'dist/fonts/haticons.woff2', desc: 'Complete 569-icon vector font' },
-  { name: 'Full CSS Minified (`haticons.min.css`)', path: 'dist/css/haticons.min.css', desc: 'All 569 icon classes + utilities' },
+  { name: 'Full Webfont (`haticons.woff2`)', path: 'dist/fonts/haticons.woff2', desc: `Complete ${ICON_COUNT}-icon vector font` },
+  { name: 'Full CSS Minified (`haticons.min.css`)', path: 'dist/css/haticons.min.css', desc: `All ${ICON_COUNT} icon classes + utilities` },
   { name: 'Core CSS (`core.min.css`)', path: 'dist/css/core.min.css', desc: '@font-face + base sizing & animations' }
 ];
 
 // 2. Category Standalone Bundles (Includes font-face + category glyphs)
-const categories = ['brands', 'commerce', 'communication', 'devices', 'directional', 'editor', 'feedback', 'files', 'interface', 'media', 'navigation', 'security', 'time', 'users'];
+const categories = Object.keys(categoriesData);
 const categoryStandalone = categories.map(cat => ({
   name: `Category: ${cat} (\`${cat}.min.css\`)`,
   path: `dist/css/categories/${cat}.min.css`,
@@ -73,9 +80,13 @@ function buildMarkdownSection(title, entries) {
   return md;
 }
 
+const woff2Sizes = getSizes(path.join(ROOT_DIR, 'dist/fonts/haticons.woff2'));
+const coreSizes = getSizes(path.join(ROOT_DIR, 'dist/css/core.min.css'));
+const cartSvgSizes = getSizes(path.join(ROOT_DIR, 'dist/svg/cart.svg'));
+
 let doc = `# Haticons Bundle Size & Performance Benchmark
 
-**Version**: 1.0.4  
+**Version**: ${VERSION}  
 **Generated**: ${new Date().toISOString().split('T')[0]}  
 **Architecture**: Modular Category Subsets, Core Font Sharing, & Zero-Waste Tree-Shaking  
 
@@ -83,10 +94,10 @@ let doc = `# Haticons Bundle Size & Performance Benchmark
 
 ## ⚡ Performance Summary
 
-- **Single Tree-Shaken Icon**: **~800 bytes** gzipped (Zero webfont download required).
-- **Core CSS Framework**: **~780 bytes** gzipped (\`core.min.css\`).
+- **Single Tree-Shaken Icon**: **${cartSvgSizes ? formatKb(cartSvgSizes.gz) : 'N/A'}** gzipped (Zero webfont download required).
+- **Core CSS Framework**: **${coreSizes ? formatKb(coreSizes.gz) : 'N/A'}** gzipped (\`core.min.css\`).
 - **Category Glyphs Only**: **300 B - 1 KB** gzipped when paired with \`core.min.css\`.
-- **Full 569-Icon Webfont**: **~100 KB** raw WOFF2 covering all 14 categories.
+- **Full ${ICON_COUNT}-Icon Webfont**: **${woff2Sizes ? formatKb(woff2Sizes.raw) : 'N/A'}** raw WOFF2 covering all ${CATEGORY_COUNT} categories.
 
 ---
 
@@ -113,16 +124,16 @@ doc += `---
 2. **For Multi-Category Web Applications**:
    Load \`core.min.css\` once, then import only required category glyphs:
    \`\`\`html
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/core.min.css">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/categories/commerce-only.min.css">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/categories/interface-only.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@${VERSION}/dist/css/core.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@${VERSION}/dist/css/categories/commerce-only.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@${VERSION}/dist/css/categories/interface-only.min.css">
    \`\`\`
 
 3. **For High-Traffic General Websites**:
    Use the compressed \`haticons.min.css\` and pre-connect your CDN:
    \`\`\`html
-   <link rel="preload" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/fonts/haticons.woff2" as="font" type="font/woff2" crossorigin>
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/haticons.min.css">
+   <link rel="preload" href="https://cdn.jsdelivr.net/npm/haticons@${VERSION}/dist/fonts/haticons.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@${VERSION}/dist/css/haticons.min.css">
    \`\`\`
 `;
 
