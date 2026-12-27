@@ -17,6 +17,8 @@ const { execSync } = require('child_process');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const PKG = require(path.join(ROOT_DIR, 'package.json'));
+const SOURCE_ICONS = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'code', 'data', 'icons.json'), 'utf8'));
+const EXPECTED_ICON_COUNT = SOURCE_ICONS.length;
 
 let failures = [];
 let passed = 0;
@@ -57,7 +59,7 @@ assert(licenseContent.includes('THIRD-PARTY BRAND & TRADEMARK ASSET NOTICE'), 'L
 // 2. Icon Dataset & Metadata
 console.log(`\n[Suite 2: Icon Dataset, Aliases & Vector Paths]`);
 const icons = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'dist', 'data', 'icons.json'), 'utf8'));
-assert(icons.length === 769, `dist/data/icons.json contains exactly 769 icons (found: ${icons.length})`);
+assert(icons.length === EXPECTED_ICON_COUNT, `dist/data/icons.json contains exactly ${EXPECTED_ICON_COUNT} icons (found: ${icons.length})`);
 
 const categories = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'dist', 'data', 'categories.json'), 'utf8'));
 const catKeys = Object.keys(categories);
@@ -90,8 +92,8 @@ icons.forEach(i => {
   if (!fs.existsSync(path.join(ROOT_DIR, 'dist', 'svg', `${i.name}.svg`))) missingSvgs++;
   if (!fs.existsSync(path.join(ROOT_DIR, 'dist', 'icons', `${i.name}.js`))) missingModules++;
 });
-assert(missingSvgs === 0, `All 769 standalone SVGs exist in dist/svg/ (missing: ${missingSvgs})`);
-assert(missingModules === 0, `All 769 individual modules exist in dist/icons/ (missing: ${missingModules})`);
+assert(missingSvgs === 0, `All ${EXPECTED_ICON_COUNT} standalone SVGs exist in dist/svg/ (missing: ${missingSvgs})`);
+assert(missingModules === 0, `All ${EXPECTED_ICON_COUNT} individual modules exist in dist/icons/ (missing: ${missingModules})`);
 
 // 4. CSS Entry Points & Font Path Integrity
 console.log(`\n[Suite 4: CSS Entry Points & Font Path Resolution]`);
@@ -137,7 +139,7 @@ if (fontPathErrors.length > 0) {
 // 5. JavaScript / TypeScript Module Imports (CJS & ESM)
 console.log(`\n[Suite 5: CJS & ESM Module APIs]`);
 const cjs = require(path.join(ROOT_DIR, 'index.js'));
-assert(cjs.icons.length === 769, `CJS root export: cjs.icons.length === 769`);
+assert(cjs.icons.length === EXPECTED_ICON_COUNT, `CJS root export: cjs.icons.length === ${EXPECTED_ICON_COUNT}`);
 assert(cjs.getIcon('cart') && cjs.getIcon('cart').name === 'cart', `CJS getIcon('cart') returns valid icon`);
 assert(cjs.getIcon('x') && cjs.getIcon('x').name === 'x-twitter', `CJS getIcon('x') correctly resolves alias to 'x-twitter'`);
 assert(cjs.getIcon('snapchat') && cjs.getIcon('snapchat').name === 'spanchat', `CJS getIcon('snapchat') correctly resolves alias to 'spanchat'`);
@@ -146,7 +148,7 @@ assert(cjs.getByCategory('commerce').length === 18, `CJS getByCategory('commerce
 
 // Test ESM import via node execution
 try {
-  execSync(`node --input-type=module -e "import { icons, getIcon } from './index.mjs'; if (icons.length !== 769 || !getIcon('cart') || getIcon('x').name !== 'x-twitter') process.exit(1);"`, { cwd: ROOT_DIR });
+  execSync(`node --input-type=module -e "import { icons, getIcon } from './index.mjs'; if (icons.length !== ${EXPECTED_ICON_COUNT} || !getIcon('cart') || getIcon('x').name !== 'x-twitter') process.exit(1);"`, { cwd: ROOT_DIR });
   assert(true, 'ESM root module index.mjs imports & resolves canonical icons and aliases');
 } catch (e) {
   assert(false, `ESM root module execution failed: ${e.message}`);
@@ -203,14 +205,14 @@ assert(fs.existsSync(dartFile), 'Flutter/Dart dist/flutter/haticons.dart exists'
 if (fs.existsSync(dartFile)) {
   const dartSrc = fs.readFileSync(dartFile, 'utf8');
   const dartMatches = dartSrc.match(/static const IconData /g) || [];
-  assert(dartMatches.length === 769, `Flutter Haticons class defines 769 IconData constants (found: ${dartMatches.length})`);
+  assert(dartMatches.length === EXPECTED_ICON_COUNT, `Flutter Haticons class defines ${EXPECTED_ICON_COUNT} IconData constants (found: ${dartMatches.length})`);
 }
 
 const iconifyFile = path.join(DIST_DIR, 'iconify', 'haticons.json');
 assert(fs.existsSync(iconifyFile), 'Iconify JSON dist/iconify/haticons.json exists');
 if (fs.existsSync(iconifyFile)) {
   const iconifyData = JSON.parse(fs.readFileSync(iconifyFile, 'utf8'));
-  assert(iconifyData.prefix === 'hi' && Object.keys(iconifyData.icons).length === 769, 'Iconify JSON has prefix "hi" and 769 icons');
+  assert(iconifyData.prefix === 'hi' && Object.keys(iconifyData.icons).length === EXPECTED_ICON_COUNT, `Iconify JSON has prefix "hi" and ${EXPECTED_ICON_COUNT} icons`);
 }
 
 const codeDir = path.join(ROOT_DIR, 'code');

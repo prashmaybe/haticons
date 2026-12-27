@@ -169,7 +169,7 @@ ${getNavbar('home')}
                     <span class="input-group-text bg-white border-0 ps-1 text-muted">
                         <i class="hi-search"></i>
                     </span>
-                    <input type="text" name="q" class="form-control border-0 ps-2" placeholder="Search 569+ icons (press Enter)..." aria-label="Search icons">
+                    <input type="text" name="q" class="form-control border-0 ps-2" placeholder="Search ${icons.length}+ icons (press Enter)..." aria-label="Search icons">
                     <button class="btn btn-primary px-1 fw-medium" type="submit">
                         Search
                     </button>
