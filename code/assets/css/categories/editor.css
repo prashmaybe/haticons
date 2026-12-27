@@ -356,3 +356,10 @@
 .hi-qr-code-sharp:before {
   content: "\f226";
 }
+
+.hi-tag-percent:before,
+.hi-tag-percent-fill:before,
+.hi-tag-percent-outline:before,
+.hi-tag-percent-sharp:before {
+  content: "\f284";
+}

@@ -199,3 +199,17 @@
 .hi-bell-off-sharp:before {
   content: "\f1f3";
 }
+
+.hi-bell-ring:before,
+.hi-bell-ring-fill:before,
+.hi-bell-ring-outline:before,
+.hi-bell-ring-sharp:before {
+  content: "\f25f";
+}
+
+.hi-bell-plus:before,
+.hi-bell-plus-fill:before,
+.hi-bell-plus-outline:before,
+.hi-bell-plus-sharp:before {
+  content: "\f260";
+}

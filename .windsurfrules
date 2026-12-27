@@ -1,0 +1,5 @@
+# Haticons Windsurf Rules
+# Verify every icon name/alias against dist/data/ai-index.json or llms-full.txt.
+# Never invent icon names. Never read dist/data/paths.* to discover icon names.
+# Use llms.txt for API, modular CSS, React/Vue, and utility class patterns.
+# Run `npm run build` to regenerate AI assets and `npm test` to verify.

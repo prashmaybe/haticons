@@ -258,3 +258,31 @@
 .hi-keyboard-sharp:before {
   content: "\f232";
 }
+
+.hi-shield-alert:before,
+.hi-shield-alert-fill:before,
+.hi-shield-alert-outline:before,
+.hi-shield-alert-sharp:before {
+  content: "\f27b";
+}
+
+.hi-shield-off:before,
+.hi-shield-off-fill:before,
+.hi-shield-off-outline:before,
+.hi-shield-off-sharp:before {
+  content: "\f27c";
+}
+
+.hi-lock-open:before,
+.hi-lock-open-fill:before,
+.hi-lock-open-outline:before,
+.hi-lock-open-sharp:before {
+  content: "\f27f";
+}
+
+.hi-bank:before,
+.hi-bank-fill:before,
+.hi-bank-outline:before,
+.hi-bank-sharp:before {
+  content: "\f281";
+}

@@ -1,6 +1,6 @@
 {
   "name": "haticons",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "A set of beautifully crafted, modular, lightweight web font and SVG icons for Web, iOS, Android, and Desktop apps. Inspired by Ionicons, FontAwesome, and Glyphicons.",
   "main": "index.js",
   "module": "index.mjs",
@@ -20,7 +20,11 @@
     "CHANGELOG.md",
     "LICENSE",
     "PROVENANCE.md",
-    "BUNDLE_SIZE.md"
+    "BUNDLE_SIZE.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "llms.txt",
+    "llms-full.txt"
   ],
   "bin": {
     "haticons": "./bin/haticons.js"
@@ -110,6 +114,8 @@
     "./svg/*": "./dist/svg/*",
     "./data/icons.json": "./dist/data/icons.json",
     "./data/categories.json": "./dist/data/categories.json",
+    "./data/aliases.json": "./dist/data/aliases.json",
+    "./data/ai-index.json": "./dist/data/ai-index.json",
     "./scss/*": "./scss/*",
     "./less/*": "./less/*",
     "./fonts/*": "./dist/fonts/*",

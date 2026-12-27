@@ -1,0 +1,155 @@
+# Haticons Full Icon Catalog (v1.0.5)
+
+> Exact, canonical list of all 769 icons across 14 categories and 104 backward-compatible aliases.
+> Use this file or `dist/data/ai-index.json` to verify icon existence before writing code.
+> CSS class format: `hi-{name}` | Component format: `Hi{PascalCase}` (or `<Haticon name="{name}" />`).
+
+## Categories & Icons
+
+### brands (316)
+ad-block-plus, adobe, allo, amazon, amd, android, angellist, angular, anthropic, antigravity, appboxlab, apple, applemusic, archlinux, artstation, asana, astro, at-and-t, atlassian, atom, aurelia, autotask, aws, azurepipelines, basecamp, behance, bing, bitbucket, bitly, blackberry, blender, bluesky, boodoo, book-my-show, bootstrap, bower, brave, bun, cakephp, campaignmonitor, canva, chrome, claude, cloudflare, coffeescript, conda-forge, coop, copilot, creative-cloud, css3, csswizardry, cursor, dailymotion, debian, deepseek, dell, deno, dependabot, digg, digitalocean, dihadiwala, discord, docker, dream11, dribbble, drive, dropbox, duo, ebay, eclipseide, edge, elastic-cloud, eventbrite, evernote, everplaces, f-secure, facebook, favro, fedora, figma, filezilla, finder, firebase, firefox, flutter, gemini, git, github, gitlab, gmail, gnu, gnusocial, golang, google, google-assistant, google-cloud, google-plus, googlehangoutschat, grafana, graphql, gravatar, grofers, groq, hackaday, hackster, hangout, haticons, hootsuite, html5, hubspot, huggingface, icloud, iconjar, indane, inkscape, instagram, intel, internetexplorer, invision, ionic, jabber, javascript, jenkins, kadam, kaios, keybase, kibana, klout, kotlin, kubernetes, langchain, laravel, laravelhorizon, launchpad, letterboxd, letterboxd1, line, linear, linewebtoon, linkedin, linuxmint, lucifer, magento, magisk, mailchimp, mailru, mastodon, mathworks, mediafire, medium, messenger, meteor, microblog, microgenetics, microsoft, microsoft-access, microsoft-one-note, microsoft-outlook, microsoft-power-point, microsoft-word, microsoftexcel, mistral, mixcloud, mongodb, mysql, netflix, nextjs, notion, npm, odnoklassniki, ojook, ola-cabs, ollama, openai, opensuse, opera, pacman, pakpak, patreon, periscope, perplexity, php, picasa, pinterest, plangrid, play-station, player-dot-me, plugin, plurk, pnpm, pocket, postgresql, postman, powershell, prisma, prismic, probot, processwire, producthunt, programmerindia, protonmail, python, react, reason, redbubble, reddit, redhat, redis, redux, replit, resend, riot, ruby, runkeeper, rust, safari, salesforce, samsung, sass, sega, shadcn, shazam, shopify, signal, sinaweibo, skyliner, skype, slack, soundcloud, sourceforge, spanchat, spotify, statamic, staticman, steam, steemit, stripe, stylus, supabase, superuser, support, suru, svelte, swarm, swift, swiggy, symfony, tailwind, teamviewer, ted, teespring, telegram, tencentqq, threads, tiktok, tinder-icon, todoist, toggl, tor, trae, treehouse, trello, tumblr, tux, twilio, twitch, twitter, twitter-font, typescript, typo3, uber, uber-driver, uber-freight, ubuntu, udacity, udemy, unity, upwork, v0, vercel, viadeo, viber-icon, vim, vimeo, vine, visualstudiocode, vite, vk, vlcmediaplayer, vue-js, webstorm, wechat, whatsapp, wheniwork, wholensole, wikipedia, windows, windsurf, wix, wordpress, x-twitter, xbox, xcode, xing, yammer, yandex, yarn, yash-raj, ycombinator, youtube-play, zendesk, zerply, zillow, zomato, zoom, zorin
+
+### commerce (18)
+applepay, bean-bag, bitcoin, cart, credit-card, credit-card1, empty-bag, fat-bag, fill-bag, googlepay, maestro, master-card, paypal, paytm, qrcode, samsungpay, visa, wallet
+
+### communication (11)
+chat, envelope, envelope-open, envelope1, mail, message, paper-plane, paper-plane1, share, share1, speech-bubble
+
+### devices (20)
+cpu, database, electric, hard-disk, headphones, landline, monitor, monitor-smartphone, network, phone, phone-call, phone-off, power, robot, sim_card, smartphone, terminal, washing-machine, wifi, wifi-off
+
+### directional (16)
+arrow-bottom, arrow-circle-bottom, arrow-circle-left, arrow-circle-right, arrow-circle-top, arrow-left, arrow-right, arrow-top, chevron-bottom, chevron-left, chevron-right, chevron-top, next, previous, turn-left, turn-right
+
+### editor (26)
+align-center, align-justify, align-left, align-right, barcode, bullet-list, code, copy, cut, edit, list, list-ol, list-ul, marker-o, numbered-list, paint-bucket, paintbox, paper-tag, pencil, pencil1, qr-code, quotes, tag, tag-o, tag-percent, tags
+
+### feedback (24)
+bell, bell-off, bell-plus, bell-ring, bell1, check, check-circle, check1, checkbox, checkbox-unchecked, checked, close, cross, cross-circle, help, info, info-square, info1, question-circle, question-circle-big, radio-checked, spinner, warning, warning-o
+
+### files (23)
+add-file, add-folder, archive, attachment, attachment1, delete-file, document, file, file-audio, file-code, file-image, file-pdf, file-text, folder, folder-lock, folder-minus, folder-open, folder-plus, folder1, media-file, paste, profile, save-file
+
+### interface (247)
+activity, add-circle, analytics, at, auth0, automatic, battery, battery-charging, battery-low, blob, blog, bluetooth, bold, bolt, bolt-new, bookmark, bookmark-o, box, braces, brackets, briefcase, broken-link, brush, bug, bulb, calculator, captions, cast, cat-paw, chart, circle, clerk, cloud, cloud-off, clubs, cog, cohere, coins, columns, command, comment, comments, compress, container, contrast, convex, cookie, dashboard, dashboard-grid, datadog, desktop, diamonds, dislike, dog-paw, dollar, dollar-circle, download, download-box, download-cloud, drizzle, elevenlabs, eraser, euro, expand, export, external-link, eye, eye-off, eyedropper, fast-forward, filter, fingerprint, fire, fireworks, fit-horizontal, fit-to-screen, fit-vertical, flag, flag1, flask, fly-io, fullscreen, funnel, gauge, gift, git-branch, git-commit, git-diff, git-merge, git-pull-request, globe, grid, grip-horizontal, grip-vertical, h1, h2, h3, happy, heading, heart, heart-o, hide, highlighter, home, hut, image, images, inbox, indent, invoice, italic, laptop, layers, layout-panels, layout-sidebar-right, lego-face, library, like, link, linux, loader, login, logout, lovable, maximize, mcp, menu, midjourney, minimize, minus, minus-circle, monogram, moon, more, more-horizontal, more-vertical, mouse, n8n, neon, neutral, openrouter, orchid, outdent, package, palette, panel-bottom, panel-top, paperclip, password, percent, picture-in-picture, pie-chart, planetscale, plus, posthog, pound, print, printer, quote, radio, railway, receipt, redo, redo1, refresh, refund, render, repeat, reply, rewind, rss, runway, rupee, sad, save, scan-face, search, search1, send, sentry, server, settings, shopping-basket, shuffle, sidebar-left, skip-back, skip-forward, sliders, sort, sort-asc, sort-desc, spades, sparkles, stack, star, star-half, star-o, star-o1, star1, store, strikethrough, stripe-alt, subscript, sun, sun-moon, suno, superscript, switch-off, switch-on, sync, table, table-plus, tablet, thumbs-down, thumbs-up, tic-tac-toe, to-do, together-ai, tooth, trash, trash1, trending-down, trending-up, trophy, truck, turso, tv, underline, undo, undo1, unlink, upload, upload-cloud, upstash, wand, webhook, widgets, workflow, x, youtube, zap-off, zed, zip, zoom-in, zoom-in1, zoom-out, zoom-out1
+
+### media (23)
+airplay, camera, camera1, file-video, game, gaming-console, mic, mic-off, music, mute, pause, play, presentation, speaker, stop, stopwatch, video, video-camera, video-off, volume-down, volume-mute, volume-off, volume-up
+
+### navigation (12)
+bus, car, compass, id-card, id-card-vertical, location, map, map-pin, nav, navigation, pin, pinned
+
+### security (15)
+ban, bank, block, clock, incognito, key, keyboard, lock, lock-open, lock1, shield, shield-alert, shield-check, shield-off, unlock
+
+### time (8)
+alarm, calendar, calendar1, date, history, time, time1, timer
+
+### users (10)
+doctor, hand-index, user, user-check, user-lock, user-minus, user-plus, user1, users, users1
+
+## Aliases (104)
+agy -> antigravity
+ai -> sparkles
+antogravity -> antigravity
+arrow-down -> arrow-bottom
+arrow-up -> arrow-top
+attachment-alt -> attachment1
+azure -> azurepipelines
+bell-alt -> bell1
+boodoo-framework -> boodoo
+boodooframework -> boodoo
+calendar-alt -> calendar1
+camera-alt -> camera1
+card -> credit-card
+chatgpt -> openai
+check-alt -> check1
+check-mark -> check
+checkmark -> check
+chevron-down -> chevron-bottom
+chevron-up -> chevron-top
+claude-ai -> claude
+claudecode -> claude
+codeium -> windsurf
+codeium-windsurf -> windsurf
+credit-card-alt -> credit-card1
+creditcard -> credit-card
+cusror -> cursor
+dark-mode -> moon
+deepseek-ai -> deepseek
+delete -> trash
+email -> envelope
+envelope-alt -> envelope1
+find -> search
+flag-alt -> flag1
+folder-alt -> folder1
+gcp -> google-cloud
+gdrive -> drive
+github-copilot -> copilot
+githubcopilot -> copilot
+go -> golang
+google-antigravity -> antigravity
+google-drive -> drive
+google-gemini -> gemini
+googleantigravity -> antigravity
+googlegemini -> gemini
+help-circle -> question-circle
+hf -> huggingface
+hugging-face -> huggingface
+ie -> internetexplorer
+info-alt -> info1
+info-circle -> info
+internet-explorer -> internetexplorer
+js -> javascript
+k8s -> kubernetes
+letterboxd-alt -> letterboxd1
+lightning -> bolt
+loading -> spinner
+lock-alt -> lock1
+magic -> sparkles
+mistral-ai -> mistral
+mongo -> mongodb
+next-js -> nextjs
+notification -> bell
+paper-plane-alt -> paper-plane1
+pencil-alt -> pencil1
+perplexity-ai -> perplexity
+playstation -> play-station
+postgres -> postgresql
+py -> python
+qr-code -> qrcode
+rb -> ruby
+redo-alt -> redo1
+remove -> trash
+search-alt -> search1
+send -> paper-plane
+shadcn-ui -> shadcn
+shadcnui -> shadcn
+share-alt -> share1
+signin -> login
+snapchat -> spanchat
+star-alt -> star1
+star-outline -> star-o
+star-outline-alt -> star-o1
+tailwindcss -> tailwind
+time-alt -> time1
+times -> close
+trash-alt -> trash1
+trash-can -> trash
+ts -> typescript
+twitter-x -> x-twitter
+undo-alt -> undo1
+user-alt -> user1
+users-alt -> users1
+v0-dev -> v0
+vlc -> vlcmediaplayer
+vs-code -> visualstudiocode
+vscode -> visualstudiocode
+vue -> vue-js
+warning-circle -> warning-o
+web -> globe
+x -> x-twitter
+x-mark -> close
+youtube -> youtube-play
+zoom-in-alt -> zoom-in1
+zoom-out-alt -> zoom-out1

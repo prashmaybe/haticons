@@ -68,3 +68,10 @@
 .hi-users-sharp:before {
   content: "\e97e";
 }
+
+.hi-user-lock:before,
+.hi-user-lock-fill:before,
+.hi-user-lock-outline:before,
+.hi-user-lock-sharp:before {
+  content: "\f280";
+}

@@ -303,3 +303,17 @@
 .hi-smartphone-sharp:before {
   content: "\f22f";
 }
+
+.hi-monitor-smartphone:before,
+.hi-monitor-smartphone-fill:before,
+.hi-monitor-smartphone-outline:before,
+.hi-monitor-smartphone-sharp:before {
+  content: "\f258";
+}
+
+.hi-wifi-off:before,
+.hi-wifi-off-fill:before,
+.hi-wifi-off-outline:before,
+.hi-wifi-off-sharp:before {
+  content: "\f25b";
+}

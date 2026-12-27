@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.5] - 2026-12-27
+
+### Added
+- **106 New Icons (`\f249`–`\f2b2`)**: Added 106 missing icons across Core UI & Controls, Developer & DevOps, Security & Auth, Commerce & Finance, Files & Media, and Modern Tech & AI Brands, bringing the total to **769 unique icons** and **104 aliases**.
+- **AI Compliance Assets**: Added `scripts/generate-ai.js` (integrated into `npm run build`) to automatically generate `dist/data/ai-index.json`, `llms.txt`, and `llms-full.txt`, plus universal IDE instructions (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules/haticons.mdc`, `.github/copilot-instructions.md`, `.windsurfrules`).
+
 ## [1.0.4] - 2026-12-20
 
 ### Added
