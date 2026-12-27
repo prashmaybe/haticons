@@ -37,7 +37,15 @@ htmlFiles.forEach(file => {
   const hrefMatches = content.match(/href="([^"]+)"/g) || [];
   hrefMatches.forEach(m => {
     const h = m.slice(6, -1);
-    if (h.startsWith('http://') || h.startsWith('https://') || h.startsWith('mailto:') || h.startsWith('javascript:')) return;
+    const lower = h.trim().toLowerCase();
+    if (
+      lower.startsWith('http://') ||
+      lower.startsWith('https://') ||
+      lower.startsWith('mailto:') ||
+      lower.startsWith('javascript:') ||
+      lower.startsWith('data:') ||
+      lower.startsWith('vbscript:')
+    ) return;
     if (h === '/' || h === '') return;
 
     const [rawPath, hash] = h.split('#');
