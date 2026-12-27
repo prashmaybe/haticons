@@ -1,0 +1,16 @@
+---
+description: Haticons icon library rules for zero-hallucination, low-context usage.
+globs:
+  - "**/*.{js,jsx,ts,tsx,vue,svelte,html,css,scss,less}"
+alwaysApply: false
+---
+
+# Haticons Usage Rules
+
+- Never guess or invent an icon name. Verify against `dist/data/ai-index.json` or `llms-full.txt`.
+- Do NOT read `dist/data/paths.json` (huge SVG paths) or full `dist/css/haticons.css`.
+- CSS class: `<i class="hi-{name}" aria-hidden="true"></i>` (add `aria-label` on icon-only buttons).
+- Tree-shaken data: `import icon from 'haticons/icons/{name}';`
+- React/Vue: `import { HiCart, Haticon } from 'haticons/react';` (or `haticons/vue`).
+- Prefer modular category CSS (`haticons/categories/{category}.min.css`) or `core.min.css` + `{category}-only.min.css` over the full bundle.
+- See `llms.txt` for utilities (`hi-xs`..`hi-5x`, `hi-fw`, `hi-spin`, `hi-pulse`, `hi-bounce`, `hi-shake`, `hi-hover-rotate`, `hi-duotone`, `hi-rotate-*`, `hi-flip-*`).

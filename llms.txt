@@ -1,7 +1,7 @@
 # Haticons
 
-> A set of 494 beautifully crafted, modular, lightweight Webfont and SVG Icons for Web, iOS, Android, and Desktop apps.
-> An open-source project by [PebbleBenders](https://pebblebenders.com/), built with first-class support for boodoo Framework.
+> 769 modular, lightweight Webfont and SVG icons for Web, React, Vue, Svelte, Solid, Angular, Web Components, React Native, Flutter, iOS, Android, and Desktop apps.
+> Open-source by [PebbleBenders](https://pebblebenders.com/). Current version: `1.0.5`.
 
 - Website: https://haticons.com
 - Documentation / Tutorial: https://haticons.com/tutorial.html
@@ -9,47 +9,48 @@
 - Changelog: https://haticons.com/changelogs.html
 - npm Package: https://www.npmjs.com/package/haticons
 - Repository: https://github.com/prashmaybe/haticons
+- Full Icon Catalog (names & aliases only): `llms-full.txt`
+- Machine-readable AI Index: `dist/data/ai-index.json` (`haticons/data/ai-index.json`)
 
-## Key Architecture & Features
-- 494 crisp vector icons categorized into 14 distinct modules (Brands, UI & Interface, Commerce, Directional, Media, Editor, Feedback, Files, Devices, Communication, Users, Navigation, Security, Time).
-- Zero-waste modular CSS: users do not need to import the full bundle. They can load individual categories (e.g., `dist/css/categories/commerce.min.css`) or pure category glyphs (`commerce-only.min.css`) along with `core.min.css`.
-- Full Sass / SCSS & LESS support with configurable variables (`$hi-font-path` / `@hi-font-path`, `$hi-prefix` / `@hi-prefix`) and category partials in `scss/` and `less/`.
-- First-class UI styling designed with boodoo CSS Framework (https://www.boodooframework.com/).
-- Published on npm as `haticons` (version 1.0.1) with TypeScript declarations (`index.d.ts`) and programmatic querying API.
+## Anti-Hallucination Rule
+Never invent an icon name, class, or component. Verify every icon name against `dist/data/ai-index.json` or `llms-full.txt` before emitting code. Do NOT read `dist/data/paths.json` (large SVG path data).
 
-## Installation Quick Links
+## Installation & CDN
 - npm: `npm install haticons`
-- Full Bundle CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.1/dist/css/haticons.min.css`
-- Core CSS: `https://cdn.jsdelivr.net/npm/haticons@1.0.1/dist/css/core.min.css`
-- Category CDN pattern: `https://cdn.jsdelivr.net/npm/haticons@1.0.1/dist/css/categories/{category}.min.css`
+- Full CSS CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/haticons.min.css`
+- Core CSS CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/core.min.css`
+- Category CSS CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/categories/{category}.min.css`
+- Standalone SVG CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/svg/{name}.svg`
 
-## HTML Usage Pattern
-```html
-<i class="hi-cart"></i>
-<i class="hi-refresh hi-spin"></i>
-<i class="hi-heart text-danger hi-2x"></i>
-```
+## Usage Patterns
+- HTML / CSS: `<i class="hi-cart" aria-hidden="true"></i>`
+- Partial CSS: `import 'haticons/categories/commerce.min.css';`
+- Shared Core + Glyphs: `import 'haticons/css/core.min.css'; import 'haticons/categories/commerce-only.min.css';`
+- Tree-shaken icon data: `import cart from 'haticons/icons/cart';` (fields: `name`, `class`, `category`, `content`, `path`, `svg`)
+- React: `import { HiCart, Haticon } from 'haticons/react';`
+- Vue 3: `import { HiCart, Haticon } from 'haticons/vue';`
+- Unplugin Resolver: `import { HaticonsResolver } from 'haticons/resolver';`
+- JS/TS API: `import { icons, categories, aliases, getIcon, getByCategory } from 'haticons';`
+- CLI Subsetting: `npx haticons scan --src=./src --out=./src/assets/haticons-subset`
 
-## JavaScript API Pattern
-```javascript
-import { icons, categories, getIcon, getByCategory } from 'haticons';
+## Utilities
+- Sizes: `hi-xs`, `hi-sm`, `hi-md`, `hi-lg`, `hi-xl`, `hi-2x`, `hi-3x`, `hi-4x`, `hi-5x`, `hi-fw`
+- Transforms: `hi-rotate-90`, `hi-rotate-180`, `hi-rotate-270`, `hi-flip-horizontal`, `hi-flip-vertical`
+- Animations: `hi-spin`, `hi-pulse`, `hi-bounce`, `hi-shake`, `hi-hover-rotate`
+- Variants: `hi-duotone` (CSS var `--hi-duotone-opacity`)
 
-const cart = getIcon('hi-cart');
-const commerceIcons = getByCategory('commerce');
-```
-
-## Categories Catalog
-- `brands`: Tech stacks, social platforms, and developer services (257 icons)
-- `interface`: Core UI controls, ratings, switches, menus (87 icons)
-- `commerce`: Cards, carts, wallets, and payment gateways (17 icons)
-- `editor`: Text alignment, lists, editing, tags, and markers (17 icons)
-- `directional`: Arrows, chevrons, turns, next/previous (16 icons)
-- `feedback`: Checks, alerts, warnings, and notifications (20 icons)
-- `files`: Documents, folders, archives, and attachments (14 icons)
-- `media`: Play, pause, volume, cameras, and multimedia (13 icons)
-- `communication`: Messages, mail, chat bubbles, paper planes (11 icons)
-- `devices`: Monitors, phones, networks, and appliances (10 icons)
-- `users`: User profiles, avatars, roles, and contacts (9 icons)
-- `navigation`: Maps, location pins, transport, vehicles (9 icons)
-- `security`: Locks, unlocks, keys, and privacy symbols (8 icons)
-- `time`: Clocks, calendars, alarms, and dates (6 icons)
+## Categories (14 total, 769 icons, 104 aliases)
+- `brands` (316): Logos, tech stacks, social networks and services
+- `commerce` (18): Shopping carts, bags, cards, and payment services
+- `communication` (11): Chat bubbles, mail, envelopes, and messaging
+- `devices` (20): Monitors, phones, chips, storage, and appliances
+- `directional` (16): Navigation chevrons, arrows, directions, and turns
+- `editor` (26): Text alignment, lists, pens, markers, and tools
+- `feedback` (24): Alerts, checks, close, questions, and verification
+- `files` (23): Documents, folders, archives, and attachments
+- `interface` (247): Menus, controls, ratings, sliders, and general UI icons
+- `media` (23): Play, pause, volume, cameras, music, and multimedia
+- `navigation` (12): Maps, pins, locations, cars, and vehicles
+- `security` (15): Locks, unlocks, keys, privacy, and restrictions
+- `time` (8): Clocks, dates, calendars, and alarms
+- `users` (10): User avatars, teams, roles, and profiles

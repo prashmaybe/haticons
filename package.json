@@ -1,6 +1,6 @@
 {
   "name": "haticons",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "A set of beautifully crafted, modular, lightweight web font and SVG icons for Web, iOS, Android, and Desktop apps. Inspired by Ionicons, FontAwesome, and Glyphicons.",
   "main": "index.js",
   "module": "index.mjs",
@@ -20,7 +20,11 @@
     "CHANGELOG.md",
     "LICENSE",
     "PROVENANCE.md",
-    "BUNDLE_SIZE.md"
+    "BUNDLE_SIZE.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "llms.txt",
+    "llms-full.txt"
   ],
   "bin": {
     "haticons": "./bin/haticons.js"
@@ -110,6 +114,8 @@
     "./svg/*": "./dist/svg/*",
     "./data/icons.json": "./dist/data/icons.json",
     "./data/categories.json": "./dist/data/categories.json",
+    "./data/aliases.json": "./dist/data/aliases.json",
+    "./data/ai-index.json": "./dist/data/ai-index.json",
     "./scss/*": "./scss/*",
     "./less/*": "./less/*",
     "./fonts/*": "./dist/fonts/*",
@@ -122,6 +128,9 @@
     "build:site": "node scripts/build-site.js",
     "build:size": "node scripts/bundle-size.js",
     "test": "node scripts/verify-release.js",
+    "format": "prettier --write \"scripts/**/*.js\" \"bin/**/*.js\" \"*.{js,mjs,json,md}\"",
+    "format:check": "prettier --check \"scripts/**/*.js\" \"bin/**/*.js\" \"*.{js,mjs,json,md}\"",
+    "prepare": "git config core.hooksPath .githooks || true",
     "prepublishOnly": "npm run test && npm run build && npm run build:size"
   },
   "repository": {
@@ -169,6 +178,7 @@
   "devDependencies": {
     "clean-css-cli": "^5.6.3",
     "less": "^4.9.1",
+    "prettier": "^3.10.3",
     "react": "^19.3.1",
     "sass": "^1.106.1",
     "svg2ttf": "^6.1.0",

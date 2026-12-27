@@ -40,7 +40,7 @@ function getHtmlHead(title, description, keywords, canonicalPath = '') {
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
     <!-- boodoo CSS Framework -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boodoo@1.3.0/dist/css/boodoo.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boodoo@1.4.7/dist/css/boodoo.min.css">
 
     <!-- Haticons CSS -->
     <link rel="stylesheet" type="text/css" media="all" href="/assets/css/haticons.min.css" />
@@ -109,23 +109,23 @@ function getNavbar(activePage = 'home') {
             <!-- Collapsible Navigation Menu -->
             <div class="collapse navbar-collapse justify-content-between mt-2 mt-lg-0" id="mainNavbarCollapse">
                 <div class="navbar-nav d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-0.5">
-                    <a href="/icons.html" class="nav-link-btn btn btn-ghost ${isIcons ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-2">
+                    <a href="/icons.html" class="nav-link-btn btn btn-ghost ${isIcons ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-0.5">
                         <i class="hi-search"></i>
                         <span>Icons</span>
                     </a>
-                    <a href="/playground.html" class="nav-link-btn btn btn-ghost ${isPlayground ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-2">
+                    <a href="/playground.html" class="nav-link-btn btn btn-ghost ${isPlayground ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-0.5">
                         <i class="hi-paintbox"></i>
                         <span>Playground</span>
                     </a>
-                    <a href="/tutorial.html" class="nav-link-btn btn btn-ghost ${isTutorial ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-2">
+                    <a href="/tutorial.html" class="nav-link-btn btn btn-ghost ${isTutorial ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-0.5">
                         <i class="hi-bulb"></i>
                         <span>Docs &amp; Setup</span>
                     </a>
-                    <a href="/reference.html" class="nav-link-btn btn btn-ghost ${isReference ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-2">
+                    <a href="/reference.html" class="nav-link-btn btn btn-ghost ${isReference ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-0.5">
                         <i class="hi-document"></i>
                         <span>Reference</span>
                     </a>
-                    <a href="/changelogs.html" class="nav-link-btn btn btn-ghost ${isChangelogs ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-2">
+                    <a href="/changelogs.html" class="nav-link-btn btn btn-ghost ${isChangelogs ? 'text-primary fw-semibold' : 'text-muted'} d-inline-flex align-items-center justify-content-start justify-content-lg-center gap-0.5">
                         <i class="hi-time"></i>
                         <span>Changelogs</span>
                     </a>
@@ -174,7 +174,7 @@ function getFooter(activePage = 'home') {
         <div class="container">
             <div class="row g-4 mb-1">
                 <div class="col-12 col-md-4">
-                    <div class="d-flex align-items-center gap-1 mb-2">
+                    <div class="d-flex align-items-center gap-1 mb-1">
                         <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary-soft text-primary icon-badge-sm">
                             <i class="hi-haticons"></i>
                         </span>
@@ -183,7 +183,7 @@ function getFooter(activePage = 'home') {
                     <p class="text-muted text-sm mb-3">
                         A beautifully crafted, modular open-source icon suite featuring ${count}+ vector and webfont icons for modern Web, iOS, Android, and Desktop apps.
                     </p>
-                    <div class="d-flex align-items-center gap-1 mb-2 flex-wrap">
+                    <div class="d-flex align-items-center gap-1 mb-1 flex-wrap">
                         <a href="https://github.com/prashmaybe/haticons" target="_blank" rel="noopener" class="btn btn-outline-secondary btn-sm rounded-pill px-2 d-inline-flex align-items-center gap-1" title="GitHub Repository">
                             <i class="hi-github"></i> GitHub
                         </a>
@@ -196,7 +196,7 @@ function getFooter(activePage = 'home') {
                     </div>
                 </div>
                 <div class="col-6 col-md-2 offset-md-1">
-                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-3">Documentation</h6>
+                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-2">Documentation</h6>
                     <ul class="list-unstyled text-sm mb-0 d-flex flex-column gap-1">
                         <li><a href="/icons.html" class="text-decoration-none ${activePage === 'icons' ? 'text-primary fw-semibold' : 'text-muted'}">Icon Explorer</a></li>
                         <li><a href="/playground.html" class="text-decoration-none ${activePage === 'playground' ? 'text-primary fw-semibold' : 'text-muted'}">Live Playground</a></li>
@@ -206,7 +206,7 @@ function getFooter(activePage = 'home') {
                     </ul>
                 </div>
                 <div class="col-6 col-md-2">
-                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-3">Ecosystem</h6>
+                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-2">Ecosystem</h6>
                     <ul class="list-unstyled text-sm mb-0 d-flex flex-column gap-1">
                         <li><a href="https://www.npmjs.com/package/haticons" target="_blank" rel="noopener" class="text-decoration-none text-muted">npm Package</a></li>
                         <li><a href="/tutorial.html#framework-components" class="text-decoration-none text-muted">React &amp; Vue 3</a></li>
@@ -215,7 +215,7 @@ function getFooter(activePage = 'home') {
                     </ul>
                 </div>
                 <div class="col-12 col-md-3">
-                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-3">Legal &amp; Open Source</h6>
+                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-2">Legal &amp; Open Source</h6>
                     <ul class="list-unstyled text-sm mb-0 d-flex flex-column gap-1">
                         <li><a href="/license.html" class="text-decoration-none ${activePage === 'license' ? 'text-primary fw-semibold' : 'text-muted'}">License (GPL-3.0)</a></li>
                         <li><a href="/terms.html" class="text-decoration-none ${activePage === 'terms' ? 'text-primary fw-semibold' : 'text-muted'}">Terms of Use</a></li>

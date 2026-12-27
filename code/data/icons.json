@@ -3976,5 +3976,641 @@
     "content": "\\f248",
     "name": "brave",
     "category": "brands"
+  },
+  {
+    "class": "hi-plus",
+    "content": "\\f249",
+    "name": "plus",
+    "category": "interface"
+  },
+  {
+    "class": "hi-minus",
+    "content": "\\f24a",
+    "name": "minus",
+    "category": "interface"
+  },
+  {
+    "class": "hi-grid",
+    "content": "\\f24b",
+    "name": "grid",
+    "category": "interface"
+  },
+  {
+    "class": "hi-layout-sidebar-right",
+    "content": "\\f24c",
+    "name": "layout-sidebar-right",
+    "category": "interface"
+  },
+  {
+    "class": "hi-panel-top",
+    "content": "\\f24d",
+    "name": "panel-top",
+    "category": "interface"
+  },
+  {
+    "class": "hi-panel-bottom",
+    "content": "\\f24e",
+    "name": "panel-bottom",
+    "category": "interface"
+  },
+  {
+    "class": "hi-grip-vertical",
+    "content": "\\f24f",
+    "name": "grip-vertical",
+    "category": "interface"
+  },
+  {
+    "class": "hi-grip-horizontal",
+    "content": "\\f250",
+    "name": "grip-horizontal",
+    "category": "interface"
+  },
+  {
+    "class": "hi-sort",
+    "content": "\\f251",
+    "name": "sort",
+    "category": "interface"
+  },
+  {
+    "class": "hi-sort-asc",
+    "content": "\\f252",
+    "name": "sort-asc",
+    "category": "interface"
+  },
+  {
+    "class": "hi-sort-desc",
+    "content": "\\f253",
+    "name": "sort-desc",
+    "category": "interface"
+  },
+  {
+    "class": "hi-command",
+    "content": "\\f254",
+    "name": "command",
+    "category": "interface"
+  },
+  {
+    "class": "hi-layers",
+    "content": "\\f255",
+    "name": "layers",
+    "category": "interface"
+  },
+  {
+    "class": "hi-zap-off",
+    "content": "\\f256",
+    "name": "zap-off",
+    "category": "interface"
+  },
+  {
+    "class": "hi-sun-moon",
+    "content": "\\f257",
+    "name": "sun-moon",
+    "category": "interface"
+  },
+  {
+    "class": "hi-monitor-smartphone",
+    "content": "\\f258",
+    "name": "monitor-smartphone",
+    "category": "devices"
+  },
+  {
+    "class": "hi-cloud",
+    "content": "\\f259",
+    "name": "cloud",
+    "category": "interface"
+  },
+  {
+    "class": "hi-cloud-off",
+    "content": "\\f25a",
+    "name": "cloud-off",
+    "category": "interface"
+  },
+  {
+    "class": "hi-wifi-off",
+    "content": "\\f25b",
+    "name": "wifi-off",
+    "category": "devices"
+  },
+  {
+    "class": "hi-battery",
+    "content": "\\f25c",
+    "name": "battery",
+    "category": "interface"
+  },
+  {
+    "class": "hi-battery-charging",
+    "content": "\\f25d",
+    "name": "battery-charging",
+    "category": "interface"
+  },
+  {
+    "class": "hi-battery-low",
+    "content": "\\f25e",
+    "name": "battery-low",
+    "category": "interface"
+  },
+  {
+    "class": "hi-bell-ring",
+    "content": "\\f25f",
+    "name": "bell-ring",
+    "category": "feedback"
+  },
+  {
+    "class": "hi-bell-plus",
+    "content": "\\f260",
+    "name": "bell-plus",
+    "category": "feedback"
+  },
+  {
+    "class": "hi-git-branch",
+    "content": "\\f261",
+    "name": "git-branch",
+    "category": "interface"
+  },
+  {
+    "class": "hi-git-commit",
+    "content": "\\f262",
+    "name": "git-commit",
+    "category": "interface"
+  },
+  {
+    "class": "hi-git-merge",
+    "content": "\\f263",
+    "name": "git-merge",
+    "category": "interface"
+  },
+  {
+    "class": "hi-git-pull-request",
+    "content": "\\f264",
+    "name": "git-pull-request",
+    "category": "interface"
+  },
+  {
+    "class": "hi-git-diff",
+    "content": "\\f265",
+    "name": "git-diff",
+    "category": "interface"
+  },
+  {
+    "class": "hi-braces",
+    "content": "\\f266",
+    "name": "braces",
+    "category": "interface"
+  },
+  {
+    "class": "hi-brackets",
+    "content": "\\f267",
+    "name": "brackets",
+    "category": "interface"
+  },
+  {
+    "class": "hi-webhook",
+    "content": "\\f268",
+    "name": "webhook",
+    "category": "interface"
+  },
+  {
+    "class": "hi-bug",
+    "content": "\\f269",
+    "name": "bug",
+    "category": "interface"
+  },
+  {
+    "class": "hi-flask",
+    "content": "\\f26a",
+    "name": "flask",
+    "category": "interface"
+  },
+  {
+    "class": "hi-server",
+    "content": "\\f26b",
+    "name": "server",
+    "category": "interface"
+  },
+  {
+    "class": "hi-container",
+    "content": "\\f26c",
+    "name": "container",
+    "category": "interface"
+  },
+  {
+    "class": "hi-workflow",
+    "content": "\\f26d",
+    "name": "workflow",
+    "category": "interface"
+  },
+  {
+    "class": "hi-heading",
+    "content": "\\f26e",
+    "name": "heading",
+    "category": "interface"
+  },
+  {
+    "class": "hi-h1",
+    "content": "\\f26f",
+    "name": "h1",
+    "category": "interface"
+  },
+  {
+    "class": "hi-h2",
+    "content": "\\f270",
+    "name": "h2",
+    "category": "interface"
+  },
+  {
+    "class": "hi-h3",
+    "content": "\\f271",
+    "name": "h3",
+    "category": "interface"
+  },
+  {
+    "class": "hi-subscript",
+    "content": "\\f272",
+    "name": "subscript",
+    "category": "interface"
+  },
+  {
+    "class": "hi-superscript",
+    "content": "\\f273",
+    "name": "superscript",
+    "category": "interface"
+  },
+  {
+    "class": "hi-table-plus",
+    "content": "\\f274",
+    "name": "table-plus",
+    "category": "interface"
+  },
+  {
+    "class": "hi-indent",
+    "content": "\\f275",
+    "name": "indent",
+    "category": "interface"
+  },
+  {
+    "class": "hi-outdent",
+    "content": "\\f276",
+    "name": "outdent",
+    "category": "interface"
+  },
+  {
+    "class": "hi-eraser",
+    "content": "\\f277",
+    "name": "eraser",
+    "category": "interface"
+  },
+  {
+    "class": "hi-highlighter",
+    "content": "\\f278",
+    "name": "highlighter",
+    "category": "interface"
+  },
+  {
+    "class": "hi-eyedropper",
+    "content": "\\f279",
+    "name": "eyedropper",
+    "category": "interface"
+  },
+  {
+    "class": "hi-fingerprint",
+    "content": "\\f27a",
+    "name": "fingerprint",
+    "category": "interface"
+  },
+  {
+    "class": "hi-shield-alert",
+    "content": "\\f27b",
+    "name": "shield-alert",
+    "category": "security"
+  },
+  {
+    "class": "hi-shield-off",
+    "content": "\\f27c",
+    "name": "shield-off",
+    "category": "security"
+  },
+  {
+    "class": "hi-scan-face",
+    "content": "\\f27d",
+    "name": "scan-face",
+    "category": "interface"
+  },
+  {
+    "class": "hi-password",
+    "content": "\\f27e",
+    "name": "password",
+    "category": "interface"
+  },
+  {
+    "class": "hi-lock-open",
+    "content": "\\f27f",
+    "name": "lock-open",
+    "category": "security"
+  },
+  {
+    "class": "hi-user-lock",
+    "content": "\\f280",
+    "name": "user-lock",
+    "category": "users"
+  },
+  {
+    "class": "hi-bank",
+    "content": "\\f281",
+    "name": "bank",
+    "category": "security"
+  },
+  {
+    "class": "hi-coins",
+    "content": "\\f282",
+    "name": "coins",
+    "category": "interface"
+  },
+  {
+    "class": "hi-dollar-circle",
+    "content": "\\f283",
+    "name": "dollar-circle",
+    "category": "interface"
+  },
+  {
+    "class": "hi-tag-percent",
+    "content": "\\f284",
+    "name": "tag-percent",
+    "category": "editor"
+  },
+  {
+    "class": "hi-shopping-basket",
+    "content": "\\f285",
+    "name": "shopping-basket",
+    "category": "interface"
+  },
+  {
+    "class": "hi-store",
+    "content": "\\f286",
+    "name": "store",
+    "category": "interface"
+  },
+  {
+    "class": "hi-calculator",
+    "content": "\\f287",
+    "name": "calculator",
+    "category": "interface"
+  },
+  {
+    "class": "hi-refund",
+    "content": "\\f288",
+    "name": "refund",
+    "category": "interface"
+  },
+  {
+    "class": "hi-file-code",
+    "content": "\\f289",
+    "name": "file-code",
+    "category": "files"
+  },
+  {
+    "class": "hi-file-pdf",
+    "content": "\\f28a",
+    "name": "file-pdf",
+    "category": "files"
+  },
+  {
+    "class": "hi-file-image",
+    "content": "\\f28b",
+    "name": "file-image",
+    "category": "files"
+  },
+  {
+    "class": "hi-file-video",
+    "content": "\\f28c",
+    "name": "file-video",
+    "category": "media"
+  },
+  {
+    "class": "hi-file-audio",
+    "content": "\\f28d",
+    "name": "file-audio",
+    "category": "files"
+  },
+  {
+    "class": "hi-folder-minus",
+    "content": "\\f28e",
+    "name": "folder-minus",
+    "category": "files"
+  },
+  {
+    "class": "hi-folder-lock",
+    "content": "\\f28f",
+    "name": "folder-lock",
+    "category": "files"
+  },
+  {
+    "class": "hi-captions",
+    "content": "\\f290",
+    "name": "captions",
+    "category": "interface"
+  },
+  {
+    "class": "hi-repeat",
+    "content": "\\f291",
+    "name": "repeat",
+    "category": "interface"
+  },
+  {
+    "class": "hi-shuffle",
+    "content": "\\f292",
+    "name": "shuffle",
+    "category": "interface"
+  },
+  {
+    "class": "hi-airplay",
+    "content": "\\f293",
+    "name": "airplay",
+    "category": "media"
+  },
+  {
+    "class": "hi-cast",
+    "content": "\\f294",
+    "name": "cast",
+    "category": "interface"
+  },
+  {
+    "class": "hi-picture-in-picture",
+    "content": "\\f295",
+    "name": "picture-in-picture",
+    "category": "interface"
+  },
+  {
+    "class": "hi-radio",
+    "content": "\\f296",
+    "name": "radio",
+    "category": "interface"
+  },
+  {
+    "class": "hi-fly-io",
+    "content": "\\f297",
+    "name": "fly-io",
+    "category": "interface"
+  },
+  {
+    "class": "hi-railway",
+    "content": "\\f298",
+    "name": "railway",
+    "category": "interface"
+  },
+  {
+    "class": "hi-render",
+    "content": "\\f299",
+    "name": "render",
+    "category": "interface"
+  },
+  {
+    "class": "hi-neon",
+    "content": "\\f29a",
+    "name": "neon",
+    "category": "interface"
+  },
+  {
+    "class": "hi-turso",
+    "content": "\\f29b",
+    "name": "turso",
+    "category": "interface"
+  },
+  {
+    "class": "hi-planetscale",
+    "content": "\\f29c",
+    "name": "planetscale",
+    "category": "interface"
+  },
+  {
+    "class": "hi-upstash",
+    "content": "\\f29d",
+    "name": "upstash",
+    "category": "interface"
+  },
+  {
+    "class": "hi-drizzle",
+    "content": "\\f29e",
+    "name": "drizzle",
+    "category": "interface"
+  },
+  {
+    "class": "hi-convex",
+    "content": "\\f29f",
+    "name": "convex",
+    "category": "interface"
+  },
+  {
+    "class": "hi-clerk",
+    "content": "\\f2a0",
+    "name": "clerk",
+    "category": "interface"
+  },
+  {
+    "class": "hi-auth0",
+    "content": "\\f2a1",
+    "name": "auth0",
+    "category": "interface"
+  },
+  {
+    "class": "hi-sentry",
+    "content": "\\f2a2",
+    "name": "sentry",
+    "category": "interface"
+  },
+  {
+    "class": "hi-posthog",
+    "content": "\\f2a3",
+    "name": "posthog",
+    "category": "interface"
+  },
+  {
+    "class": "hi-datadog",
+    "content": "\\f2a4",
+    "name": "datadog",
+    "category": "interface"
+  },
+  {
+    "class": "hi-stripe-alt",
+    "content": "\\f2a5",
+    "name": "stripe-alt",
+    "category": "interface"
+  },
+  {
+    "class": "hi-openrouter",
+    "content": "\\f2a6",
+    "name": "openrouter",
+    "category": "interface"
+  },
+  {
+    "class": "hi-together-ai",
+    "content": "\\f2a7",
+    "name": "together-ai",
+    "category": "interface"
+  },
+  {
+    "class": "hi-fireworks",
+    "content": "\\f2a8",
+    "name": "fireworks",
+    "category": "interface"
+  },
+  {
+    "class": "hi-cohere",
+    "content": "\\f2a9",
+    "name": "cohere",
+    "category": "interface"
+  },
+  {
+    "class": "hi-elevenlabs",
+    "content": "\\f2aa",
+    "name": "elevenlabs",
+    "category": "interface"
+  },
+  {
+    "class": "hi-midjourney",
+    "content": "\\f2ab",
+    "name": "midjourney",
+    "category": "interface"
+  },
+  {
+    "class": "hi-suno",
+    "content": "\\f2ac",
+    "name": "suno",
+    "category": "interface"
+  },
+  {
+    "class": "hi-runway",
+    "content": "\\f2ad",
+    "name": "runway",
+    "category": "interface"
+  },
+  {
+    "class": "hi-n8n",
+    "content": "\\f2ae",
+    "name": "n8n",
+    "category": "interface"
+  },
+  {
+    "class": "hi-mcp",
+    "content": "\\f2af",
+    "name": "mcp",
+    "category": "interface"
+  },
+  {
+    "class": "hi-lovable",
+    "content": "\\f2b0",
+    "name": "lovable",
+    "category": "interface"
+  },
+  {
+    "class": "hi-bolt-new",
+    "content": "\\f2b1",
+    "name": "bolt-new",
+    "category": "interface"
+  },
+  {
+    "class": "hi-zed",
+    "content": "\\f2b2",
+    "name": "zed",
+    "category": "interface"
   }
 ]

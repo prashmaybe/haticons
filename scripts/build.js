@@ -341,6 +341,10 @@ console.log('Generating React & Vue packages...');
 require('./generate-packages.js');
 require('./generate-platforms.js');
 
+// 4b. Generate AI compliance assets (ai-index.json, llms.txt, llms-full.txt)
+console.log('Generating AI compliance assets...');
+require('./generate-ai.js');
+
 // 5. Generate HTML documentation
 console.log('Generating code/index.html...');
 require('./generate-html.js');

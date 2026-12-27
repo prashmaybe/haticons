@@ -105,7 +105,7 @@ ${getNavbar('playground')}
                                     <span class="fw-semibold text-uppercase tracking-wider">Color:</span>
                                     <span id="pgColorHex" class="font-monospace text-dark">#7c3aed</span>
                                 </div>
-                                <div class="d-flex align-items-center gap-1 mb-2">
+                                <div class="d-flex align-items-center gap-1 mb-1">
                                     <input type="color" class="form-control form-control-color border rounded-3 p-1" id="pgColorPicker" value="#7c3aed" style="width: 48px; height: 38px;" aria-label="Icon color">
                                     <div class="quick-colors-grid flex-grow-1">
                                         <button type="button" class="btn p-0 rounded-circle quick-color pg-color-btn" style="background:#7c3aed;" data-color="#7c3aed" title="Purple"></button>
@@ -195,7 +195,7 @@ ${getToast()}
 ${getFooter('playground')}
 
     <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/boodoo@1.3.0/dist/js/boodoo.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/boodoo@1.4.7/dist/js/boodoo.min.js"></script>
     <script type="text/javascript" src="/assets/js/theme.js"></script>
     <script type="text/javascript" src="/assets/js/custom.js"></script>
 </body>

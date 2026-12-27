@@ -132,16 +132,16 @@ ${getNavbar('home')}
             </p>
 
             <!-- Main Action CTAs -->
-            <div class="d-flex flex-wrap align-items-center justify-content-center gap-3 mb-4">
+            <div class="d-flex flex-wrap align-items-center justify-content-center gap-2 mb-4">
                 <a href="/icons.html" class="btn btn-primary btn-lg rounded-pill px-2 shadow-sm d-inline-flex align-items-center gap-1">
                     <i class="hi-search"></i>
                     <span>Explore All ${totalIcons} Icons</span>
                 </a>
-                <a href="/playground.html" class="btn btn-outline-primary btn-lg rounded-pill px-2 d-inline-flex align-items-center gap-1 bg-white">
+                <a href="/playground.html" class="btn btn-outline-primary btn-lg rounded-pill px-2 d-inline-flex align-items-center gap-1">
                     <i class="hi-paintbox"></i>
                     <span>Live Studio Playground</span>
                 </a>
-                <a href="/download/haticons.zip" class="btn btn-outline-secondary btn-lg rounded-pill px-2 d-inline-flex align-items-center gap-1 bg-white">
+                <a href="/download/haticons.zip" class="btn btn-outline-secondary btn-lg rounded-pill px-2 d-inline-flex align-items-center gap-1">
                     <i class="hi-download"></i>
                     <span>Download ZIP (~1.3MB)</span>
                 </a>
@@ -169,7 +169,7 @@ ${getNavbar('home')}
                     <span class="input-group-text bg-white border-0 ps-1 text-muted">
                         <i class="hi-search"></i>
                     </span>
-                    <input type="text" name="q" class="form-control border-0 ps-2" placeholder="Search 569+ icons (press Enter)..." aria-label="Search icons">
+                    <input type="text" name="q" class="form-control border-0 ps-2" placeholder="Search ${icons.length}+ icons (press Enter)..." aria-label="Search icons">
                     <button class="btn btn-primary px-1 fw-medium" type="submit">
                         Search
                     </button>
@@ -360,7 +360,7 @@ ${getToast()}
 ${getFooter('home')}
 
     <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/boodoo@1.3.0/dist/js/boodoo.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/boodoo@1.4.7/dist/js/boodoo.min.js"></script>
     <script type="text/javascript" src="/assets/js/theme.js"></script>
     <script type="text/javascript" src="/assets/js/custom.js"></script>
 </body>

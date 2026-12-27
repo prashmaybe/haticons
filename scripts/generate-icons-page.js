@@ -81,7 +81,7 @@ const html = `<!DOCTYPE html>
 <html lang="en" data-boodoo-theme="light">
 <head>
 ${getHtmlHead(
-    'Icon Explorer | Search 569+ Free Vector &amp; Font Icons - Haticons',
+    `Icon Explorer | Search ${totalIcons}+ Free Vector &amp; Font Icons - Haticons`,
     `Search, customize, and filter ${totalIcons}+ vector and font icons with outline, fill, and sharp styles. Export SVGs, JSX, or build custom zero-waste subsets.`,
     'haticons icons, icon search, svg icons, font icons explorer, vector glyphs, react icons, vue icons',
     '/icons.html'
@@ -325,7 +325,7 @@ ${getToast()}
 ${getFooter('icons')}
 
     <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/boodoo@1.3.0/dist/js/boodoo.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/boodoo@1.4.7/dist/js/boodoo.min.js"></script>
     <script type="text/javascript" src="/assets/js/theme.js"></script>
     <script type="text/javascript" src="/assets/js/custom.js"></script>
 </body>
