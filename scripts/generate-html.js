@@ -132,7 +132,7 @@ ${getNavbar('home')}
             </p>
 
             <!-- Main Action CTAs -->
-            <div class="d-flex flex-wrap align-items-center justify-content-center gap-3 mb-4">
+            <div class="d-flex flex-wrap align-items-center justify-content-center gap-2 mb-4">
                 <a href="/icons.html" class="btn btn-primary btn-lg rounded-pill px-2 shadow-sm d-inline-flex align-items-center gap-1">
                     <i class="hi-search"></i>
                     <span>Explore All ${totalIcons} Icons</span>

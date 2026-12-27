@@ -15,3 +15,4 @@
 ## Build & Verify
 - `npm run build` regenerates all assets including `llms.txt`, `llms-full.txt`, and `dist/data/ai-index.json`. Never edit those generated files by hand; edit `scripts/generate-ai.js` or `code/data/icons.json` / `scripts/categories.js`.
 - `npm test` runs `scripts/verify-release.js` to validate the build.
+- Docs & release format rules: follow `templates/DOCS_STYLE_GUIDE.md` and the templates in `templates/` (`CHANGELOG.template.md`, `README.template.md`, `changelog-entry.template.html`).
