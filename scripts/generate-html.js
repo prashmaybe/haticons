@@ -137,11 +137,11 @@ ${getNavbar('home')}
                     <i class="hi-search"></i>
                     <span>Explore All ${totalIcons} Icons</span>
                 </a>
-                <a href="/playground.html" class="btn btn-outline-primary btn-lg rounded-pill px-2 d-inline-flex align-items-center gap-1 bg-white">
+                <a href="/playground.html" class="btn btn-outline-primary btn-lg rounded-pill px-2 d-inline-flex align-items-center gap-1">
                     <i class="hi-paintbox"></i>
                     <span>Live Studio Playground</span>
                 </a>
-                <a href="/download/haticons.zip" class="btn btn-outline-secondary btn-lg rounded-pill px-2 d-inline-flex align-items-center gap-1 bg-white">
+                <a href="/download/haticons.zip" class="btn btn-outline-secondary btn-lg rounded-pill px-2 d-inline-flex align-items-center gap-1">
                     <i class="hi-download"></i>
                     <span>Download ZIP (~1.3MB)</span>
                 </a>

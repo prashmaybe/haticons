@@ -174,7 +174,7 @@ function getFooter(activePage = 'home') {
         <div class="container">
             <div class="row g-4 mb-1">
                 <div class="col-12 col-md-4">
-                    <div class="d-flex align-items-center gap-1 mb-2">
+                    <div class="d-flex align-items-center gap-1 mb-1">
                         <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary-soft text-primary icon-badge-sm">
                             <i class="hi-haticons"></i>
                         </span>
@@ -183,7 +183,7 @@ function getFooter(activePage = 'home') {
                     <p class="text-muted text-sm mb-3">
                         A beautifully crafted, modular open-source icon suite featuring ${count}+ vector and webfont icons for modern Web, iOS, Android, and Desktop apps.
                     </p>
-                    <div class="d-flex align-items-center gap-1 mb-2 flex-wrap">
+                    <div class="d-flex align-items-center gap-1 mb-1 flex-wrap">
                         <a href="https://github.com/prashmaybe/haticons" target="_blank" rel="noopener" class="btn btn-outline-secondary btn-sm rounded-pill px-2 d-inline-flex align-items-center gap-1" title="GitHub Repository">
                             <i class="hi-github"></i> GitHub
                         </a>
@@ -196,7 +196,7 @@ function getFooter(activePage = 'home') {
                     </div>
                 </div>
                 <div class="col-6 col-md-2 offset-md-1">
-                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-3">Documentation</h6>
+                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-2">Documentation</h6>
                     <ul class="list-unstyled text-sm mb-0 d-flex flex-column gap-1">
                         <li><a href="/icons.html" class="text-decoration-none ${activePage === 'icons' ? 'text-primary fw-semibold' : 'text-muted'}">Icon Explorer</a></li>
                         <li><a href="/playground.html" class="text-decoration-none ${activePage === 'playground' ? 'text-primary fw-semibold' : 'text-muted'}">Live Playground</a></li>
@@ -206,7 +206,7 @@ function getFooter(activePage = 'home') {
                     </ul>
                 </div>
                 <div class="col-6 col-md-2">
-                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-3">Ecosystem</h6>
+                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-2">Ecosystem</h6>
                     <ul class="list-unstyled text-sm mb-0 d-flex flex-column gap-1">
                         <li><a href="https://www.npmjs.com/package/haticons" target="_blank" rel="noopener" class="text-decoration-none text-muted">npm Package</a></li>
                         <li><a href="/tutorial.html#framework-components" class="text-decoration-none text-muted">React &amp; Vue 3</a></li>
@@ -215,7 +215,7 @@ function getFooter(activePage = 'home') {
                     </ul>
                 </div>
                 <div class="col-12 col-md-3">
-                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-3">Legal &amp; Open Source</h6>
+                    <h6 class="fw-bold text-dark text-xs text-uppercase tracking-wider mb-2">Legal &amp; Open Source</h6>
                     <ul class="list-unstyled text-sm mb-0 d-flex flex-column gap-1">
                         <li><a href="/license.html" class="text-decoration-none ${activePage === 'license' ? 'text-primary fw-semibold' : 'text-muted'}">License (GPL-3.0)</a></li>
                         <li><a href="/terms.html" class="text-decoration-none ${activePage === 'terms' ? 'text-primary fw-semibold' : 'text-muted'}">Terms of Use</a></li>
