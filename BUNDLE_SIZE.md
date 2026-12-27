@@ -11,7 +11,7 @@
 - **Single Tree-Shaken Icon**: **858 B** gzipped (Zero webfont download required).
 - **Core CSS Framework**: **855 B** gzipped (`core.min.css`).
 - **Category Glyphs Only**: **300 B - 1 KB** gzipped when paired with `core.min.css`.
-- **Full 769-Icon Webfont**: **108.50 KB** raw WOFF2 covering all 14 categories.
+- **Full 769-Icon Webfont**: **108.53 KB** raw WOFF2 covering all 14 categories.
 
 ---
 
@@ -21,7 +21,7 @@
 
 | Asset / Bundle | Target Description | Raw Size | Gzip Size | Brotli Size |
 | :--- | :--- | :---: | :---: | :---: |
-| **Full Webfont (`haticons.woff2`)** | Complete 769-icon vector font | 108.50 KB | **108.45 KB** | 108.50 KB |
+| **Full Webfont (`haticons.woff2`)** | Complete 769-icon vector font | 108.53 KB | **108.52 KB** | 108.53 KB |
 | **Full CSS Minified (`haticons.min.css`)** | All 769 icon classes + utilities | 97.71 KB | **15.60 KB** | 11.42 KB |
 | **Core CSS (`core.min.css`)** | @font-face + base sizing & animations | 2.40 KB | **855 B** | 767 B |
 
