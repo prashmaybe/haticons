@@ -1,0 +1,18 @@
+#!/bin/sh
+set -e
+
+echo "Running Haticons pre-commit checks..."
+
+# 1. Check code formatting with Prettier (if installed)
+if npx --no-install prettier --version >/dev/null 2>&1; then
+  STAGED=$(git diff --cached --name-only --diff-filter=ACM | grep -E '\.(js|mjs|cjs|json|md|css|scss|less|html)$' || true)
+  if [ -n "$STAGED" ]; then
+    echo "Checking formatting on staged files..."
+    npx prettier --check --ignore-unknown $STAGED
+  fi
+fi
+
+# 2. Verify release checks (dataset, aliases, assets, AI index)
+npm test --silent
+
+echo "Pre-commit checks passed!"

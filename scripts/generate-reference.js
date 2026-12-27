@@ -313,7 +313,7 @@ ${getToast('reference-toast')}
 ${getFooter('reference')}
 
     <!-- boodoo & Haticons JavaScript Bundles -->
-    <script src="https://cdn.jsdelivr.net/npm/boodoo@1.3.0/dist/js/boodoo.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/boodoo@1.4.7/dist/js/boodoo.min.js"></script>
     <script src="/assets/js/theme.js"></script>
     <script src="/assets/js/custom.js"></script>
 </body>

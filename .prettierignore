@@ -1,0 +1,16 @@
+node_modules/
+dist/
+site-deploy/
+site-deploy.zip
+package-lock.json
+code/assets/fonts/
+code/icons.html
+code/reference.html
+code/playground.html
+code/index.html
+code/terms.html
+code/privacy.html
+code/license.html
+llms.txt
+llms-full.txt
+BUNDLE_SIZE.md
