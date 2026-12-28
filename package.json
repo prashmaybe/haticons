@@ -5,6 +5,7 @@
   "main": "index.js",
   "module": "index.mjs",
   "types": "index.d.ts",
+  "sideEffects": false,
   "style": "dist/css/haticons.min.css",
   "sass": "scss/haticons.scss",
   "less": "less/haticons.less",

@@ -1,4 +1,4 @@
-# Haticons Full Icon Catalog (v1.0.6)
+# Haticons Full Icon Catalog (v1.0.7)
 
 > Exact, canonical list of all 769 icons across 14 categories and 104 backward-compatible aliases.
 > Use this file or `dist/data/ai-index.json` to verify icon existence before writing code.
