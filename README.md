@@ -69,7 +69,10 @@ Or use directly via CDN (jsDelivr / unpkg):
 
 ```html
 <!-- Full bundle (v1.0.4) -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/haticons.min.css">
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/haticons.min.css"
+/>
 ```
 
 ---
@@ -87,10 +90,15 @@ You can import **only** the categories you need (e.g. commerce, directional) wit
 import 'haticons/categories/commerce.min.css';
 import 'haticons/categories/directional.min.css';
 ```
+
 Or via HTML / CDN:
+
 ```html
 <!-- Load only Commerce & Payment icons (~1.24 KB gzipped) -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/categories/commerce.min.css">
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/categories/commerce.min.css"
+/>
 ```
 
 ### 2. Shared Core + Category Glyphs (Maximum Multi-Category Performance)
@@ -112,8 +120,8 @@ If you only use 3 or 4 icons in a React, Vue, Svelte, or Next.js app, import **i
 import cart from 'haticons/icons/cart';
 import heart from 'haticons/icons/heart';
 
-console.log(cart.svg);     // Raw optimized SVG string
-console.log(cart.path);    // SVG path 'd' attribute
+console.log(cart.svg); // Raw optimized SVG string
+console.log(cart.path); // SVG path 'd' attribute
 console.log(cart.content); // Unicode codepoint
 
 // In React / JSX:
@@ -137,8 +145,9 @@ Every icon is also exported as an optimized standalone `.svg` file ready for SVG
 ```
 
 Or via CDN:
+
 ```html
-<img src="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/svg/cart.svg" alt="Cart" />
+<img src="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/svg/cart.svg" alt="Cart" />
 ```
 
 ---
@@ -147,16 +156,16 @@ Or via CDN:
 
 Measured on production-built assets using Gzip and Brotli (level 9). See [BUNDLE_SIZE.md](BUNDLE_SIZE.md) for full breakdown:
 
-| Asset / Strategy | Description | Raw Size | Gzip Size | Brotli Size |
-| :--- | :--- | :---: | :---: | :---: |
-| **`core.min.css`** | Shared `@font-face` & utilities | 2.40 KB | **855 B** | 767 B |
-| **`commerce-only.min.css`** | Zero-waste category glyphs | 2.40 KB | **442 B** | 370 B |
-| **`commerce.min.css`** | Standalone commerce bundle | 4.81 KB | **1.24 KB** | 1.08 KB |
-| **Tree-Shaken `cart.svg`** | Standalone vector SVG | 2.72 KB | **858 B** | 773 B |
-| **React `<HiCart />`** | Individual tree-shaken component | 3.28 KB | **1.11 KB** | 971 B |
-| **Vue `<HiCart />`** | Individual Vue 3 component | 3.27 KB | **1.11 KB** | 993 B |
-| **`haticons.min.css`** | Complete 569 icon styles | 75.40 KB | **12.16 KB** | 8.97 KB |
-| **`haticons.woff2`** | Complete 569 vector webfont | 100.24 KB | **100.28 KB** | 100.24 KB |
+| Asset / Strategy            | Description                      | Raw Size  |   Gzip Size   | Brotli Size |
+| :-------------------------- | :------------------------------- | :-------: | :-----------: | :---------: |
+| **`core.min.css`**          | Shared `@font-face` & utilities  |  2.40 KB  |   **855 B**   |    767 B    |
+| **`commerce-only.min.css`** | Zero-waste category glyphs       |  2.40 KB  |   **442 B**   |    370 B    |
+| **`commerce.min.css`**      | Standalone commerce bundle       |  4.81 KB  |  **1.24 KB**  |   1.08 KB   |
+| **Tree-Shaken `cart.svg`**  | Standalone vector SVG            |  2.72 KB  |   **858 B**   |    773 B    |
+| **React `<HiCart />`**      | Individual tree-shaken component |  3.28 KB  |  **1.11 KB**  |    971 B    |
+| **Vue `<HiCart />`**        | Individual Vue 3 component       |  3.27 KB  |  **1.11 KB**  |    993 B    |
+| **`haticons.min.css`**      | Complete 569 icon styles         | 75.40 KB  | **12.16 KB**  |   8.97 KB   |
+| **`haticons.woff2`**        | Complete 569 vector webfont      | 100.24 KB | **100.28 KB** |  100.24 KB  |
 
 ---
 
@@ -165,6 +174,7 @@ Measured on production-built assets using Gzip and Brotli (level 9). See [BUNDLE
 Haticons provides first-class typed component packages for React and Vue 3 with support for both **named tree-shaken imports** and a **dynamic generic `<Haticon />` component**:
 
 ### React (`haticons/react`)
+
 ```tsx
 import { HiCart, HiHeart, HiSearch, Haticon } from 'haticons/react';
 
@@ -173,7 +183,6 @@ export function HeaderNav() {
     <nav className="flex items-center gap-2">
       {/* 1. Direct named component (Tree-shaken, zero extra payload) */}
       <HiCart size={20} color="#7c3aed" />
-
       {/* 2. Generic dynamic component (Supports any icon name or alias) */}
       <Haticon name="search" size={20} color="currentColor" />
       <Haticon name="x" size={20} /> {/* Automatically resolves aliases */}
@@ -183,6 +192,7 @@ export function HeaderNav() {
 ```
 
 ### Vue 3 (`haticons/vue`)
+
 ```vue
 <script setup>
 import { HiCart, HiHeart, Haticon } from 'haticons/vue';
@@ -236,9 +246,7 @@ export default defineConfig({
   plugins: [
     vue(),
     Components({
-      resolvers: [
-        HaticonsResolver({ framework: 'vue', prefix: 'Hi' })
-      ]
+      resolvers: [HaticonsResolver({ framework: 'vue', prefix: 'Hi' })]
     })
   ]
 });
@@ -248,16 +256,16 @@ export default defineConfig({
 
 ## 📱 Cross-Platform Support Matrix
 
-| Platform | Support Status | Recommended Asset | Integration Method |
-| :--- | :---: | :--- | :--- |
-| **Web (HTML / CSS)** | First-Class | `haticons.min.css` or modular CSS | `<i class="hi-search"></i>` |
-| **React / Next.js / Remix** | First-Class | `haticons/react` or `dist/icons/*` | `<HiSearch />` or `<Haticon name="search" />` |
-| **Vue 3 / Nuxt 3** | First-Class | `haticons/vue` or `haticons/resolver` | `<HiSearch />` with auto-import |
-| **React Native** | First-Class | `haticons/icons/*` | Render via `react-native-svg` `<Path d={icon.path} />` |
-| **iOS (SwiftUI / UIKit)** | First-Class | `dist/fonts/haticons.ttf` or SVG | Custom font in `Info.plist` or vector Asset Catalog |
-| **Android (Compose / XML)** | First-Class | `dist/fonts/haticons.ttf` or SVG | TrueType font in `assets/fonts/` or Vector Drawables |
-| **Flutter** | First-Class | `dist/fonts/haticons.ttf` or SVGs | Custom TTF fontFamily or `flutter_svg` |
-| **Desktop (Electron / Tauri)**| First-Class | CSS webfonts or React/Vue packages | Standard webfont classes or native SVG components |
+| Platform                       | Support Status | Recommended Asset                     | Integration Method                                     |
+| :----------------------------- | :------------: | :------------------------------------ | :----------------------------------------------------- |
+| **Web (HTML / CSS)**           |  First-Class   | `haticons.min.css` or modular CSS     | `<i class="hi-search"></i>`                            |
+| **React / Next.js / Remix**    |  First-Class   | `haticons/react` or `dist/icons/*`    | `<HiSearch />` or `<Haticon name="search" />`          |
+| **Vue 3 / Nuxt 3**             |  First-Class   | `haticons/vue` or `haticons/resolver` | `<HiSearch />` with auto-import                        |
+| **React Native**               |  First-Class   | `haticons/icons/*`                    | Render via `react-native-svg` `<Path d={icon.path} />` |
+| **iOS (SwiftUI / UIKit)**      |  First-Class   | `dist/fonts/haticons.ttf` or SVG      | Custom font in `Info.plist` or vector Asset Catalog    |
+| **Android (Compose / XML)**    |  First-Class   | `dist/fonts/haticons.ttf` or SVG      | TrueType font in `assets/fonts/` or Vector Drawables   |
+| **Flutter**                    |  First-Class   | `dist/fonts/haticons.ttf` or SVGs     | Custom TTF fontFamily or `flutter_svg`                 |
+| **Desktop (Electron / Tauri)** |  First-Class   | CSS webfonts or React/Vue packages    | Standard webfont classes or native SVG components      |
 
 ---
 
@@ -283,22 +291,36 @@ npx haticons list
 Haticons provides built-in sizing modifiers, rotational & flip transforms, CSS micro-animations, and duotone variants out of the box:
 
 ### Sizing Modifiers
+
 Control icon dimensions proportionally using size multiplier utility classes:
+
 ```html
-<i class="hi-cart hi-xs"></i>   <!-- 0.75em -->
-<i class="hi-cart hi-sm"></i>   <!-- 0.875em -->
-<i class="hi-cart hi-md"></i>   <!-- 1.15em -->
-<i class="hi-cart hi-lg"></i>   <!-- 1.33em -->
-<i class="hi-cart hi-xl"></i>   <!-- 1.5em -->
-<i class="hi-cart hi-2x"></i>   <!-- 2em -->
-<i class="hi-cart hi-3x"></i>   <!-- 3em -->
-<i class="hi-cart hi-4x"></i>   <!-- 4em -->
-<i class="hi-cart hi-5x"></i>   <!-- 5em -->
-<i class="hi-cart hi-fw"></i>   <!-- Fixed-width alignment (1.25em) -->
+<i class="hi-cart hi-xs"></i>
+<!-- 0.75em -->
+<i class="hi-cart hi-sm"></i>
+<!-- 0.875em -->
+<i class="hi-cart hi-md"></i>
+<!-- 1.15em -->
+<i class="hi-cart hi-lg"></i>
+<!-- 1.33em -->
+<i class="hi-cart hi-xl"></i>
+<!-- 1.5em -->
+<i class="hi-cart hi-2x"></i>
+<!-- 2em -->
+<i class="hi-cart hi-3x"></i>
+<!-- 3em -->
+<i class="hi-cart hi-4x"></i>
+<!-- 4em -->
+<i class="hi-cart hi-5x"></i>
+<!-- 5em -->
+<i class="hi-cart hi-fw"></i>
+<!-- Fixed-width alignment (1.25em) -->
 ```
 
 ### Rotation & Directional Flips
+
 Rotate or flip any icon without writing custom CSS rules:
+
 ```html
 <!-- Rotations -->
 <i class="hi-arrow-right hi-rotate-90"></i>
@@ -311,6 +333,7 @@ Rotate or flip any icon without writing custom CSS rules:
 ```
 
 ### Micro-Interactions & Duotone
+
 ```html
 <!-- Spinning / Loading -->
 <i class="hi-refresh hi-spin"></i>
@@ -332,6 +355,7 @@ Rotate or flip any icon without writing custom CSS rules:
 ```
 
 You can customize the secondary opacity of duotone icons using CSS variables:
+
 ```css
 :root {
   --hi-duotone-opacity: 0.35;
@@ -345,33 +369,35 @@ You can customize the secondary opacity of duotone icons using CSS variables:
 Customize font paths and compile only the categories you need:
 
 #### SCSS / Sass:
+
 ```scss
 // Override variables if needed
-$hi-font-path: "~haticons/dist/fonts";
-$hi-prefix: "hi-";
+$hi-font-path: '~haticons/dist/fonts';
+$hi-prefix: 'hi-';
 
 // Import core font-face & utilities
-@import "haticons/scss/variables";
-@import "haticons/scss/core";
+@import 'haticons/scss/variables';
+@import 'haticons/scss/core';
 
 // Import only the categories you need
-@import "haticons/scss/categories/commerce";
-@import "haticons/scss/categories/directional";
+@import 'haticons/scss/categories/commerce';
+@import 'haticons/scss/categories/directional';
 ```
 
 #### LESS:
+
 ```less
 // Override variables if needed
-@hi-font-path: "~haticons/dist/fonts";
-@hi-prefix: ~"hi-";
+@hi-font-path: '~haticons/dist/fonts';
+@hi-prefix: ~'hi-';
 
 // Import core font-face & utilities
-@import "haticons/less/variables.less";
-@import "haticons/less/core.less";
+@import 'haticons/less/variables.less';
+@import 'haticons/less/core.less';
 
 // Import only the categories you need
-@import "haticons/less/categories/commerce.less";
-@import "haticons/less/categories/directional.less";
+@import 'haticons/less/categories/commerce.less';
+@import 'haticons/less/categories/directional.less';
 ```
 
 ---
@@ -382,8 +408,11 @@ Haticons pairs naturally with **[boodoo Framework](https://www.boodooframework.c
 
 ```html
 <!-- Include boodoo CSS & Haticons -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boodoo@latest/dist/css/boodoo.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.4/dist/css/haticons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boodoo@latest/dist/css/boodoo.min.css" />
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/haticons.min.css"
+/>
 
 <!-- Button with Haticon -->
 <button class="btn btn-primary d-inline-flex align-items-center gap-1">
@@ -400,7 +429,7 @@ Haticons pairs naturally with **[boodoo Framework](https://www.boodooframework.c
 <!-- Input search group -->
 <div class="input-group">
   <span class="input-group-text"><i class="hi-search"></i></span>
-  <input type="text" class="form-control" placeholder="Search icons...">
+  <input type="text" class="form-control" placeholder="Search icons..." />
 </div>
 ```
 
@@ -411,7 +440,9 @@ Haticons pairs naturally with **[boodoo Framework](https://www.boodooframework.c
 Icons should be made accessible depending on whether they are **decorative** or **meaningful**:
 
 ### 1. Decorative Icons (With Visible Text)
+
 When an icon is accompanied by visible text, hide it from assistive technologies using `aria-hidden="true"`:
+
 ```html
 <button class="btn btn-primary">
   <i class="hi-cart" aria-hidden="true"></i>
@@ -420,7 +451,9 @@ When an icon is accompanied by visible text, hide it from assistive technologies
 ```
 
 ### 2. Meaningful / Icon-Only Buttons
+
 When a button or link has no visible text, supply an accessible label via `aria-label` or a `.visually-hidden` text span:
+
 ```html
 <!-- Accessible icon-only button -->
 <button class="btn btn-outline-secondary" aria-label="Search icon catalog">
@@ -433,6 +466,7 @@ When a button or link has no visible text, supply an accessible label via `aria-
 ## 🔄 Canonical Names & Backward-Compatible Aliases
 
 To standardize icon naming without breaking existing code, Haticons provides **103 canonical aliases** resolving identically in CSS, LESS, Sass, React, Vue, and JS/TS:
+
 - **Frameworks & Languages**: `vue` (`vue-js`), `js` (`javascript`), `ts` (`typescript`), `py` (`python`), `rb` (`ruby`), `vscode` / `vs-code` (`visualstudiocode`), `azure` (`azurepipelines`), `vlc` (`vlcmediaplayer`), `ie` / `internet-explorer` (`internetexplorer`), `playstation` (`play-station`), `youtube` (`youtube-play`), `gdrive` / `google-drive` (`drive`).
 - **High-Frequency UI Actions & Objects**: `email` (`envelope`), `send` (`paper-plane`), `notification` (`bell`), `trash-can` / `delete` / `remove` (`trash`), `card` / `creditcard` (`credit-card`), `find` (`search`), `times` / `x-mark` (`close`), `check-mark` / `checkmark` (`check`), `star-outline` (`star-o`), `warning-circle` (`warning-o`), `info-circle` (`info`), `help-circle` (`question-circle`).
 - **AI & Social Aliases**: `chatgpt` (`openai`), `x` / `twitter-x` (`x-twitter`), `claude` (`anthropic`), `agy` / `google-antigravity` (`antigravity`), `windsurf` (`codeium`), `k8s` (`kubernetes`), `gcp` (`google-cloud`), `dark-mode` (`moon`), `ai` / `magic` (`sparkles`).
@@ -455,7 +489,7 @@ console.log(icon);
 
 // Resolves canonical aliases seamlessly
 const snapchat = getIcon('snapchat'); // Resolves to 'spanchat'
-const x = getIcon('x');               // Resolves to 'x-twitter'
+const x = getIcon('x'); // Resolves to 'x-twitter'
 
 // Get all icons in a category
 const commerceIcons = getByCategory('commerce');
@@ -483,7 +517,7 @@ npm run build:size
 ---
 
 ## 📖 Documentation, Examples & Reference
- 
+
 Visit the official documentation website for live examples, cheat sheets, and integration guides:
 
 - 🌐 **[Official Website](https://haticons.com/)** - Overview, npm installation, and live interactive previews.

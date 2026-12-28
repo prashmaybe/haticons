@@ -28,14 +28,28 @@ const LESS_CATEGORIES = path.join(LESS_DIR, 'categories');
 // Ensure output directories exist
 const DIST_SVG = path.join(DIST_DIR, 'svg');
 const DIST_ICONS = path.join(DIST_DIR, 'icons');
-[DIST_DIR, DIST_CSS, DIST_CATEGORIES_CSS, DIST_FONTS, DIST_DATA, DIST_SVG, DIST_ICONS, SCSS_DIR, SCSS_CATEGORIES, LESS_DIR, LESS_CATEGORIES].forEach(dir => {
+[
+  DIST_DIR,
+  DIST_CSS,
+  DIST_CATEGORIES_CSS,
+  DIST_FONTS,
+  DIST_DATA,
+  DIST_SVG,
+  DIST_ICONS,
+  SCSS_DIR,
+  SCSS_CATEGORIES,
+  LESS_DIR,
+  LESS_CATEGORIES
+].forEach((dir) => {
   if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
 });
 
 // 1. Load icon dataset and categorize
 const rawData = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
 const { icons, categorized, categories, aliases } = enrichIcons(rawData);
-console.log(`Loaded ${icons.length} unique icons across ${Object.keys(categories).length} categories with ${Object.keys(aliases).length} backward-compatible aliases.`);
+console.log(
+  `Loaded ${icons.length} unique icons across ${Object.keys(categories).length} categories with ${Object.keys(aliases).length} backward-compatible aliases.`
+);
 
 // Parse SVG font to extract glyph path definitions
 const svgFontContent = fs.readFileSync(path.join(FONTS_SRC, 'haticons.svg'), 'utf-8');
@@ -54,7 +68,7 @@ console.log(`Parsed ${Object.keys(glyphPaths).length} vector SVG paths from font
 
 // Generate standalone SVG files & individual JS/TS icon modules for tree-shaking
 let svgGeneratedCount = 0;
-icons.forEach(icon => {
+icons.forEach((icon) => {
   const d = glyphPaths[icon.name] || '';
   const svgContent = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="24" height="24" fill="currentColor">
   <g transform="scale(1, -1) translate(0, -960)">
@@ -105,7 +119,7 @@ export default _default;
 
 // Also create alias SVG files and icon modules so imports like `haticons/icons/snapchat` work smoothly
 Object.entries(aliases).forEach(([aliasName, targetName]) => {
-  const targetIcon = icons.find(i => i.name === targetName);
+  const targetIcon = icons.find((i) => i.name === targetName);
   if (targetIcon) {
     const d = glyphPaths[targetName] || '';
     const svgContent = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="24" height="24" fill="currentColor">
@@ -157,7 +171,9 @@ export default _default;
     fs.writeFileSync(path.join(DIST_ICONS, `${aliasName}.d.ts`), aliasDts);
   }
 });
-console.log(`Generated ${svgGeneratedCount} individual SVG files and tree-shakeable icon modules (with ${Object.keys(aliases).length} alias modules).`);
+console.log(
+  `Generated ${svgGeneratedCount} individual SVG files and tree-shakeable icon modules (with ${Object.keys(aliases).length} alias modules).`
+);
 
 // Compile & generate full font assets suite (TTF, WOFF, EOT, WOFF2) from haticons.svg
 try {
@@ -182,11 +198,19 @@ try {
   fs.writeFileSync(path.join(DIST_FONTS, 'haticons.woff'), woffBuffer);
   fs.writeFileSync(path.join(DIST_FONTS, 'haticons.eot'), eotBuffer);
   fs.writeFileSync(path.join(DIST_FONTS, 'haticons.woff2'), woff2Buffer);
-  console.log(`Compiled font formats: TTF (${(ttfBuffer.length / 1024).toFixed(1)} KB), WOFF (${(woffBuffer.length / 1024).toFixed(1)} KB), EOT (${(eotBuffer.length / 1024).toFixed(1)} KB), WOFF2 (${(woff2Buffer.length / 1024).toFixed(1)} KB)`);
+  console.log(
+    `Compiled font formats: TTF (${(ttfBuffer.length / 1024).toFixed(1)} KB), WOFF (${(woffBuffer.length / 1024).toFixed(1)} KB), EOT (${(eotBuffer.length / 1024).toFixed(1)} KB), WOFF2 (${(woff2Buffer.length / 1024).toFixed(1)} KB)`
+  );
 } catch (err) {
   console.warn('Font compilation warning:', err.message);
-  const fontFiles = ['haticons.eot', 'haticons.svg', 'haticons.ttf', 'haticons.woff', 'haticons.woff2'];
-  fontFiles.forEach(file => {
+  const fontFiles = [
+    'haticons.eot',
+    'haticons.svg',
+    'haticons.ttf',
+    'haticons.woff',
+    'haticons.woff2'
+  ];
+  fontFiles.forEach((file) => {
     const src = path.join(FONTS_SRC, file);
     const dest = path.join(DIST_FONTS, file);
     if (fs.existsSync(src)) fs.copyFileSync(src, dest);
@@ -199,8 +223,18 @@ fs.writeFileSync(path.join(DIST_DATA, 'icons.json'), JSON.stringify(icons));
 fs.writeFileSync(path.join(DIST_DATA, 'categories.json'), JSON.stringify(categories));
 fs.writeFileSync(path.join(DIST_DATA, 'aliases.json'), JSON.stringify(aliases));
 fs.writeFileSync(path.join(DIST_DATA, 'paths.json'), JSON.stringify(glyphPaths));
-fs.writeFileSync(path.join(DIST_DATA, 'paths.js'), 'module.exports = ' + JSON.stringify(glyphPaths) + ';\n');
-fs.writeFileSync(path.join(DIST_DATA, 'paths.mjs'), 'export default ' + JSON.stringify(glyphPaths) + ';\n');
+fs.writeFileSync(
+  path.join(DIST_DATA, 'paths.js'),
+  'module.exports = ' + JSON.stringify(glyphPaths) + ';\n'
+);
+fs.writeFileSync(
+  path.join(DIST_DATA, 'paths.mjs'),
+  'export default ' + JSON.stringify(glyphPaths) + ';\n'
+);
+fs.writeFileSync(
+  path.join(DIST_DATA, 'paths.d.ts'),
+  'declare const paths: Record<string, string>;\nexport default paths;\n'
+);
 fs.writeFileSync(path.join(ROOT_DIR, 'code', 'data', 'icons.json'), JSON.stringify(icons, null, 2));
 
 console.log('Categories overview:');
@@ -362,4 +396,3 @@ console.log('Generating legal pages (terms, privacy, license)...');
 require('./generate-legal.js');
 
 console.log('Build completed successfully!');
-
