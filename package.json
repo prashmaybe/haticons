@@ -27,7 +27,8 @@
     "llms-full.txt"
   ],
   "bin": {
-    "haticons": "./bin/haticons.js"
+    "haticons": "./bin/haticons.js",
+    "haticons-mcp": "./bin/haticons-mcp.js"
   },
   "exports": {
     ".": {

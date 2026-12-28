@@ -320,6 +320,12 @@
                 >
                   12. Cross-Platform &amp; Native Apps
                 </a>
+                <a
+                  class="nav-link text-muted py-0.5 px-1 rounded hover-bg-light"
+                  href="#mcp-server"
+                >
+                  13. AI &amp; MCP Server
+                </a>
               </nav>
               <hr class="my-31" />
               <a
@@ -1393,6 +1399,89 @@ console<span class="code-token-punct">.</span>log<span class="code-token-punct">
                 </tbody>
               </table>
             </div>
+          </section>
+
+          <!-- 13. AI & MCP Server -->
+          <section id="mcp-server" class="tutorial-section mt-2 pt-2 border-top">
+            <div class="d-flex align-items-center gap-1 mb-1">
+              <span class="badge bg-primary text-white rounded-pill px-1 py-0.5 text-2xs fw-bold"
+                >13</span
+              >
+              <h2 class="fw-bold text-dark fs-xl mb-0">
+                AI &amp; MCP Server (<code>haticons-mcp</code>)
+              </h2>
+            </div>
+            <p class="text-muted text-sm mb-2">
+              Haticons ships a zero-dependency stdio MCP server backed exclusively by the compact
+              <code>dist/data/ai-index.json</code> (no SVG path geometry). Connecting it lets AI
+              coding agents verify icon names, aliases, and component imports without hallucinating
+              or bloating context.
+            </p>
+
+            <h3 class="fw-semibold text-dark fs-base mb-1">MCP Client Configuration</h3>
+            <p class="text-muted text-sm mb-1">
+              Add the following entry to your MCP client configuration (Claude Desktop, Cursor,
+              Windsurf, VS Code, or Antigravity):
+            </p>
+            <div class="code-snippet mb-2">
+              <pre class="code-snippet-body mb-0"><code>{
+  "mcpServers": {
+    "haticons": {
+      "command": "npx",
+      "args": ["haticons-mcp"]
+    }
+  }
+}</code></pre>
+            </div>
+
+            <h3 class="fw-semibold text-dark fs-base mb-1">Available Tools</h3>
+            <div class="table-responsive">
+              <table class="table table-sm table-bordered text-sm mb-2">
+                <thead class="table-light">
+                  <tr>
+                    <th>Tool</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><code>search_icons</code></td>
+                    <td>
+                      Search canonical names and aliases (optional <code>category</code> and
+                      <code>limit</code>).
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><code>get_icon</code></td>
+                    <td>
+                      Verify an exact icon or alias and return its CSS class, component name, and
+                      HTML/React/Vue/SVG usage snippets.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><code>list_categories</code></td>
+                    <td>List all 14 categories and their icon counts.</td>
+                  </tr>
+                  <tr>
+                    <td><code>list_icons_in_category</code></td>
+                    <td>List all canonical icon names in a specific category.</td>
+                  </tr>
+                  <tr>
+                    <td><code>get_utilities</code></td>
+                    <td>
+                      Return valid utility classes (sizes, transforms, animations, variants) and
+                      package exports.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p class="text-muted text-sm mb-0">
+              For non-MCP workflows, point your AI tool at <code>llms.txt</code> (overview &amp; API
+              patterns), <code>llms-full.txt</code> (compact full catalog), or
+              <code>dist/data/ai-index.json</code> (machine-readable index).
+            </p>
           </section>
         </main>
       </div>

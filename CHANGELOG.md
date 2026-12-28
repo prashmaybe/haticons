@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Zero-Dependency MCP Server (`haticons-mcp`)**: Added `bin/haticons-mcp.js` (registered in `package.json` `bin`) backed exclusively by `dist/data/ai-index.json` (no SVG path geometry) to prevent icon hallucination and context bloat. Exposes `search_icons`, `get_icon`, `list_categories`, `list_icons_in_category`, and `get_utilities`.
 - **TypeScript Declaration for Paths Data**: Emitted `dist/data/paths.d.ts` during the build for full TypeScript support when consuming path geometry data.
 
 ### Fixed

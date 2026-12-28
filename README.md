@@ -527,6 +527,31 @@ Visit the official documentation website for live examples, cheat sheets, and in
 
 ---
 
+## 🤖 AI / MCP Server (`haticons-mcp`)
+
+Haticons includes a zero-dependency stdio MCP server (`bin/haticons-mcp.js`) backed by the compact `dist/data/ai-index.json` (no SVG path geometry), preventing icon hallucination and context bloat:
+
+```json
+{
+  "mcpServers": {
+    "haticons": {
+      "command": "npx",
+      "args": ["haticons-mcp"]
+    }
+  }
+}
+```
+
+Tools exposed:
+
+- `search_icons` — search canonical names and aliases (optional `category`, `limit`)
+- `get_icon` — verify an exact icon/alias and get HTML, React, Vue, and SVG snippets
+- `list_categories` — list all 14 categories and counts
+- `list_icons_in_category` — list canonical icon names in a category
+- `get_utilities` — return valid utility classes and package exports
+
+---
+
 ## 📋 Changelog
 
 Detailed release notes and migration guides can be found in [CHANGELOG.md](CHANGELOG.md) or online at [haticons.com/changelogs.html](https://haticons.com/changelogs.html).
