@@ -20,19 +20,21 @@ const aliases = JSON.parse(fs.readFileSync(path.join(DIST_DATA, 'aliases.json'),
 
 // Group icon names by category (sorted for deterministic output)
 const byCategory = {};
-Object.keys(categories).forEach(cat => {
+Object.keys(categories).forEach((cat) => {
   byCategory[cat] = [];
 });
-icons.forEach(icon => {
+icons.forEach((icon) => {
   if (!byCategory[icon.category]) byCategory[icon.category] = [];
   byCategory[icon.category].push(icon.name);
 });
-Object.keys(byCategory).forEach(cat => byCategory[cat].sort());
+Object.keys(byCategory).forEach((cat) => byCategory[cat].sort());
 
 const sortedAliases = {};
-Object.keys(aliases).sort().forEach(k => {
-  sortedAliases[k] = aliases[k];
-});
+Object.keys(aliases)
+  .sort()
+  .forEach((k) => {
+    sortedAliases[k] = aliases[k];
+  });
 
 const version = PKG.version;
 const iconCount = icons.length;
@@ -73,8 +75,25 @@ const aiIndex = {
     aiIndex: 'haticons/data/ai-index.json'
   },
   utilities: {
-    sizes: ['hi-xs', 'hi-sm', 'hi-md', 'hi-lg', 'hi-xl', 'hi-2x', 'hi-3x', 'hi-4x', 'hi-5x', 'hi-fw'],
-    transforms: ['hi-rotate-90', 'hi-rotate-180', 'hi-rotate-270', 'hi-flip-horizontal', 'hi-flip-vertical'],
+    sizes: [
+      'hi-xs',
+      'hi-sm',
+      'hi-md',
+      'hi-lg',
+      'hi-xl',
+      'hi-2x',
+      'hi-3x',
+      'hi-4x',
+      'hi-5x',
+      'hi-fw'
+    ],
+    transforms: [
+      'hi-rotate-90',
+      'hi-rotate-180',
+      'hi-rotate-270',
+      'hi-flip-horizontal',
+      'hi-flip-vertical'
+    ],
     animations: ['hi-spin', 'hi-pulse', 'hi-bounce', 'hi-shake', 'hi-hover-rotate'],
     variants: ['hi-duotone']
   },
@@ -86,7 +105,10 @@ fs.writeFileSync(path.join(DIST_DATA, 'ai-index.json'), JSON.stringify(aiIndex))
 
 // 2. Concise llms.txt (kept minimal for zero context bloat)
 const categorySummary = Object.entries(byCategory)
-  .map(([cat, list]) => `- \`${cat}\` (${list.length}): ${categories[cat] ? categories[cat].description : ''}`)
+  .map(
+    ([cat, list]) =>
+      `- \`${cat}\` (${list.length}): ${categories[cat] ? categories[cat].description : ''}`
+  )
   .join('\n');
 
 const llmsTxt = `# Haticons
@@ -102,9 +124,10 @@ const llmsTxt = `# Haticons
 - Repository: https://github.com/prashmaybe/haticons
 - Full Icon Catalog (names & aliases only): \`llms-full.txt\`
 - Machine-readable AI Index: \`dist/data/ai-index.json\` (\`haticons/data/ai-index.json\`)
+- MCP Server (zero-dependency stdio): \`npx haticons-mcp\` (\`bin/haticons-mcp.js\`)
 
 ## Anti-Hallucination Rule
-Never invent an icon name, class, or component. Verify every icon name against \`dist/data/ai-index.json\` or \`llms-full.txt\` before emitting code. Do NOT read \`dist/data/paths.json\` (large SVG path data).
+Never invent an icon name, class, or component. Verify every icon name via the \`haticons-mcp\` server (\`search_icons\` / \`get_icon\`), \`dist/data/ai-index.json\`, or \`llms-full.txt\` before emitting code. Do NOT read \`dist/data/paths.json\` (large SVG path data).
 
 ## Installation & CDN
 - npm: \`npm install haticons\`
@@ -162,4 +185,6 @@ ${aliasLines}
 fs.writeFileSync(path.join(ROOT_DIR, 'llms-full.txt'), llmsFullTxt);
 
 const aiIndexSize = fs.statSync(path.join(DIST_DATA, 'ai-index.json')).size;
-console.log(`Generated AI compliance assets: dist/data/ai-index.json (${(aiIndexSize / 1024).toFixed(1)} KB), llms.txt, llms-full.txt`);
+console.log(
+  `Generated AI compliance assets: dist/data/ai-index.json (${(aiIndexSize / 1024).toFixed(1)} KB), llms.txt, llms-full.txt`
+);

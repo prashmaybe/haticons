@@ -1,13 +1,13 @@
 const fs = require('fs');
 const path = require('path');
 const {
-    ROOT_DIR,
-    getHtmlHead,
-    getAnnouncementBar,
-    getNavbar,
-    getFooter,
-    getSubsetModal,
-    getToast
+  ROOT_DIR,
+  getHtmlHead,
+  getAnnouncementBar,
+  getNavbar,
+  getFooter,
+  getSubsetModal,
+  getToast
 } = require('./template.js');
 
 // 1. Terms of Use
@@ -15,9 +15,9 @@ const termsHtml = `<!DOCTYPE html>
 <html lang="en" data-boodoo-theme="light">
 <head>
 ${getHtmlHead(
-    'Terms of Use | Haticons by PebbleBenders',
-    'Terms of Use and conditions for downloading, using, and embedding Haticons icon suite and web components.',
-    'haticons terms, open source terms of use, haticons licensing terms'
+  'Terms of Use | Haticons by PebbleBenders',
+  'Terms of Use and conditions for downloading, using, and embedding Haticons icon suite and web components.',
+  'haticons terms, open source terms of use, haticons licensing terms'
 )}
 </head>
 
@@ -94,9 +94,9 @@ const privacyHtml = `<!DOCTYPE html>
 <html lang="en" data-boodoo-theme="light">
 <head>
 ${getHtmlHead(
-    'Privacy Policy | Haticons by PebbleBenders',
-    'Privacy Policy regarding user data, cookies, and privacy practices on Haticons website.',
-    'haticons privacy policy, user privacy, cookies notice'
+  'Privacy Policy | Haticons by PebbleBenders',
+  'Privacy Policy regarding user data, cookies, and privacy practices on Haticons website.',
+  'haticons privacy policy, user privacy, cookies notice'
 )}
 </head>
 
@@ -169,17 +169,17 @@ ${getFooter('privacy')}
 // 3. License Page
 const licenseFileText = fs.readFileSync(path.join(ROOT_DIR, 'LICENSE'), 'utf-8');
 const escapedLicense = licenseFileText
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
+  .replace(/&/g, '&amp;')
+  .replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;');
 
 const licenseHtml = `<!DOCTYPE html>
 <html lang="en" data-boodoo-theme="light">
 <head>
 ${getHtmlHead(
-    'License (GPL-3.0) | Haticons by PebbleBenders',
-    'Open source license details for Haticons - GNU General Public License v3.0.',
-    'haticons license, gpl 3.0, open source icon license, pebblebenders'
+  'License (GPL-3.0) | Haticons by PebbleBenders',
+  'Open source license details for Haticons - GNU General Public License v3.0.',
+  'haticons license, gpl 3.0, open source icon license, pebblebenders'
 )}
 </head>
 
@@ -254,7 +254,7 @@ ${getNavbar('other')}
                 <span>Brand Icons &amp; Third-Party Trademarks</span>
             </h2>
             <p class="text-muted text-xs mb-0">
-                All third-party company, product, and service brand logos included in the <code>brands</code> category (e.g. Apple, Google, GitHub, Twitter/X, Cursor, Trae, Antigravity, Boodoo, Claude, etc.) are trademarks or registered trademarks of their respective owners. Their inclusion in Haticons does not constitute or imply any affiliation, sponsorship, or endorsement. The GNU General Public License applies to the Haticons font library engine, build tooling, and original vector paths. When embedding brand logos, you are responsible for complying with the respective trademark owner's brand asset and usage guidelines. For a complete audited category inventory, see the <a href="https://github.com/prashmaybe/haticons/blob/release/1.0.4/PROVENANCE.md" target="_blank" rel="noopener" class="text-primary fw-medium">Asset Provenance Manifest</a>.
+                All third-party company, product, and service brand logos included in the <code>brands</code> category (e.g. Apple, Google, GitHub, Twitter/X, Cursor, Trae, Antigravity, Boodoo, Claude, etc.) are trademarks or registered trademarks of their respective owners. Their inclusion in Haticons does not constitute or imply any affiliation, sponsorship, or endorsement. The GNU General Public License applies to the Haticons font library engine, build tooling, and original vector paths. When embedding brand logos, you are responsible for complying with the respective trademark owner's brand asset and usage guidelines. For a complete audited category inventory, see the <a href="https://github.com/prashmaybe/haticons/blob/release/1.0.5/PROVENANCE.md" target="_blank" rel="noopener" class="text-primary fw-medium">Asset Provenance Manifest</a>.
             </p>
         </div>
 
@@ -287,4 +287,6 @@ fs.writeFileSync(path.join(ROOT_DIR, 'code', 'terms.html'), termsHtml);
 fs.writeFileSync(path.join(ROOT_DIR, 'code', 'privacy.html'), privacyHtml);
 fs.writeFileSync(path.join(ROOT_DIR, 'code', 'license.html'), licenseHtml);
 
-console.log('Legal pages generated successfully: code/terms.html, code/privacy.html, code/license.html');
+console.log(
+  'Legal pages generated successfully: code/terms.html, code/privacy.html, code/license.html'
+);

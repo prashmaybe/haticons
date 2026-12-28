@@ -7,26 +7,44 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.6] - 2026-12-28
+
+### Added
+
+- **Zero-Dependency MCP Server (`haticons-mcp`)**: Added `bin/haticons-mcp.js` (registered in `package.json` `bin`) backed exclusively by `dist/data/ai-index.json` (no SVG path geometry) to prevent icon hallucination and context bloat. Exposes `search_icons`, `get_icon`, `list_categories`, `list_icons_in_category`, and `get_utilities`.
+- **TypeScript Declaration for Paths Data**: Emitted `dist/data/paths.d.ts` during the build for full TypeScript support when consuming path geometry data.
+
+### Fixed
+
+- **50 Realigned, Rescaled & Normalized Vector Icons**: Re-centered on the font em-square (`512, 448`) and normalized scale for undersized and overflowing glyphs in `code/assets/fonts/haticons.svg`, then recompiled all webfonts (`ttf`, `eot`, `woff`, `woff2`) and generated SVGs:
+  - **Re-centered & scaled up**: `moon`, `svelte`, `n8n`, `grip-horizontal`, `more-horizontal`, `history`, `close`, `quote`, `skip-back`, `skip-forward`, `volume-mute`, `highlighter`, `drizzle`.
+  - **Re-centered**: `eraser`, `wifi`, `bookmark`, `bookmark-o`, `paperclip`, `truck`, `trending-down`, `cohere`.
+  - **Scaled down / re-centered to prevent clipping**: `fire`, `phone`, `cat-paw`, `tumblr`, `paint-bucket`, `attachment1`, `tinder-icon`, `bean-bag`, `chart`, `turn-left`, `turn-right`, `volume-up`, `doctor`, `google-plus`, `google`, `spades`, `suru`, `plugin`, `mailchimp`, `mailru`, `bitcoin`, `tux`, `firefox`, `tooth`, `digitalocean`, `eventbrite`, `inkscape`, `internetexplorer`, `laravelhorizon`.
+
 ## [1.0.5] - 2026-12-27
 
 ### Added
+
 - **106 New Icons (`\f249`–`\f2b2`)**: Added 106 missing icons across Core UI & Controls, Developer & DevOps, Security & Auth, Commerce & Finance, Files & Media, and Modern Tech & AI Brands, bringing the total to **769 unique icons** and **104 aliases**.
 - **AI Compliance Assets**: Added `scripts/generate-ai.js` (integrated into `npm run build`) to automatically generate `dist/data/ai-index.json`, `llms.txt`, and `llms-full.txt`, plus universal IDE instructions (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules/haticons.mdc`, `.github/copilot-instructions.md`, `.windsurfrules`).
 
 ## [1.0.4] - 2026-12-20
 
 ### Added
+
 - **10 Dashboard, Analytics & Layout Icons (`\f23d`–`\f246`)**: Added `dashboard`, `dashboard-grid`, `analytics`, `gauge`, `sidebar-left`, `layout-panels`, `activity`, `trending-up`, `trending-down`, and `widgets` under the `interface` category (`651` → `661` unique icons).
 - **Opera & Brave Browser Icons (`\f247`–`\f248`)**: Added `opera` (`hi-opera`, `\f247`) and `brave` (`hi-brave`, `\f248`) vector icons under the `brands` category, bringing the total to **663 unique icons** and **104 aliases**.
 - **Webfont & Bundle Size Updates**: Recompiled and committed updated webfont assets (`haticons.woff2`, `haticons.woff`, `haticons.ttf`, `haticons.eot`, `haticons.svg`) and refreshed `BUNDLE_SIZE.md` metrics.
 
 ### Changed
+
 - **Safari Categorization**: Moved the existing `safari` (`hi-safari`, `\f23c`) icon from `interface` to the `brands` category alongside `chrome`, `firefox`, and `edge` (`brands`: `316` icons, `interface`: `159` icons).
 - **Documentation, Website & Release Manifests**: Updated version references from `1.0.3` to `1.0.4` across `package.json`, `README.md`, `PROVENANCE.md`, `code/changelogs.html`, `code/tutorial.html`, `scripts/bundle-size.js`, `scripts/generate-legal.js`, and `scripts/verify-release.js` (`53/53` checks passing), and regenerated all site pages, CSS/SCSS/LESS bundles, and multi-platform packages (React, Vue, Svelte, SolidJS, Angular, Web Components, React Native, Flutter/Dart, Iconify JSON).
 
 ## [1.0.3] - 2026-12-12
 
 ### Added
+
 - **`login` Icon (`hi-login`, alias `signin`)**: Added the `login` vector icon (`\f1eb`) under the `interface` category, matching the `logout` icon style, bringing the total to 570 icons and 104 aliases.
 - **81 New UI, Media, Editor, Commerce, Device, Navigation, Time & Brand Icons**: Added 81 missing icons (`\f1ec`–`\f23c`) across 8 categories (e.g., `sliders`, `more-vertical`, `more-horizontal`, `save`, `cut`, `eye-off`, `bell-off`, `paperclip`, `fast-forward`, `rewind`, `headphones`, `send`, `comment`, `bold`, `italic`, `underline`, `strikethrough`, `qr-code`, `barcode`, `truck`, `package`, `laptop`, `desktop`, `tablet`, `smartphone`, `stopwatch`, `timer`, `youtube`, `linux`, `safari`, `x`), bringing the total to **651 unique icons** and **104 aliases**.
 - **Website Accessibility**: Added `aria-label` attributes to all form fields (`<input>`, `<select>`, `<textarea>`) across all website pages and generator templates.
@@ -34,6 +52,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.2] - 2026-11-05
 
 ### Added
+
 - **Rotation, Flip & Utility Transform Classes**: Added rotation helpers (`.hi-rotate-90`, `.hi-rotate-180`, `.hi-rotate-270`), directional flipping utilities (`.hi-flip-horizontal`, `.hi-flip-vertical`), and micro sizing modifier (`.hi-xs`) across LESS, SCSS, and compiled CSS bundles.
 - **High-Frequency Icon & Brand Canonical Aliases (103 Total Aliases)**:
   - **Frameworks & Languages**: `vue` (`vue-js`), `js` (`javascript`), `ts` (`typescript`), `py` (`python`), `rb` (`ruby`), `vscode` / `vs-code` (`visualstudiocode`), `azure` (`azurepipelines`), `vlc` (`vlcmediaplayer`), `ie` / `internet-explorer` (`internetexplorer`), `playstation` (`play-station`), `youtube` (`youtube-play`), and `gdrive` / `google-drive` (`drive`).
@@ -81,6 +100,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Added automated bundle size benchmarking (`scripts/bundle-size.js` and `BUNDLE_SIZE.md`).
 
 ### Fixed
+
 - **Category CSS Font Path Resolution**: Corrected relative font URL path (`../../fonts/`) in all standalone category stylesheets (`dist/css/categories/*.css`), ensuring webfonts resolve correctly from category entry points.
 - **Category & Core Font Exception Alignment**: Clean build pipeline ensuring all 14 modular stylesheets share core font rules seamlessly without duplication.
 - **Updated Bundle Sizes & Benchmarks**: Synchronized latest Brotli and Gzip size metrics reflecting core transforms and canonical alias footprint across full webfont (100.24 KB raw) and minified CSS (75.40 KB raw, 12.16 KB gzip, 8.97 KB brotli).
@@ -91,6 +111,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.1] - 2026-10-28
 
 ### Added
+
 - **Full LESS Support**: Added complete modular LESS preprocessor sources under `less/`, including `variables.less`, `core.less`, 14 category files (`less/categories/*.less`), and bundle entry `haticons.less`.
 - **Package Exports for LESS**: Configured package entry `"less": "less/haticons.less"` and `./less/*` exports mapping in `package.json`.
 - **Official CLI Tool**: Introduced `haticons` command-line utility (`bin/haticons.js` / `npx haticons`) for searching icons, category exploration, metadata inspection, and SVG extraction.
@@ -106,6 +127,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Server Caching & Security**: Added Apache `.htaccess` server configuration featuring Gzip/Brotli compression, Webfont CORS headers (`Access-Control-Allow-Origin: *`), and browser cache headers.
 
 ### Fixed
+
 - **Clean Build Output**: Silenced Dart Sass `@import` deprecation warnings during standalone and category bundle compilation pipelines (`scripts/compiler.js`).
 - **CDN Version References**: Updated documentation and interactive snippets to reference version 1.0.1.
 
@@ -114,6 +136,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.0] - 2026-10-27
 
 ### Added
+
 - **Official npm Package Publishing**: Published as [`haticons`](https://www.npmjs.com/package/haticons) with full TypeScript type definitions (`index.d.ts`), CJS (`index.js`), and ESM (`index.mjs`) module entry points.
 - **Tree-Shakable Icon Components & Vector SVGs**: Individual JavaScript and ESM icon modules generated in `dist/icons/` and standalone SVG assets in `dist/svg/`.
 - **14 Granular Icon Categories**: Grouped all 494 icons into focused collections:
@@ -153,6 +176,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.9.0] - Historical Legacy
 
 ### Added
+
 - Initial webfont generator for Haticons icon suite.
 - Monolithic `haticons.css` stylesheet and basic webfont bundles (`.eot`, `.woff`, `.ttf`, `.svg`).
 - Single-page PHP cheatsheet previewer.
