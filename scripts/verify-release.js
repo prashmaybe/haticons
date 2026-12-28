@@ -371,6 +371,36 @@ assert(
   `All form fields in code/*.html have aria-label (unlabeled: ${unlabeledFormFields})`
 );
 
+// 9. CLI & MCP Smoke Tests
+console.log(`\n[Suite 9: CLI & MCP Smoke Tests]`);
+assert(
+  fs.existsSync(path.join(ROOT_DIR, 'bin', 'haticons.js')),
+  'CLI entrypoint bin/haticons.js exists'
+);
+assert(
+  fs.existsSync(path.join(ROOT_DIR, 'bin', 'haticons-mcp.js')),
+  'MCP server entrypoint bin/haticons-mcp.js exists'
+);
+try {
+  const initMcpOut = execSync('node bin/haticons.js init-mcp', { cwd: ROOT_DIR, encoding: 'utf8' });
+  assert(
+    initMcpOut.includes('haticons-mcp'),
+    'CLI init-mcp prints valid haticons-mcp config snippet'
+  );
+} catch (e) {
+  assert(false, `CLI init-mcp failed: ${e.message}`);
+}
+try {
+  const validateOut = execSync('node bin/haticons.js validate --src=./nonexistent-dir --json', {
+    cwd: ROOT_DIR,
+    encoding: 'utf8'
+  });
+  const parsed = JSON.parse(validateOut);
+  assert(parsed.ok === true, 'CLI validate --json outputs valid JSON report');
+} catch (e) {
+  assert(false, `CLI validate --json failed: ${e.message}`);
+}
+
 console.log(`\n======================================================`);
 if (failures.length > 0) {
   console.error(`🚨 RELEASE VERIFICATION FAILED: ${failures.length} errors found.`);

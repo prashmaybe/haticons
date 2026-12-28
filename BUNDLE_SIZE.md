@@ -1,6 +1,6 @@
 # Haticons Bundle Size & Performance Benchmark
 
-**Version**: 1.0.6  
+**Version**: 1.0.7  
 **Generated**: 2026-12-28  
 **Architecture**: Modular Category Subsets, Core Font Sharing, & Zero-Waste Tree-Shaking  
 
@@ -11,7 +11,7 @@
 - **Single Tree-Shaken Icon**: **858 B** gzipped (Zero webfont download required).
 - **Core CSS Framework**: **855 B** gzipped (`core.min.css`).
 - **Category Glyphs Only**: **300 B - 1 KB** gzipped when paired with `core.min.css`.
-- **Full 769-Icon Webfont**: **108.30 KB** raw WOFF2 covering all 14 categories.
+- **Full 769-Icon Webfont**: **108.04 KB** raw WOFF2 covering all 14 categories.
 
 ---
 
@@ -21,7 +21,7 @@
 
 | Asset / Bundle | Target Description | Raw Size | Gzip Size | Brotli Size |
 | :--- | :--- | :---: | :---: | :---: |
-| **Full Webfont (`haticons.woff2`)** | Complete 769-icon vector font | 108.30 KB | **108.35 KB** | 108.31 KB |
+| **Full Webfont (`haticons.woff2`)** | Complete 769-icon vector font | 108.04 KB | **107.97 KB** | 108.04 KB |
 | **Full CSS Minified (`haticons.min.css`)** | All 769 icon classes + utilities | 97.71 KB | **15.60 KB** | 11.42 KB |
 | **Core CSS (`core.min.css`)** | @font-face + base sizing & animations | 2.40 KB | **855 B** | 767 B |
 
@@ -86,14 +86,14 @@
 2. **For Multi-Category Web Applications**:
    Load `core.min.css` once, then import only required category glyphs:
    ```html
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/core.min.css">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/categories/commerce-only.min.css">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/categories/interface-only.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.7/dist/css/core.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.7/dist/css/categories/commerce-only.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.7/dist/css/categories/interface-only.min.css">
    ```
 
 3. **For High-Traffic General Websites**:
    Use the compressed `haticons.min.css` and pre-connect your CDN:
    ```html
-   <link rel="preload" href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/fonts/haticons.woff2" as="font" type="font/woff2" crossorigin>
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/haticons.min.css">
+   <link rel="preload" href="https://cdn.jsdelivr.net/npm/haticons@1.0.7/dist/fonts/haticons.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.7/dist/css/haticons.min.css">
    ```

@@ -54,7 +54,7 @@
     <div
       class="py-1 px-1 text-center bg-primary text-white text-sm fw-medium d-flex flex-wrap align-items-center justify-content-center gap-1 top-announcement-bar"
     >
-      <span class="badge bg-white text-primary rounded-pill px-1 py-0.5 fw-bold">v1.0.6</span>
+      <span class="badge bg-white text-primary rounded-pill px-1 py-0.5 fw-bold">v1.0.7</span>
       <span>769+ Modular Vector &amp; Font Icons for Web, iOS, Android, and Desktop</span>
       <span class="d-none d-md-inline text-white-50">&bull;</span>
       <span class="d-none d-md-inline text-white-50">Free &amp; Open Source (GPL-3.0)</span>
@@ -241,15 +241,61 @@
 
     <!-- Main Changelog Timeline -->
     <main class="container pt-3 changelogs-main-container">
+      <!-- Release 1.0.7 -->
+      <article class="card p-2 rounded-4 border bg-white shadow-xs mb-2">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-1 mb-1">
+          <div class="d-flex align-items-center gap-1">
+            <span class="badge bg-primary text-white rounded-pill px-1 py-0.5">v1.0.7</span>
+            <span
+              class="badge bg-success-soft text-white border border-success-subtle rounded-pill text-xs"
+              >Latest Release</span
+            >
+          </div>
+          <time class="text-muted text-xs font-monospace d-inline-flex align-items-center gap-0.5"
+            ><i class="hi-calendar" aria-hidden="true"></i>December 29, 2026</time
+          >
+        </div>
+
+        <h2 class="fw-bold text-dark fs-3xl mb-1">
+          Tree-Shaking Hint, CLI Validator, MCP Upgrades &amp; Barrel Fix
+        </h2>
+
+        <p class="text-muted text-sm mb-2">
+          Improves bundler tree-shaking, adds project-wide icon validation and MCP setup tooling to
+          the CLI, expands <code>haticons-mcp</code> snippets and search, and resolves
+          case-insensitive barrel export collisions.
+        </p>
+
+        <ul class="text-sm text-muted mb-0 ps-2">
+          <li class="mb-0.5">
+            <strong>Added <code>sideEffects: false</code></strong> in <code>package.json</code> for
+            more aggressive tree-shaking in Vite, Rollup, and Webpack.
+          </li>
+          <li class="mb-0.5">
+            <strong>Added <code>haticons validate --src=./src [--json]</code></strong> with typo
+            suggestions and CI-friendly JSON output, plus
+            <strong><code>haticons init-mcp</code></strong>
+            for instant MCP client config generation.
+          </li>
+          <li class="mb-0.5">
+            <strong>Enhanced <code>haticons-mcp</code></strong> with multi-framework snippets
+            (<code>dynamicReact</code>, <code>svelte</code>, <code>solid</code>,
+            <code>angular</code>, <code>wc</code>, <code>reactNative</code>) and
+            space/hyphen/underscore-normalized search.
+          </li>
+          <li class="mb-0.5">
+            <strong>Fixed case-insensitive barrel exports</strong> (<code>HiQrcode</code> /
+            <code>HiQrCode</code>) in <code>scripts/generate-packages.js</code> to prevent
+            <code>MISSING_EXPORT</code> errors on Windows/macOS.
+          </li>
+        </ul>
+      </article>
+
       <!-- Release 1.0.6 -->
       <article class="card p-2 rounded-4 border bg-white shadow-xs mb-2">
         <div class="d-flex flex-wrap align-items-center justify-content-between gap-1 mb-1">
           <div class="d-flex align-items-center gap-1">
             <span class="badge bg-primary text-white rounded-pill px-1 py-0.5">v1.0.6</span>
-            <span
-              class="badge bg-success-soft text-white border border-success-subtle rounded-pill text-xs"
-              >Latest Release</span
-            >
           </div>
           <time class="text-muted text-xs font-monospace d-inline-flex align-items-center gap-0.5"
             ><i class="hi-calendar" aria-hidden="true"></i>December 28, 2026</time

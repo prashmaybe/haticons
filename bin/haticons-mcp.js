@@ -50,7 +50,13 @@ function buildIconPayload(canonicalName, requestedName) {
     usage: {
       html: `<i class="${index.prefix}${canonicalName}" aria-hidden="true"></i>`,
       react: `import { ${component} } from 'haticons/react';`,
+      dynamicReact: `<Haticon name="${canonicalName}" />`,
       vue: `import { ${component} } from 'haticons/vue';`,
+      svelte: `import { ${component} } from 'haticons/svelte';`,
+      solid: `import { ${component} } from 'haticons/solid';`,
+      angular: `import { ${component} } from 'haticons/angular';`,
+      wc: `<haticons-icon name="${canonicalName}"></haticons-icon>`,
+      reactNative: `import { ${component} } from 'haticons/react-native';`,
       svg: `https://cdn.jsdelivr.net/npm/haticons@${index.version}/dist/svg/${canonicalName}.svg`
     }
   };
@@ -64,11 +70,16 @@ function searchIcons(query, category, limit = 20) {
   const q = String(query || '')
     .trim()
     .toLowerCase();
+  const qNorm = q.replace(/[\s_-]+/g, '');
   const maxResults = Math.max(1, Math.min(100, Number(limit) || 20));
   const seen = new Set();
   const results = [];
 
   const pool = category ? index.categories[category] || [] : allIcons;
+  const matches = (str) => {
+    const s = str.toLowerCase();
+    return s.includes(q) || (qNorm && s.replace(/[\s_-]+/g, '').includes(qNorm));
+  };
 
   // Exact match first
   if (q && iconToCategory[q] && (!category || iconToCategory[q] === category)) {
@@ -98,7 +109,7 @@ function searchIcons(query, category, limit = 20) {
   for (const name of pool) {
     if (results.length >= maxResults) break;
     if (seen.has(name)) continue;
-    if (!q || name.toLowerCase().includes(q)) {
+    if (!q || matches(name)) {
       seen.add(name);
       results.push({
         name,
@@ -115,7 +126,7 @@ function searchIcons(query, category, limit = 20) {
       if (results.length >= maxResults) break;
       if (seen.has(target)) continue;
       if (category && iconToCategory[target] !== category) continue;
-      if (alias.toLowerCase().includes(q)) {
+      if (matches(alias)) {
         seen.add(target);
         results.push({
           name: target,

@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.0.7] - 2026-12-29
 
+### Added
+
+- **Tree-Shaking Hint (`sideEffects: false`)**: Added `"sideEffects": false` to `package.json` for more aggressive bundler tree-shaking (Vite, Rollup, Webpack).
+- **Multi-Framework Snippets & Normalized Search in `haticons-mcp`**: Expanded `get_icon` `usage` output to include `dynamicReact`, `svelte`, `solid`, `angular`, `wc`, and `reactNative` import snippets, and added space/hyphen/underscore-normalized matching to `search_icons` (e.g., `"qr code"` matches `qr-code` / `qrcode`).
+- **CLI Icon Validator (`haticons validate`)**: Added `npx haticons validate --src=./src [--json]` in `bin/haticons.js` to scan projects for `hi-*` classes and `<Haticon name="..." />` usages against `dist/data/ai-index.json`, with typo suggestions and CI-friendly JSON output, and updated `haticons list` to display the version from `package.json`.
+- **CLI MCP Setup Helper (`haticons init-mcp`)**: Added `npx haticons init-mcp` to print ready-to-use `haticons-mcp` configuration JSON for Claude Desktop, Cursor, VS Code, and Windsurf.
+- **Release Verification Smoke Tests (Suite 9)**: Added CLI (`init-mcp`, `validate --json`) and MCP entrypoint smoke tests to `scripts/verify-release.js` (`57/57` checks).
+
 ### Fixed
 
 - **Case-Insensitive Barrel Exports (`HiQrcode` / `HiQrCode`)**: Updated `scripts/generate-packages.js` to map component filenames case-insensitively when generating React and Vue barrel files (`index.js`, `index.mjs`, `index.d.ts`), preventing `MISSING_EXPORT` errors on Windows/macOS filesystems.
