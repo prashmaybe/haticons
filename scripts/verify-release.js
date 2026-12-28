@@ -44,13 +44,13 @@ console.log(`[Suite 1: Version Consistency & Manifests]`);
 assert(PKG.version === '1.0.6', `package.json version is 1.0.6 (found: ${PKG.version})`);
 
 const changelogContent = fs.readFileSync(path.join(ROOT_DIR, 'CHANGELOG.md'), 'utf8');
-assert(changelogContent.includes('## [1.0.5]'), 'CHANGELOG.md contains release notes for [1.0.5]');
+assert(changelogContent.includes('## [1.0.6]'), 'CHANGELOG.md contains release notes for [1.0.6]');
 
 const provenancePath = path.join(ROOT_DIR, 'PROVENANCE.md');
 assert(fs.existsSync(provenancePath), 'PROVENANCE.md exists');
 if (fs.existsSync(provenancePath)) {
   const prov = fs.readFileSync(provenancePath, 'utf8');
-  assert(prov.includes('1.0.5'), 'PROVENANCE.md references version 1.0.5');
+  assert(prov.includes('1.0.6'), 'PROVENANCE.md references version 1.0.6');
   assert(
     prov.includes('Font & Asset Embedding Exception'),
     'PROVENANCE.md includes Font & Asset Embedding Exception'

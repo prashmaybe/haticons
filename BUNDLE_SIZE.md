@@ -1,6 +1,6 @@
 # Haticons Bundle Size & Performance Benchmark
 
-**Version**: 1.0.5  
+**Version**: 1.0.6  
 **Generated**: 2026-12-27  
 **Architecture**: Modular Category Subsets, Core Font Sharing, & Zero-Waste Tree-Shaking  
 
@@ -86,14 +86,14 @@
 2. **For Multi-Category Web Applications**:
    Load `core.min.css` once, then import only required category glyphs:
    ```html
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/core.min.css">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/categories/commerce-only.min.css">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/categories/interface-only.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/core.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/categories/commerce-only.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/categories/interface-only.min.css">
    ```
 
 3. **For High-Traffic General Websites**:
    Use the compressed `haticons.min.css` and pre-connect your CDN:
    ```html
-   <link rel="preload" href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/fonts/haticons.woff2" as="font" type="font/woff2" crossorigin>
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/haticons.min.css">
+   <link rel="preload" href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/fonts/haticons.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/haticons.min.css">
    ```

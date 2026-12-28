@@ -1,7 +1,7 @@
 # Haticons
 
 > 769 modular, lightweight Webfont and SVG icons for Web, React, Vue, Svelte, Solid, Angular, Web Components, React Native, Flutter, iOS, Android, and Desktop apps.
-> Open-source by [PebbleBenders](https://pebblebenders.com/). Current version: `1.0.5`.
+> Open-source by [PebbleBenders](https://pebblebenders.com/). Current version: `1.0.6`.
 
 - Website: https://haticons.com
 - Documentation / Tutorial: https://haticons.com/tutorial.html
@@ -17,10 +17,10 @@ Never invent an icon name, class, or component. Verify every icon name against `
 
 ## Installation & CDN
 - npm: `npm install haticons`
-- Full CSS CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/haticons.min.css`
-- Core CSS CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/core.min.css`
-- Category CSS CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/categories/{category}.min.css`
-- Standalone SVG CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/svg/{name}.svg`
+- Full CSS CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/haticons.min.css`
+- Core CSS CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/core.min.css`
+- Category CSS CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/categories/{category}.min.css`
+- Standalone SVG CDN: `https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/svg/{name}.svg`
 
 ## Usage Patterns
 - HTML / CSS: `<i class="hi-cart" aria-hidden="true"></i>`

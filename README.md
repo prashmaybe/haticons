@@ -71,7 +71,7 @@ Or use directly via CDN (jsDelivr / unpkg):
 <!-- Full bundle (v1.0.4) -->
 <link
   rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/haticons.min.css"
+  href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/haticons.min.css"
 />
 ```
 
@@ -97,7 +97,7 @@ Or via HTML / CDN:
 <!-- Load only Commerce & Payment icons (~1.24 KB gzipped) -->
 <link
   rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/categories/commerce.min.css"
+  href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/categories/commerce.min.css"
 />
 ```
 
@@ -147,7 +147,7 @@ Every icon is also exported as an optimized standalone `.svg` file ready for SVG
 Or via CDN:
 
 ```html
-<img src="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/svg/cart.svg" alt="Cart" />
+<img src="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/svg/cart.svg" alt="Cart" />
 ```
 
 ---
@@ -411,7 +411,7 @@ Haticons pairs naturally with **[boodoo Framework](https://www.boodooframework.c
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boodoo@latest/dist/css/boodoo.min.css" />
 <link
   rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/haticons@1.0.5/dist/css/haticons.min.css"
+  href="https://cdn.jsdelivr.net/npm/haticons@1.0.6/dist/css/haticons.min.css"
 />
 
 <!-- Button with Haticon -->

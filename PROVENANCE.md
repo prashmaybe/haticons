@@ -1,10 +1,10 @@
 # Haticons Asset Provenance & Intellectual Property Manifest
 
-**Version**: 1.0.5  
+**Version**: 1.0.6  
 **Published**: December 27, 2026  
 **Maintainer**: [PebbleBenders](https://pebblebenders.com/)  
 **Framework Partner**: [boodoo CSS Framework](https://www.boodooframework.com/)  
-**Official Repository**: [github.com/prashmaybe/haticons](https://github.com/prashmaybe/haticons)  
+**Official Repository**: [github.com/prashmaybe/haticons](https://github.com/prashmaybe/haticons)
 
 ---
 
@@ -23,23 +23,23 @@ Haticons is an open-source icon suite engineered for web, mobile, and desktop ap
 
 ## 2. Category Inventory & Provenance Breakdown
 
-| Category | Icon Count | Origin & Authorship | Applicable License | Commercial & Proprietary Usage |
-| :--- | :---: | :--- | :--- | :--- |
-| **`brands`** | 316 | Respective trademark owners / Public brand vectors | Nominative Fair Use / Trademark guidelines | Permitted for identification (OAuth, social links, tech stacks) |
-| **`commerce`** | 18 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`communication`** | 11 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`devices`** | 14 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`directional`** | 16 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`editor`** | 19 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`feedback`** | 21 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`files`** | 14 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`interface`** | 93 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`media`** | 15 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`navigation`** | 9 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`security`** | 10 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`time`** | 7 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **`users`** | 9 | PebbleBenders design team | GPL-3.0 w/ Font Exception | Unrestricted in web, mobile, & SaaS apps |
-| **Total** | **569** | — | — | **Fully Audited & Verified** |
+| Category            | Icon Count | Origin & Authorship                                | Applicable License                         | Commercial & Proprietary Usage                                  |
+| :------------------ | :--------: | :------------------------------------------------- | :----------------------------------------- | :-------------------------------------------------------------- |
+| **`brands`**        |    316     | Respective trademark owners / Public brand vectors | Nominative Fair Use / Trademark guidelines | Permitted for identification (OAuth, social links, tech stacks) |
+| **`commerce`**      |     18     | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`communication`** |     11     | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`devices`**       |     14     | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`directional`**   |     16     | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`editor`**        |     19     | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`feedback`**      |     21     | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`files`**         |     14     | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`interface`**     |     93     | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`media`**         |     15     | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`navigation`**    |     9      | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`security`**      |     10     | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`time`**          |     7      | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **`users`**         |     9      | PebbleBenders design team                          | GPL-3.0 w/ Font Exception                  | Unrestricted in web, mobile, & SaaS apps                        |
+| **Total**           |  **569**   | —                                                  | —                                          | **Fully Audited & Verified**                                    |
 
 ---
 
@@ -48,6 +48,7 @@ Haticons is an open-source icon suite engineered for web, mobile, and desktop ap
 The following formal exception accompanies the GNU General Public License v3.0 for all Haticons webfonts, vector glyphs, SVGs, and precompiled framework components:
 
 > ### FONT & ASSET EMBEDDING EXCEPTION
+>
 > As a special exception, if you create a document, web application, mobile application (iOS, Android, React Native, Flutter), desktop application (Electron, Tauri), or digital artwork which uses this font or its compiled vector assets (including SVG, TTF, WOFF, WOFF2, EOT, JSON paths, or framework component wrappers such as React or Vue components), and embed this font or compiled vector assets into the resulting application, bundle, or document, this font and vector assets do not by themselves cause the resulting application, document, or host source code to be covered by the GNU General Public License.
 >
 > This exception does not however invalidate any other reasons why the document or executable work might be covered by the GNU General Public License. If you modify this font or its underlying vector glyph sources, you may extend this exception to your version of the font, but you are not obligated to do so. If you do not wish to do so, delete this exception statement from your version.
@@ -80,6 +81,6 @@ While embedding Haticons in your applications does not require public credit und
 
 ```html
 <!-- In your README or application credits -->
-Icons by <a href="https://haticons.com/">Haticons</a> by <a href="https://pebblebenders.com/">PebbleBenders</a>.
+Icons by <a href="https://haticons.com/">Haticons</a> by
+<a href="https://pebblebenders.com/">PebbleBenders</a>.
 ```
-
