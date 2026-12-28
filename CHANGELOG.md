@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.7] - 2026-12-29
+
+### Fixed
+
+- **Case-Insensitive Barrel Exports (`HiQrcode` / `HiQrCode`)**: Updated `scripts/generate-packages.js` to map component filenames case-insensitively when generating React and Vue barrel files (`index.js`, `index.mjs`, `index.d.ts`), preventing `MISSING_EXPORT` errors on Windows/macOS filesystems.
+
 ## [1.0.6] - 2026-12-28
 
 ### Added

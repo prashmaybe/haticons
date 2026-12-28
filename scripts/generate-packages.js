@@ -16,12 +16,14 @@ const REACT_DIR = path.join(DIST_DIR, 'react');
 const VUE_DIR = path.join(DIST_DIR, 'vue');
 const RESOLVER_DIR = path.join(DIST_DIR, 'resolver');
 
-[REACT_DIR, VUE_DIR, RESOLVER_DIR].forEach(dir => {
+[REACT_DIR, VUE_DIR, RESOLVER_DIR].forEach((dir) => {
   if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
 });
 
 // Load icon paths, aliases, and metadata
-const icons = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'code', 'data', 'icons.json'), 'utf8'));
+const icons = JSON.parse(
+  fs.readFileSync(path.join(ROOT_DIR, 'code', 'data', 'icons.json'), 'utf8')
+);
 const aliasesPath = path.join(DIST_DIR, 'data', 'aliases.json');
 const aliases = fs.existsSync(aliasesPath) ? JSON.parse(fs.readFileSync(aliasesPath, 'utf8')) : {};
 const FONTS_SRC = path.join(ROOT_DIR, 'code', 'assets', 'fonts');
@@ -49,7 +51,7 @@ function toPascalCase(str) {
 const reactExports = [];
 const vueExports = [];
 
-icons.forEach(icon => {
+icons.forEach((icon) => {
   const compName = toPascalCase(icon.name);
   const d = glyphPaths[icon.name] || '';
 
@@ -241,8 +243,8 @@ export default ${compName};
 });
 
 // 3. Generic Dynamic Haticon Component for React (<Haticon name="search" size={24} />)
-const allIconNames = [...new Set([...icons.map(i => i.name), ...Object.keys(aliases)])];
-const nameTypeUnion = allIconNames.map(n => JSON.stringify(n)).join(' | ');
+const allIconNames = [...new Set([...icons.map((i) => i.name), ...Object.keys(aliases)])];
+const nameTypeUnion = allIconNames.map((n) => JSON.stringify(n)).join(' | ');
 
 const haticonReactTsx = `import * as React from 'react';
 import paths from '../data/paths.js';
@@ -469,32 +471,80 @@ export default Haticon;
 `;
 fs.writeFileSync(path.join(VUE_DIR, 'Haticon.d.ts'), haticonVueDts);
 
-// 5. React Barrel exports
-const reactBarrelJs = `const Haticon = require("./Haticon.js");\n` +
-  reactExports.map(n => `const ${n} = require("./${n}.js");`).join('\n') +
+// 5. React Barrel exports (handle case-insensitive filesystem collisions like HiQrcode vs HiQrCode)
+const reactFileByLower = new Map();
+reactExports.forEach((n) => reactFileByLower.set(n.toLowerCase(), n));
+
+const reactBarrelJs =
+  `const Haticon = require("./Haticon.js");\n` +
+  reactExports
+    .map((n) => `const ${n} = require("./${reactFileByLower.get(n.toLowerCase())}.js");`)
+    .join('\n') +
   `\nmodule.exports = {\n  Haticon,\n  ${reactExports.join(',\n  ')}\n};\n`;
 fs.writeFileSync(path.join(REACT_DIR, 'index.js'), reactBarrelJs);
 
-const reactBarrelMjs = `export { Haticon } from "./Haticon.mjs";\n` +
-  reactExports.map(n => `export { ${n} } from "./${n}.mjs";`).join('\n') + '\n';
+const reactBarrelMjs =
+  `export { Haticon } from "./Haticon.mjs";\n` +
+  reactExports
+    .map((n) => {
+      const file = reactFileByLower.get(n.toLowerCase());
+      return file === n
+        ? `export { ${n} } from "./${file}.mjs";`
+        : `export { ${file} as ${n} } from "./${file}.mjs";`;
+    })
+    .join('\n') +
+  '\n';
 fs.writeFileSync(path.join(REACT_DIR, 'index.mjs'), reactBarrelMjs);
 
-const reactBarrelDts = `export { Haticon, type HaticonProps, type HaticonName } from "./Haticon";\n` +
-  reactExports.map(n => `export { ${n}, type ${n}Props } from "./${n}";`).join('\n') + '\n';
+const reactBarrelDts =
+  `export { Haticon, type HaticonProps, type HaticonName } from "./Haticon";\n` +
+  reactExports
+    .map((n) => {
+      const file = reactFileByLower.get(n.toLowerCase());
+      return file === n
+        ? `export { ${n}, type ${n}Props } from "./${file}";`
+        : `export { ${file} as ${n}, type ${file}Props as ${n}Props } from "./${file}";`;
+    })
+    .join('\n') +
+  '\n';
 fs.writeFileSync(path.join(REACT_DIR, 'index.d.ts'), reactBarrelDts);
 
-// 6. Vue Barrel exports
-const vueBarrelJs = `const Haticon = require("./Haticon.js");\n` +
-  vueExports.map(n => `const ${n} = require("./${n}.js");`).join('\n') +
+// 6. Vue Barrel exports (handle case-insensitive filesystem collisions like HiQrcode vs HiQrCode)
+const vueFileByLower = new Map();
+vueExports.forEach((n) => vueFileByLower.set(n.toLowerCase(), n));
+
+const vueBarrelJs =
+  `const Haticon = require("./Haticon.js");\n` +
+  vueExports
+    .map((n) => `const ${n} = require("./${vueFileByLower.get(n.toLowerCase())}.js");`)
+    .join('\n') +
   `\nmodule.exports = {\n  Haticon,\n  ${vueExports.join(',\n  ')}\n};\n`;
 fs.writeFileSync(path.join(VUE_DIR, 'index.js'), vueBarrelJs);
 
-const vueBarrelMjs = `export { Haticon } from "./Haticon.mjs";\n` +
-  vueExports.map(n => `export { ${n} } from "./${n}.mjs";`).join('\n') + '\n';
+const vueBarrelMjs =
+  `export { Haticon } from "./Haticon.mjs";\n` +
+  vueExports
+    .map((n) => {
+      const file = vueFileByLower.get(n.toLowerCase());
+      return file === n
+        ? `export { ${n} } from "./${file}.mjs";`
+        : `export { ${file} as ${n} } from "./${file}.mjs";`;
+    })
+    .join('\n') +
+  '\n';
 fs.writeFileSync(path.join(VUE_DIR, 'index.mjs'), vueBarrelMjs);
 
-const vueBarrelDts = `export { Haticon, type HaticonProps, type HaticonName } from "./Haticon";\n` +
-  vueExports.map(n => `export { ${n}, type ${n}Props } from "./${n}";`).join('\n') + '\n';
+const vueBarrelDts =
+  `export { Haticon, type HaticonProps, type HaticonName } from "./Haticon";\n` +
+  vueExports
+    .map((n) => {
+      const file = vueFileByLower.get(n.toLowerCase());
+      return file === n
+        ? `export { ${n}, type ${n}Props } from "./${file}";`
+        : `export { ${file} as ${n}, type ${file}Props as ${n}Props } from "./${file}";`;
+    })
+    .join('\n') +
+  '\n';
 fs.writeFileSync(path.join(VUE_DIR, 'index.d.ts'), vueBarrelDts);
 
 // 7. Unplugin Resolver for Vite / Rollup / Webpack auto-imports (React & Vue supported)
@@ -558,4 +608,6 @@ export default HaticonsResolver;
 `;
 fs.writeFileSync(path.join(RESOLVER_DIR, 'index.d.ts'), resolverDts);
 
-console.log(`Generated ${reactExports.length} React components + <Haticon />, and ${vueExports.length} Vue 3 components + <Haticon /> with TypeScript types & Unplugin Resolver!`);
+console.log(
+  `Generated ${reactExports.length} React components + <Haticon />, and ${vueExports.length} Vue 3 components + <Haticon /> with TypeScript types & Unplugin Resolver!`
+);

@@ -1,6 +1,6 @@
 # Haticons Asset Provenance & Intellectual Property Manifest
 
-**Version**: 1.0.6  
+**Version**: 1.0.7  
 **Published**: December 27, 2026  
 **Maintainer**: [PebbleBenders](https://pebblebenders.com/)  
 **Framework Partner**: [boodoo CSS Framework](https://www.boodooframework.com/)  

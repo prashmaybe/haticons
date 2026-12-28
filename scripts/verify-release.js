@@ -41,16 +41,16 @@ console.log(`======================================================\n`);
 
 // 1. Version Consistency
 console.log(`[Suite 1: Version Consistency & Manifests]`);
-assert(PKG.version === '1.0.6', `package.json version is 1.0.6 (found: ${PKG.version})`);
+assert(PKG.version === '1.0.7', `package.json version is 1.0.7 (found: ${PKG.version})`);
 
 const changelogContent = fs.readFileSync(path.join(ROOT_DIR, 'CHANGELOG.md'), 'utf8');
-assert(changelogContent.includes('## [1.0.6]'), 'CHANGELOG.md contains release notes for [1.0.6]');
+assert(changelogContent.includes('## [1.0.7]'), 'CHANGELOG.md contains release notes for [1.0.7]');
 
 const provenancePath = path.join(ROOT_DIR, 'PROVENANCE.md');
 assert(fs.existsSync(provenancePath), 'PROVENANCE.md exists');
 if (fs.existsSync(provenancePath)) {
   const prov = fs.readFileSync(provenancePath, 'utf8');
-  assert(prov.includes('1.0.6'), 'PROVENANCE.md references version 1.0.6');
+  assert(prov.includes('1.0.7'), 'PROVENANCE.md references version 1.0.7');
   assert(
     prov.includes('Font & Asset Embedding Exception'),
     'PROVENANCE.md includes Font & Asset Embedding Exception'
@@ -298,7 +298,7 @@ try {
     fileCount > 1000,
     `npm pack tarball contains ${fileCount} entries (> 1000 required for complete build)`
   );
-  assert(packJson[0].version === '1.0.6', `Tarball version is 1.0.6`);
+  assert(packJson[0].version === '1.0.7', `Tarball version is 1.0.7`);
 } catch (e) {
   assert(false, `npm pack dry-run failed: ${e.message}`);
 }
